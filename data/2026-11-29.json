@@ -1,0 +1,1044 @@
+{
+ "date": "2026-11-29",
+ "generated_at": "2026-11-29T10:58:35+08:00",
+ "count": 11,
+ "papers": [
+  {
+   "pmid": "43102909",
+   "title": "ACOD1 counteracts inflammatory programming in intestinal monocyte-derived cells during inflammatory bowel disease",
+   "journal": "Sci Immunol",
+   "journal_full": "Science immunology",
+   "issn": "2470-9468",
+   "issn_linking": "2470-9468",
+   "impact_factor": 16.4,
+   "if_year": "2026",
+   "year": "2026",
+   "month": "Nov",
+   "doi": "10.1126/sciimmunol.aec6061",
+   "ptype": "Journal Article",
+   "ptype_list": [],
+   "authors": "Jones G, Drury B, Alegbe T, Harris B, Krzak M, Thompson E",
+   "abstract": "Monocytes not only replenish intestinal macrophages in health but also accumulate in diseases such as inflammatory bowel disease (IBD). The heterogeneity of intestinal monocyte-derived cells and the molecular pathways governing their behavior across these contexts remain unclear. Here, we identify a discrete monocyte-derived population expanded in human IBD that is marked by CD319, CD274, and CCRL2 expression, is enriched for IBD susceptibility genes, and exhibits hyperinflammatory behavior. We demonstrate concurrent induction of regulatory features within this population, including selective expression of aconitate decarboxylase 1 (ACOD1), which restrained inflammatory behavior. We identify that this regulatory program was induced locally in the inflamed intestine through cell-intrinsic IFN-γ receptor signaling. Loss of Acod1 in mice led to heightened proinflammatory responses within monocytic cells and increased susceptibility to colitis. Thus, IFN-γ instructs elicited monocyte-derived cells to mount simultaneous proinflammatory and regulatory programs, with ACOD1 acting as an intrinsic brake to prevent excessive responses.",
+   "watched": [],
+   "related": [],
+   "title_zh": "ACOD1 抑制發炎性腸道疾病中腸道單核球衍生細胞的發炎程式",
+   "abstract_zh": "單核球不僅在健康狀態下補充腸道巨噬細胞，也會在發炎性腸道疾病（IBD）等疾病中累積。腸道單核球衍生細胞的異質性，以及在這些不同情境下調控其行為的分子途徑，仍不清楚。在此，我們辨識出一個在人類 IBD 中擴增的獨特單核球衍生細胞族群，其特徵為表現 CD319、CD274 及 CCRL2，富集 IBD 易感性基因，並呈現高度發炎的行為。我們證實，此族群也同時誘發調節性特徵，包括選擇性表現烏頭酸脫羧酶 1（ACOD1），而 ACOD1 可抑制其發炎行為。我們發現，這套調節程式是透過細胞內在的 IFN-γ 受體訊號傳遞，在發炎腸道局部被誘發。小鼠缺失 Acod1 後，單核球系細胞的促發炎反應增強，且對結腸炎的易感性增加。因此，IFN-γ 會指導受誘發的單核球衍生細胞，同時啟動促發炎與調節程式，而 ACOD1 則作為內在煞車，防止反應過度。",
+   "evidence_level": "其他",
+   "score": 3,
+   "score_reason": "結合人類 IBD 細胞觀察與小鼠基因缺失實驗，提供機轉線索，但摘要未報樣本數或定量效應，無法判斷結果精確度。對台灣大腸直腸外科即時決策幫助有限，較值得投入 IBD 轉譯研究者讀全文。",
+   "relevance": "低度相關",
+   "relevance_why": "主題雖為 IBD，但屬免疫機轉研究，未評估手術、圍手術照護或病人治療成效。",
+   "novelty": "仍屬早期",
+   "one_liner": "在人類IBD與小鼠（數量未報）中，發現ACOD1可抑制單核球發炎；缺失加重腸炎，效應量未報。",
+   "action": "目前不需改變做法；勿據此調整IBD病人的藥物或手術決策，尚無人體治療效益證據。",
+   "pico": {
+    "P": "人類 IBD 腸道單核球衍生細胞，以及小鼠結腸炎模型；人類樣本數與動物數均未報。",
+    "I": "鑑定 CD319、CD274、CCRL2 表現族群，探討 IFN-γ 受體訊號及 ACOD1 調節作用，並進行小鼠 Acod1 缺失實驗。",
+    "C": "摘要未交代人類比較組、動物對照組及各組配置。",
+    "O": "細胞族群特徵、IBD 易感性基因富集、發炎與調節程式，以及小鼠結腸炎易感性；未指定主要與次要結果。"
+   },
+   "effects": [],
+   "key_numbers": [
+    "人類樣本數、動物數及各組數量：均未報",
+    "目標細胞族群的比例與擴增幅度：未報",
+    "結腸炎絕對風險、效應量及信賴區間：未報"
+   ],
+   "cautions": [
+    "小鼠基因缺失結果不能直接推論人體治療效益",
+    "細胞發炎程式並非病人緩解、復發或手術結果",
+    "未報樣本數、效應量與信賴區間，無法判斷精確度"
+   ],
+   "unassessable": [
+    "人類樣本來源、收案方式、疾病活動度與用藥背景",
+    "各項實驗的樣本數、獨立重複次數及統計方法",
+    "小鼠結腸炎模型、對照組配置與基因缺失策略",
+    "動物實驗是否隨機分組、分配隱蔽及盲法評估",
+    "樣本排除、缺失資料與動物耗損情形",
+    "試驗或研究預先註冊情形",
+    "利益衝突"
+   ],
+   "context_verdict": "無相關前作",
+   "context": "無相關前作",
+   "summary_provider": "openai",
+   "summary_model": "gpt-6.1-sol",
+   "summary_usage": {
+    "input_tokens": 2712,
+    "input_tokens_details": {
+     "cache_write_tokens": 2709,
+     "cache_write_tokens_details": {
+      "ttl_12h_tokens": 0,
+      "ttl_30m_tokens": 2709
+     },
+     "cached_tokens": 0
+    },
+    "output_tokens": 1466,
+    "output_tokens_details": {
+     "reasoning_tokens": 304
+    },
+    "total_tokens": 4178
+   },
+   "added_at": "2026-11-29T10:54:25+08:00"
+  },
+  {
+   "pmid": "43098999",
+   "title": "SIRT1-mediated deacetylation of Lysyl-tRNA synthetase reprograms lipid metabolism to promote colorectal tumorigenesis",
+   "journal": "Cell Death Dis",
+   "journal_full": "Cell death & disease",
+   "issn": "2041-4889",
+   "issn_linking": "",
+   "impact_factor": 12.2,
+   "if_year": "2026",
+   "year": "2026",
+   "month": "Sep",
+   "doi": "10.1038/s41467-019-12909-9",
+   "ptype": "Journal Article",
+   "ptype_list": [],
+   "authors": "Li C, Wang Q, Liu K, Yao S, Fei B, Huang Z",
+   "abstract": "Aminoacyl-tRNA synthetases (AARSs) have long been recognized for their canonical role in protein synthesis, catalyzing the attachment of amino acids to their cognate tRNAs. However, accumulating evidence has revealed that many AARSs also exert non-canonical functions under various physiological and pathological conditions. Despite this, the specific contributions of AARSs to tumorigenesis remain poorly understood. In this study, we demonstrated that lysyl-tRNA synthetase (LysRS), a key member of the AARS family, is significantly overexpressed in colorectal cancer (CRC) and associated with poor prognosis. Mechanistically, LysRS undergoes reversible acetylation at K175 and K249, which regulates its ubiquitination and stability. Specifically, PCAF-mediated acetylation promotes LysRS ubiquitination and degradation, whereas SIRT1-mediated deacetylation, particularly under glucose starvation, enhances LysRS stability and increases its nuclear accumulation. Within the nucleus, LysRS physically interacts with the transcriptional coactivator PGC-1β and drives the expression of fatty acid oxidation (FAO)-related genes, including MCAD, LCAD, and CPT1A, thereby enabling metabolic adaptation to nutrient stress. Functionally, a deacetylation-mimetic LysRS mutant (2KR) enhances FAO activity, suppresses lipid droplet accumulation, and accelerates tumor growth in vivo. Importantly, pharmacological blockade of FAO largely abolished the tumor-promoting effect of the 2KR mutant in a xenograft model. Collectively, our findings uncover a previously unrecognized SIRT1-LysRS-PGC-1β axis that drives CRC progression through metabolic reprogramming, and highlight LysRS acetylation as a potential prognostic biomarker and therapeutic target in CRC.",
+   "watched": [],
+   "related": [
+    {
+     "pmid": "42918774",
+     "date": "2026-10-25",
+     "title_zh": "LncRNA HITT 藉由穩定 SIRT6 限制 H3/H4 乙醯化並抑制大腸直腸癌生長",
+     "score": 3,
+     "one_liner": "在大腸直腸癌細胞及體內模型（樣本數未報）中，HITT搭配MDL-800抑制生長；對照與效應量未報。",
+     "sim": 0.154
+    }
+   ],
+   "title_zh": "SIRT1介導離胺醯-tRNA合成酶去乙醯化，透過重編程脂質代謝促進大腸直腸腫瘤形成",
+   "abstract_zh": "胺醯-tRNA合成酶（AARSs）長期以來因其在蛋白質合成中的典型功能而受到認識，即催化胺基酸與其對應tRNA的連接。然而，越來越多證據顯示，許多AARSs在各種生理與病理狀態下也具有非典型功能。儘管如此，AARSs對腫瘤形成的具體貢獻仍未充分釐清。本研究證實，AARS家族的重要成員離胺醯-tRNA合成酶（LysRS）在大腸直腸癌（CRC）中顯著過度表現，且與不良預後相關。在機制方面，LysRS的K175與K249位點會發生可逆性乙醯化，進而調控其泛素化與穩定性。具體而言，PCAF介導的乙醯化會促進LysRS泛素化與降解；相反地，SIRT1介導的去乙醯化，尤其在葡萄糖匱乏時，會提高LysRS穩定性並增加其在細胞核內的累積。在細胞核內，LysRS與轉錄共活化因子PGC-1β發生實體交互作用，並驅動脂肪酸氧化（FAO）相關基因的表現，包括MCAD、LCAD及CPT1A，從而使細胞能在營養壓力下進行代謝適應。在功能方面，模擬去乙醯化的LysRS突變體（2KR）會增強FAO活性、抑制脂滴累積，並加速體內腫瘤生長。重要的是，在異種移植模型中，以藥物阻斷FAO可大幅消除2KR突變體的促腫瘤效應。整體而言，我們的研究揭示了一條過去未被認識的SIRT1–LysRS–PGC-1β軸，該軸透過代謝重編程驅動CRC進展，並凸顯LysRS乙醯化作為CRC潛在預後生物標記與治療標的的可能性。",
+   "evidence_level": "其他",
+   "score": 3,
+   "score_reason": "摘要提供機制研究與異種移植模型的功能性證據，但未報樣本數、效應量或預後分析細節。對轉譯研究有價值，對台灣大腸直腸外科現行診療的直接實用性低。",
+   "relevance": "低度相關",
+   "relevance_why": "主要為CRC代謝機制與前臨床研究，尚無可直接指導手術、用藥或追蹤的臨床證據。",
+   "novelty": "仍屬早期",
+   "one_liner": "在樣本數未報的CRC異種移植模型中，比較有無FAO阻斷，見2KR促瘤效應大幅減弱；效應量未報。",
+   "action": "目前不需改變做法；對CRC病人勿據此新增LysRS檢測或FAO抑制治療，尚缺臨床驗證。",
+   "pico": {
+    "P": "CRC相關實驗模型、體內異種移植模型及表現／預後分析；各部分樣本數與臨床族群特徵未報。",
+    "I": "探討LysRS乙醯化調控、SIRT1介導的去乙醯化、去乙醯化模擬突變體2KR，以及藥物阻斷FAO。",
+    "C": "摘要未交代各實驗的具體對照設定；異種移植實驗描述FAO阻斷對2KR促瘤效應的影響。",
+    "O": "LysRS穩定性、泛素化與核內累積、FAO相關基因表現、FAO活性、脂滴累積、體內腫瘤生長及預後關聯；未區分主要與次要結果。"
+   },
+   "effects": [],
+   "key_numbers": [
+    "LysRS可逆性乙醯化位點：K175、K249",
+    "異種移植腫瘤生長：未報樣本數或絕對效應量",
+    "預後關聯：未報人數、HR、信賴區間或p值"
+   ],
+   "cautions": [
+    "異種移植腫瘤生長不是病人存活，不能直接推論臨床療效。",
+    "未報樣本數、絕對效應量或信賴區間，難判斷效果大小與精確度。",
+    "預後關聯未交代校正因子，不能據此認定為獨立預後標記。"
+   ],
+   "unassessable": [
+    "各實驗與臨床檢體分析的樣本數、來源及選取方式",
+    "動物實驗的隨機分組、分配隱蔽及盲法",
+    "各實驗的具體對照組、重複次數及樣本排除情形",
+    "預後終點定義、追蹤時間、失訪率及多變項校正",
+    "FAO阻斷藥物的種類、劑量、選擇性與毒性",
+    "樣本數估算、統計方法及多重比較處理",
+    "研究預先登錄、資金來源及利益衝突"
+   ],
+   "context_verdict": "無相關前作",
+   "context": "無相關前作",
+   "summary_provider": "openai",
+   "summary_model": "gpt-6.1-sol",
+   "summary_usage": {
+    "input_tokens": 2992,
+    "input_tokens_details": {
+     "cache_write_tokens": 2989,
+     "cache_write_tokens_details": {
+      "ttl_12h_tokens": 0,
+      "ttl_30m_tokens": 2989
+     },
+     "cached_tokens": 0
+    },
+    "output_tokens": 1863,
+    "output_tokens_details": {
+     "reasoning_tokens": 428
+    },
+    "total_tokens": 4855
+   },
+   "added_at": "2026-11-29T10:54:25+08:00"
+  },
+  {
+   "pmid": "43099000",
+   "title": "HMGCS2-mediated ketogenesis maintains intestinal barrier in inflammatory bowel disease by inhibiting ferroptosis",
+   "journal": "Cell Death Dis",
+   "journal_full": "Cell death & disease",
+   "issn": "2041-4889",
+   "issn_linking": "",
+   "impact_factor": 12.2,
+   "if_year": "2026",
+   "year": "2026",
+   "month": "Sep",
+   "doi": "10.2147/JIR.S509875",
+   "ptype": "Journal Article",
+   "ptype_list": [],
+   "authors": "Han J, Li X, Wang Y, Yang G, Zheng S, Lin L",
+   "abstract": "Complete mucosal healing is a key therapeutic goal in inflammatory bowel disease (IBD). While ferroptosis-mediated epithelial cell death is known to compromise the mucosal barrier as the cornerstone of mucosal healing, the precise mechanisms driving this process during IBD pathogenesis remain to be fully elucidated. In this study, we discover that the mitochondrial metabolic enzyme 3-hydroxy-3-methylglutaryl-CoA synthase-2 (HMGCS2) expression is downregulated in the inflamed intestinal tissues of patients with IBD and in colitis mice. Intestinal epithelial-specific Hmgcs2 knockout (Hmgcs2INT-KO) accelerates colitis progression and disrupts the mucosal barrier. Hmgcs2INT-KO mice exhibit characteristic ferroptotic mitochondrial changes and elevated lipid reactive oxygen species and iron. Ketone ester (KE), the extra supplement of HMGCS2 product β-hydroxybutyrate (BHB), reverses the effects of Hmgcs2 deficiency on epithelial ferroptosis and the mucosal barrier in colitis. Mechanistically, HMGCS2 functions as a metabolic regulator that upregulates protein kinase C epsilon (PKC-ε) expression via histone H3 lysine 9 β-hydroxybutyrylation (H3K9bhb). This epigenetic event triggers the PKC-ε/YAP/TFRC axis to inhibit ferroptosis and safeguard the mucosal barrier. Thus, HMGCS2-mediated ketogenesis protects the intestinal mucosal barrier by epigenetically inhibiting epithelial ferroptosis, highlighting HMGCS2 as a promising therapeutic target in IBD.",
+   "watched": [],
+   "related": [],
+   "title_zh": "HMGCS2 介導的酮體生成藉由抑制鐵死亡，維持發炎性腸道疾病的腸道屏障",
+   "abstract_zh": "完全黏膜癒合是發炎性腸道疾病（IBD）的重要治療目標。已知鐵死亡介導的上皮細胞死亡會損害黏膜屏障，而黏膜屏障是黏膜癒合的基石；然而，在 IBD 致病過程中驅動此現象的確切機制，仍有待完整釐清。本研究發現，粒線體代謝酵素 3-羥基-3-甲基戊二醯輔酶 A 合成酶 2（HMGCS2）在 IBD 病人發炎腸組織及結腸炎小鼠中的表現下調。腸道上皮細胞專一性 Hmgcs2 基因剔除（Hmgcs2INT-KO）會加速結腸炎進展，並破壞黏膜屏障。Hmgcs2INT-KO 小鼠呈現鐵死亡特徵性的粒線體變化，以及升高的脂質活性氧與鐵含量。酮酯（KE）可作為額外補充 HMGCS2 產物 β-羥丁酸（BHB）的方式，逆轉結腸炎中 Hmgcs2 缺乏對上皮細胞鐵死亡及黏膜屏障的影響。在機制上，HMGCS2 作為代謝調節因子，透過組蛋白 H3 第 9 位離胺酸 β-羥丁醯化（H3K9bhb），上調蛋白激酶 C epsilon（PKC-ε）的表現。此表觀遺傳事件會啟動 PKC-ε/YAP/TFRC 軸，以抑制鐵死亡並保護黏膜屏障。因此，HMGCS2 介導的酮體生成可透過表觀遺傳機制抑制上皮細胞鐵死亡，保護腸道黏膜屏障，凸顯 HMGCS2 作為 IBD 潛在治療標的的前景。",
+   "evidence_level": "其他",
+   "score": 3,
+   "score_reason": "基因剔除與酮酯逆轉實驗提供機制線索，但摘要未報樣本數、效應量或統計不確定性。尚非人體治療證據，對台灣大腸直腸外科即時決策的實用性低。",
+   "relevance": "低度相關",
+   "relevance_why": "雖涉及 IBD 黏膜屏障，但主要為基礎機制與小鼠研究，未直接評估外科處置或病人臨床結局。",
+   "novelty": "仍屬早期",
+   "one_liner": "在結腸炎小鼠（隻數未報）中，比較Hmgcs2剔除與對照，發現屏障受損；幅度未報。",
+   "action": "目前不需改變做法；勿據此替 IBD 病人加用酮酯，摘要未提供人體療效與安全性證據。",
+   "pico": {
+    "P": "IBD 病人的發炎腸組織及結腸炎小鼠；病人人數、動物隻數與各組樣本數均未報。",
+    "I": "腸道上皮細胞專一性 Hmgcs2 基因剔除；以酮酯補充 BHB 的逆轉實驗。",
+    "C": "基因剔除及酮酯實驗的對照條件未詳述；人體組織比較組亦未交代。",
+    "O": "結腸炎進展、黏膜屏障完整性、上皮細胞鐵死亡、粒線體形態、脂質活性氧與鐵含量，以及 H3K9bhb、PKC-ε/YAP/TFRC 路徑；摘要未區分主要與次要結局。"
+   },
+   "effects": [],
+   "key_numbers": [
+    "人體樣本數、動物隻數及各組樣本數：均未報",
+    "基因剔除與酮酯逆轉：未報絕對效應量",
+    "未報 p 值、信賴區間或陰性結果"
+   ],
+   "cautions": [
+    "動物屏障與鐵死亡指標，不能等同人體黏膜癒合或免手術效益",
+    "人體僅見表現量下調，不能據此認定其為 IBD 致病原因",
+    "未報樣本數、效應量及信賴區間，無法判斷效果大小與精確度"
+   ],
+   "unassessable": [
+    "人體樣本來源、病人特徵、疾病活動度、用藥及對照組設定",
+    "動物模型建立方式、各組隻數、性別與樣本數估算",
+    "隨機分組、分配隱蔽及實驗與結果評估盲法",
+    "排除樣本、動物死亡、缺失資料與分析集處理方式",
+    "酮酯劑量、給藥時機、療程及對照處置",
+    "屏障功能與鐵死亡的測量方法及機制驗證完整性",
+    "統計方法、多重比較校正、效應量及信賴區間",
+    "研究預先註冊、利益衝突及資金來源",
+    "人體補充酮酯的療效、安全性、長期結果與成本"
+   ],
+   "context_verdict": "無相關前作",
+   "context": "無相關前作",
+   "summary_provider": "openai",
+   "summary_model": "gpt-6.1-sol",
+   "summary_usage": {
+    "input_tokens": 2841,
+    "input_tokens_details": {
+     "cache_write_tokens": 2838,
+     "cache_write_tokens_details": {
+      "ttl_12h_tokens": 0,
+      "ttl_30m_tokens": 2838
+     },
+     "cached_tokens": 0
+    },
+    "output_tokens": 1588,
+    "output_tokens_details": {
+     "reasoning_tokens": 175
+    },
+    "total_tokens": 4429
+   },
+   "added_at": "2026-11-29T10:54:25+08:00"
+  },
+  {
+   "pmid": "43102356",
+   "title": "DNA Damage Repair Systems in 5-Fluorouracil Resistance of Colorectal Cancer: Mechanistic Insights and Therapeutic Intervention Strategies",
+   "journal": "J Vis Exp",
+   "journal_full": "Journal of visualized experiments : JoVE",
+   "issn": "1940-087X",
+   "issn_linking": "1940-087X",
+   "impact_factor": null,
+   "if_year": "2026",
+   "year": "2026",
+   "month": "Nov",
+   "doi": "10.3791/73831",
+   "ptype": "Video-Audio Media, Review",
+   "ptype_list": [
+    "Video-Audio Media",
+    "Review"
+   ],
+   "authors": "Tang D, Yu Y, Xu P, Wang X, Liu S",
+   "abstract": "5-Fluorouracil (5-FU) is a cornerstone chemotherapeutic agent for colorectal cancer; however, primary and acquired resistance remain major barriers to effective 5-FU-based therapy. The review focuses on evidence linking DDR alterations to 5-FU response or resistance in colorectal cancer (CRC) and frames the literature according to molecular context, direct versus extrapolated evidence, and preclinical, exploratory clinical, or established clinical status. 5-FU induces cytotoxic stress through multiple mechanisms, including thymidylate synthase inhibition, disruption of nucleotide metabolism, incorporation of uracil and fluorinated metabolites into DNA, and induction of DNA damage and replication stress. Adaptive alterations in major DNA damage response (DDR) components, including mismatch repair (MMR), base excision repair (BER), homologous recombination (HR), non-homologous end joining (NHEJ), and DNA polymerase theta-mediated end joining (TMEJ), together with context-dependent contributions from nucleotide excision repair (NER)-associated factors, may enable tumor cells to repair or tolerate DNA lesions and sustain survival under therapeutic pressure. DDR-related targets, including PARP, APE1, POLQ, WRN, ATR, CHK1, and WEE1, have emerged as potential therapeutic targets for enhancing 5-FU sensitivity in selected molecular contexts. Translational approaches, including immunotherapy, organoid-based drug sensitivity testing, circulating tumor DNA monitoring, and single-cell and spatial omics, provide complementary tools for investigating biomarker-guided treatment strategies and resistance evolution. This review examines how DDR alterations contribute to 5-FU resistance in colorectal cancer and evaluates DDR-related therapeutic vulnerabilities with emphasis on molecular context, strength of evidence, biomarker stratification, and translational challenges.",
+   "watched": [],
+   "related": [
+    {
+     "pmid": "43035716",
+     "date": "2026-11-17",
+     "title_zh": "癌症 DNA 損傷反應中的表觀轉錄體 RNA 修飾：RNA 命運、基因組維護與治療抗性的機轉連結",
+     "score": 2,
+     "one_liner": "跨癌別機轉綜述，未提供病人數或組間比較，探討RNA修飾如何影響DNA修復與治療抗性。",
+     "sim": 0.214
+    },
+    {
+     "pmid": "43035716",
+     "date": "2026-11-18",
+     "title_zh": "癌症 DNA 損傷反應中的表觀轉錄體 RNA 修飾：RNA 命運、基因組維護與治療抗性的機轉連結",
+     "score": 2,
+     "one_liner": "跨癌別機轉綜述，未提供病人數或組間比較，探討RNA修飾如何影響DNA修復與治療抗性。",
+     "sim": 0.214
+    },
+    {
+     "pmid": "42794557",
+     "date": "2026-09-27",
+     "title_zh": "使大腸直腸癌對PARP抑制劑增敏：生物標記、機轉與聯合治療策略",
+     "score": 2,
+     "one_liner": "本文綜述PARP抑制劑在大腸直腸癌中的抗藥機轉、候選生物標記（TP53、RAD51、MRE11）與聯合增敏策略，尚無臨床數據支持。",
+     "sim": 0.194
+    }
+   ],
+   "title_zh": "大腸直腸癌5-Fluorouracil抗藥性中的DNA損傷修復系統：機轉洞見與治療介入策略",
+   "abstract_zh": "5-Fluorouracil（5-FU）是大腸直腸癌化學治療的基石藥物；然而，原發性與後天性抗藥性仍是有效施行5-FU為基礎治療的主要障礙。本綜述聚焦於連結DNA損傷反應（DDR）變化與大腸直腸癌（CRC）對5-FU反應或抗藥性的證據，並依分子背景、直接證據或外推證據，以及臨床前、探索性臨床或已確立臨床應用的狀態，架構相關文獻。5-FU透過多種機轉誘發細胞毒性壓力，包括抑制胸苷酸合成酶、擾亂核苷酸代謝、使尿嘧啶與氟化代謝物摻入DNA，以及誘發DNA損傷與複製壓力。主要DNA損傷反應（DDR）組成系統的適應性變化，包括錯配修復（MMR）、鹼基切除修復（BER）、同源重組（HR）、非同源末端接合（NHEJ），以及DNA聚合酶θ介導的末端接合（TMEJ），加上核苷酸切除修復（NER）相關因子隨情境而異的作用，可能使腫瘤細胞得以修復或耐受DNA損傷，並在治療壓力下維持存活。DDR相關標的，包括PARP、APE1、POLQ、WRN、ATR、CHK1與WEE1，已成為在特定分子背景下增強5-FU敏感性的潛在治療標的。轉譯研究方法，包括免疫治療、類器官藥物敏感性測試、循環腫瘤DNA監測，以及單細胞與空間體學，提供了互補工具，用於研究生物標記導向的治療策略及抗藥性演化。本綜述探討DDR變化如何促成大腸直腸癌的5-FU抗藥性，並評估DDR相關、可供治療利用的弱點，著重於分子背景、證據強度、生物標記分層及轉譯挑戰。",
+   "evidence_level": "綜述",
+   "score": 3,
+   "score_reason": "摘要有區分直接與外推證據，以及臨床前與臨床應用階段，但未提供文獻搜尋方法或量化臨床效益。適合研究5-FU抗藥機轉與試驗設計者讀全文，對台灣大腸直腸外科日常決策的立即效用有限。",
+   "relevance": "中度相關",
+   "relevance_why": "主題直接涉及大腸直腸癌常用的5-FU治療，但重點在抗藥機轉與轉譯策略，而非可立即採用的外科或臨床介入。",
+   "novelty": "仍屬早期",
+   "one_liner": "在大腸直腸癌文獻（人數未提供）中，整理DDR與5-FU抗藥關聯，無直接組間比較或量化效益。",
+   "action": "目前不需改變做法；勿僅依此綜述替5-FU抗藥患者加用DDR抑制劑，摘要未提供臨床效益數據。",
+   "pico": {
+    "P": "涉及5-FU反應或抗藥性的大腸直腸癌研究；納入研究數及病人總數未提供。",
+    "I": "DDR系統變化、DDR相關治療標的，以及生物標記導向的轉譯策略。",
+    "C": "無統一對照組；摘要未提供個別研究的比較組資料。",
+    "O": "探討5-FU反應與抗藥機轉、DDR相關治療弱點及轉譯可行性；未指定主要或次要臨床終點。"
+   },
+   "effects": [],
+   "key_numbers": [
+    "納入研究數與病人總數：摘要未提供",
+    "治療反應及存活絕對值：摘要未提供",
+    "組間效益、安全性與陰性結果：摘要未提供"
+   ],
+   "cautions": [
+    "整合臨床前與外推證據，不能直接推論病人治療獲益。",
+    "DDR作用依分子背景而異，勿將單一標的套用所有患者。",
+    "未報組間絕對效益或信賴區間，無法衡量獲益與傷害。"
+   ],
+   "unassessable": [
+    "文獻搜尋策略、搜尋期間、納入排除標準及完整性",
+    "納入研究的偏誤風險評估及證據分級方法",
+    "個別臨床研究的設計、樣本數、分子分層及追蹤期間",
+    "所引試驗的分派隱蔽、盲法、ITT分析、失訪率及試驗註冊",
+    "DDR相關治療策略的臨床效益、安全性與成本效益",
+    "作者利益衝突及資金來源"
+   ],
+   "context_verdict": "延伸前作",
+   "context": "相較先前「使大腸直腸癌對PARP抑制劑增敏」綜述，本篇改以5-FU抗藥為主軸，將討論擴及MMR、BER、HR、NHEJ與TMEJ等DDR系統及多種治療標的。兩者同屬機轉與轉譯策略整理；本篇摘要仍未提供可支持常規改變治療的量化臨床效益。",
+   "summary_provider": "openai",
+   "summary_model": "gpt-6.1-sol",
+   "summary_usage": {
+    "input_tokens": 3187,
+    "input_tokens_details": {
+     "cache_write_tokens": 3184,
+     "cache_write_tokens_details": {
+      "ttl_12h_tokens": 0,
+      "ttl_30m_tokens": 3184
+     },
+     "cached_tokens": 0
+    },
+    "output_tokens": 1650,
+    "output_tokens_details": {
+     "reasoning_tokens": 187
+    },
+    "total_tokens": 4837
+   },
+   "added_at": "2026-11-29T10:54:25+08:00"
+  },
+  {
+   "pmid": "43102092",
+   "title": "High-Penetrance and Polygenic Germline Determinants of Early-Onset Colorectal Cancer: Insights From a Prospective Cohort",
+   "journal": "United European Gastroenterol J",
+   "journal_full": "United European gastroenterology journal",
+   "issn": "2050-6414",
+   "issn_linking": "2050-6406",
+   "impact_factor": 6.4,
+   "if_year": "2026",
+   "year": "2026",
+   "month": "Dec",
+   "doi": "10.1101/2024.09.22.24314127",
+   "ptype": "Multicenter Study",
+   "ptype_list": [
+    "Multicenter Study"
+   ],
+   "authors": "Rivera H, Morón-Duran F, García J, Marín R, Pérez-García J, Ramos-Muntada M",
+   "abstract": "BACKGROUND: The genetic basis of early-onset colorectal cancer (EOCRC) extends beyond established hereditary cancer syndromes, yet the contributions of rare high-penetrance variants, polygenic risk, and inherited immune-related genetic variation remain incompletely defined in prospectively recruited EOCRC patients. We evaluated monogenic and polygenic germline determinants of EOCRC as well as immune-related variants in an exploratory analysis, in a prospective cohort.\nMETHODS: We analyzed 101 prospectively recruited, consecutive EOCRC patients from the Spanish Early-Onset Colorectal Cancer Consortium (SECOC), an unselected multicenter cohort. Exome sequencing was used to identify pathogenic or likely pathogenic germline variants in established hereditary cancer genes and candidate genes implicated in hereditary colorectal cancer (CRC)-related pathways. Polygenic risk was assessed in 72 genetically unresolved EOCRC patients using 203 established CRC risk alleles and compared with 1003 patients with CRC diagnosed at age ≥ 50 years and 1642 controls. An exploratory analysis of 47 immune-related CRC risk alleles was also performed.\nRESULTS: Pathogenic or likely pathogenic variants in established hereditary cancer genes were identified in 14% of EOCRC patients, predominantly affecting DNA mismatch repair genes. No convincing novel susceptibility genes were identified. Among genetically unresolved patients, approximately 15% had a polygenic risk above the 95th percentile of controls, a proportion comparable to that observed in patients with CRC diagnosed at age ≥ 50 years. In the exploratory immune-related analysis, no evidence of enrichment of immune-related risk alleles was observed in EOCRC.\nCONCLUSIONS: EOCRC has a complex germline genetic architecture encompassing both established high-penetrance predisposition genes and polygenic susceptibility. Approximately one in seven patients carried a pathogenic or likely pathogenic variant in an established CRC predisposition gene, while a further subset of genetically unresolved patients had high polygenic risk, highlighting the substantial contribution of inherited genetic susceptibility to EOCRC.",
+   "watched": [],
+   "related": [
+    {
+     "pmid": "42618835",
+     "date": "2026-08-21",
+     "title_zh": "早發型大腸直腸癌：從流行病學轉變到生命歷程致癌機制與年齡調適照護",
+     "score": 5,
+     "one_liner": "本篇綜述整合EOCRC流行病學、colibactin相關致癌機制、診斷延遲與篩檢限制之近期證據，未提供新原始數據。",
+     "sim": 0.189
+    },
+    {
+     "pmid": "42618835",
+     "date": "2026-08-22",
+     "title_zh": "早發型大腸直腸癌：從流行病學轉變到全生命週期致癌機轉與年齡適配照護",
+     "score": 5,
+     "one_liner": "本綜述整合EOCRC流行病學、代謝/微生物機轉（含colibactin突變特徵）、診斷延遲與篩檢限制之近期證據，未提供新原始數據。",
+     "sim": 0.189
+    },
+    {
+     "pmid": "42803145",
+     "date": "2026-09-29",
+     "title_zh": "「院內」基因檢測在專科遺傳性大腸直腸癌登記系統中的結果",
+     "score": 5,
+     "one_liner": "在283名疑似遺傳性CRC而接受院內基因檢測的病人中，dMMR合併LS診斷率45%，多發腺瘤與早發CRC各16%。",
+     "sim": 0.166
+    }
+   ],
+   "title_zh": "早發型大腸直腸癌的高外顯率與多基因生殖系決定因子：前瞻性世代研究的啟示",
+   "abstract_zh": "背景：早發型大腸直腸癌（EOCRC）的遺傳基礎不僅限於已確立的遺傳性癌症症候群；然而，在前瞻性招募的EOCRC病人中，罕見高外顯率變異、多基因風險及遺傳性免疫相關基因變異的貢獻，仍未完全釐清。我們在一個前瞻性世代中，評估EOCRC的單基因與多基因生殖系決定因子，並以探索性分析評估免疫相關變異。\n方法：我們分析西班牙早發型大腸直腸癌聯盟（SECOC）前瞻性、連續招募的101名EOCRC病人；此為未經篩選的多中心世代。研究使用外顯子定序，辨識已確立的遺傳性癌症基因，以及涉及遺傳性大腸直腸癌（CRC）相關路徑之候選基因中的致病或可能致病生殖系變異。在72名尚未釐清遺傳病因的EOCRC病人中，使用203個已確立的CRC風險等位基因評估多基因風險，並與1003名診斷年齡≥50歲的CRC病人及1642名對照者比較。此外，也針對47個免疫相關CRC風險等位基因進行探索性分析。\n結果：14%的EOCRC病人在已確立的遺傳性癌症基因中帶有致病或可能致病變異，主要涉及DNA錯配修復基因。未發現具有充分說服力的新易感基因。在尚未釐清遺傳病因的病人中，約15%的多基因風險高於對照組的第95百分位數，此比例與診斷年齡≥50歲的CRC病人相近。在探索性的免疫相關分析中，未觀察到EOCRC有免疫相關風險等位基因富集的證據。\n結論：EOCRC具有複雜的生殖系遺傳架構，涵蓋已確立的高外顯率易感基因與多基因易感性。約每七名病人就有一名在已確立的CRC易感基因中帶有致病或可能致病變異，而尚未釐清遺傳病因的病人中，另有一部分具有高多基因風險，凸顯遺傳易感性對EOCRC的重要貢獻。",
+   "evidence_level": "前瞻性世代",
+   "score": 6,
+   "score_reason": "前瞻性、連續收案的未篩選多中心隊列，有助評估EOCRC遺傳變異的分布，但樣本僅101人，且未提供效應量或信賴區間。值得關注遺傳評估者閱讀，但不足以支持台灣常規導入多基因風險評分。",
+   "relevance": "高度相關",
+   "relevance_why": "直接涉及早發CRC病人的遺傳評估與諮詢，但多基因風險結果對台灣族群的適用性仍待驗證。",
+   "novelty": "再確認已知",
+   "one_liner": "在101名早發CRC中分析遺傳變異，並與較晚發CRC及對照比較，約15%未解病例具高多基因風險。",
+   "action": "目前不需改變做法；早發CRC持續安排遺傳評估，勿據此將多基因風險評分納入常規。",
+   "pico": {
+    "P": "西班牙SECOC未經篩選、前瞻性連續招募的101名EOCRC病人；其中72名遺傳病因未明者接受多基因風險分析。",
+    "I": "外顯子定序辨識致病或可能致病生殖系變異；以203個CRC風險等位基因評估多基因風險，並探索47個免疫相關風險等位基因。",
+    "C": "多基因風險分析比較1003名診斷年齡≥50歲的CRC病人與1642名對照者；生殖系變異檢出率未提供對照組。",
+    "O": "摘要未指定主要與次要終點；報告致病或可能致病變異檢出率、高多基因風險比例、新易感基因及免疫相關風險等位基因富集情形。"
+   },
+   "effects": [],
+   "key_numbers": [
+    "101名EOCRC中，14%帶致病或可能致病變異。",
+    "72名遺傳病因未明者，約15%風險高於對照第95百分位。",
+    "47個免疫相關風險等位基因未見富集，未報效應量。"
+   ],
+   "cautions": [
+    "高多基因風險不等於單基因診斷，亦未證明可改善篩檢成效。",
+    "僅報約略比例與「相近」，無精確事件數、效應量或信賴區間。",
+    "樣本小且免疫分析屬探索性；陰性結果不能排除相關性。"
+   ],
+   "unassessable": [
+    "EOCRC的確切年齡定義、收案期間與各中心收案分布",
+    "對照者來源、族群背景，以及年齡、性別與族群結構的校正方式",
+    "變異判讀準則、定序涵蓋度、拷貝數變異偵測與驗證方法",
+    "遺傳病因未明者僅72人接受多基因分析的原因與缺失資料處理",
+    "多基因風險評分權重、校準、辨識能力及台灣族群適用性",
+    "探索性分析的多重比較校正與統計檢定力",
+    "分析人員是否盲於臨床資料、研究註冊或預先分析計畫",
+    "利益衝突、資金來源與成本效益"
+   ],
+   "context_verdict": "延伸前作",
+   "context": "相較於前兩篇EOCRC綜述，本研究補上前瞻性收案的原始資料，量化已知高外顯率變異與高多基因風險的分布。相較於283名疑似遺傳性CRC的院內基因檢測研究，本篇聚焦未經篩選的EOCRC並加入多基因分析；兩者收案條件不同，不宜直接比較檢出率。",
+   "summary_provider": "openai",
+   "summary_model": "gpt-6.1-sol",
+   "summary_usage": {
+    "input_tokens": 3237,
+    "input_tokens_details": {
+     "cache_write_tokens": 3234,
+     "cache_write_tokens_details": {
+      "ttl_12h_tokens": 0,
+      "ttl_30m_tokens": 3234
+     },
+     "cached_tokens": 0
+    },
+    "output_tokens": 2161,
+    "output_tokens_details": {
+     "reasoning_tokens": 471
+    },
+    "total_tokens": 5398
+   },
+   "added_at": "2026-11-28T11:47:18+08:00"
+  },
+  {
+   "pmid": "43099400",
+   "title": "Validation of Newcastle ENDOPREM for assessing patient experience with colonoscopy: a multicenter prospective study",
+   "journal": "BMC Gastroenterol",
+   "journal_full": "BMC gastroenterology",
+   "issn": "1471-230X",
+   "issn_linking": "1471-230X",
+   "impact_factor": 3.2,
+   "if_year": "2026",
+   "year": "2026",
+   "month": "Sep",
+   "doi": "10.1108/IJHCQA-01-2017-0001",
+   "ptype": "Multicenter Study, Validation Study",
+   "ptype_list": [
+    "Multicenter Study",
+    "Validation Study"
+   ],
+   "authors": "Liu B, Yang K, Shu H, Li X, Jiang Y, Luo S",
+   "abstract": "BACKGROUND: Patient experience is a key quality indicator for colonoscopy, yet standardized assessment tools are lacking in China. The Newcastle ENDOPREM scale has shown promise internationally but requires validation in China.\nOBJECTIVE: To translate, adapt, and preliminarily evaluate the psychometric properties of the Chinese version of the Newcastle ENDOPREM (ENDOPREM-CN) to assess colonoscopy patient experience in Chinese patients.\nMETHOD: This dual-center prospective study followed forward-backward translation principles and cognitive interviewing for adaptation. From April 2024 to April 2026, 296 patients undergoing colonoscopy completed the ENDOPREM-CN. Reliability and validity were assessed, and factors influencing experience were analyzed.\nRESULTS: Of 301 patients, 296 completed the ENDOPREM-CN. Positive experience was high (98.3%). Phase-specific findings showed 64.2% pre-procedure anxiety, 70.6% unpleasant bowel preparation taste, and, in terms of the post-procedure, 40.9% discomfort and 67.6% result concern. Total scale reliability was good (Cronbach's α = 0.86, KMO = 0.83); phase reliability ranged from excellent (before test, α = 0.93) to poor (bowel preparation, α = 0.41). Multivariate regression analysis identified factors including adequate information provision and anxiety about abnormal results (both P < 0.01) before the test, better-than-expected bowel preparation taste (P < 0.01), endoscopist gender preference (P = 0.05) and explanation about the procedure perceived right to terminate, embarrassment, discomfort frequency during the test (all P < 0.01), explanation of the results and clarity on next steps (both P < 0.01) after the test were associated with overall experience.\nCONCLUSIONS: The ENDOPREM-CN shows acceptable overall reliability for measuring Chinese colonoscopy patients' experiences. Our findings underscore the importance of better patient communication, respecting patients' right to terminate procedures, and clear post-procedure results and follow-up to improve patient experience.",
+   "watched": [],
+   "related": [],
+   "title_zh": "Newcastle ENDOPREM 用於評估大腸鏡病人體驗之驗證：多中心前瞻性研究",
+   "abstract_zh": "背景：病人體驗是大腸鏡檢查的重要品質指標，但中國目前缺乏標準化評估工具。Newcastle ENDOPREM 量表在國際上已展現潛力，但仍需在中國進行驗證。\n目的：翻譯、調適並初步評估中文版 Newcastle ENDOPREM（ENDOPREM-CN）的心理計量特性，以評估中國病人的大腸鏡檢查體驗。\n方法：本雙中心前瞻性研究依循正向與反向翻譯原則，並透過認知訪談進行調適。2024年4月至2026年4月期間，296名接受大腸鏡檢查的病人完成 ENDOPREM-CN。研究評估其信度與效度，並分析影響病人體驗的因素。\n結果：301名病人中，296名完成 ENDOPREM-CN。正向體驗比例很高（98.3%）。各階段結果顯示，64.2%有檢查前焦慮，70.6%認為腸道準備劑味道不佳；檢查後則有40.9%感到不適，67.6%擔心檢查結果。整體量表信度良好（Cronbach's α＝0.86，KMO＝0.83）；各階段信度則從極佳（檢查前，α＝0.93）到不佳（腸道準備，α＝0.41）不等。多變項迴歸分析發現，與整體體驗相關的因素包括：檢查前獲得充分資訊及對異常結果的焦慮（兩者皆 P＜0.01）；腸道準備劑味道比預期好（P＜0.01）；內視鏡醫師性別偏好（P＝0.05），以及檢查過程中的程序說明、感受到的終止檢查權利、尷尬感與不適頻率（皆 P＜0.01）；檢查後的結果說明及對後續步驟的清楚了解（兩者皆 P＜0.01）。\n結論：ENDOPREM-CN 用於測量中國大腸鏡病人體驗時，展現可接受的整體信度。本研究結果凸顯，改善醫病溝通、尊重病人終止檢查的權利，以及清楚說明檢查後結果與追蹤安排，對改善病人體驗的重要性。",
+   "evidence_level": "其他",
+   "score": 6,
+   "score_reason": "雙中心前瞻性心理計量驗證對大腸鏡品質管理具參考價值，但整體信度不能代表所有分量表皆可靠。摘要未提供完整效度結果或迴歸效應量，且仍需台灣在地驗證。",
+   "relevance": "中度相關",
+   "relevance_why": "直接涉及大腸鏡病人體驗與品質管理，但並非治療效果研究，且中國版量表不能直接視為已適用台灣。",
+   "novelty": "仍屬早期",
+   "one_liner": "在296名大腸鏡受檢者中，無對照驗證ENDOPREM-CN，整體信度α＝0.86。",
+   "action": "目前不需改變做法；用於台灣大腸鏡受檢者前，先完成繁中調適與在地驗證。",
+   "pico": {
+    "P": "中國兩中心接受大腸鏡檢查的301名病人，其中296名完成問卷。",
+    "I": "經正反向翻譯及認知訪談調適的ENDOPREM-CN病人體驗量表。",
+    "C": "無對照組",
+    "O": "量表信度與效度；各檢查階段的病人體驗及與整體體驗相關的因素。摘要未明確區分主要與次要結果。"
+   },
+   "effects": [],
+   "key_numbers": [
+    "301人中296人完成問卷；整體正向體驗98.3%。",
+    "整體α＝0.86；檢查前α＝0.93，腸道準備α＝0.41。",
+    "檢查前焦慮64.2%；準備劑味道不佳70.6%。"
+   ],
+   "cautions": [
+    "正向體驗達98.3%，提示天花板效應，可能難區分服務品質差異。",
+    "腸道準備分量表α僅0.41；KMO不等於信度，亦不能取代效度驗證。",
+    "迴歸僅報P值，缺效應量與信賴區間；相關性不能證明改善溝通有效。"
+   ],
+   "unassessable": [
+    "收案方式、納入排除條件及樣本代表性",
+    "鎮靜方式、檢查適應症與兩中心病人組成",
+    "問卷施測時點、方式及是否匿名",
+    "未完成問卷者的原因與缺失值處理",
+    "重測信度、完整結構效度、建構效度及對變化的反應性",
+    "多變項模型的變項選擇、混雜控制及完整效應估計",
+    "研究註冊、研究計畫預先設定內容及利益衝突",
+    "台灣繁體中文語意適切性與在地效度"
+   ],
+   "context_verdict": "無相關前作",
+   "context": "無相關前作",
+   "summary_provider": "openai",
+   "summary_model": "gpt-6.1-sol",
+   "summary_usage": {
+    "input_tokens": 2948,
+    "input_tokens_details": {
+     "cache_write_tokens": 2945,
+     "cache_write_tokens_details": {
+      "ttl_12h_tokens": 0,
+      "ttl_30m_tokens": 2945
+     },
+     "cached_tokens": 0
+    },
+    "output_tokens": 1853,
+    "output_tokens_details": {
+     "reasoning_tokens": 455
+    },
+    "total_tokens": 4801
+   },
+   "added_at": "2026-11-28T11:47:18+08:00"
+  },
+  {
+   "pmid": "43102615",
+   "title": "Expanding minimally invasive options in emergency general surgery: a multicentre evaluation of a novel MIS platform",
+   "journal": "Eur J Trauma Emerg Surg",
+   "journal_full": "European journal of trauma and emergency surgery : official publication of the European Trauma Society",
+   "issn": "1863-9941",
+   "issn_linking": "1863-9933",
+   "impact_factor": 2.3,
+   "if_year": "2026",
+   "year": "2026",
+   "month": "Nov",
+   "doi": "10.1177/1553350620971182",
+   "ptype": "Multicenter Study",
+   "ptype_list": [
+    "Multicenter Study"
+   ],
+   "authors": "Cadière B, Mercoli H, Keller D",
+   "abstract": "PURPOSE: Emergency general surgery (EGS) carries elevated morbidity, and minimally invasive surgery (MIS) may reduce surgical trauma but remains limited by staffing, logistical, and technical barriers. The Maestro® Platform is a collaborative robotic system designed to enhance surgeon autonomy during MIS. This study compares Maestro-assisted versus conventional laparoscopic EGS, stratified by procedure type.\nMETHODS: This multicentre retrospective study compared 24 Maestro-assisted EGS cases (July 2024-April 2025) with 25 consecutive conventional laparoscopic cases performed by the same surgical team. Outcomes analysed included surgery time, conversion rate, postoperative complications, length of stay, and 30-day mortality. Analysis was stratified by procedure type: appendectomy, emergency colectomy, and small bowel obstruction surgery. Additional Maestro cases without baseline comparators were reported descriptively.\nRESULTS: Within comparable procedure groups, Maestro-assisted cases showed shorter surgery times: appendectomy (33.5 [31.5-42.3] vs. 76.0 [70.0-81.0] min, p = 0.002), emergency colectomy (135.0 [122.0-165.0] vs. 197.5 [159.3-220.0] min, p = 0.08), and small bowel obstruction (107.0 [28.0-110.0] vs. 108.0 [90.8-127.5] min, p = 0.54). No Maestro cases required conversion to open surgery, compared with 3 of 25 baseline cases (12%). Complication rates and length of stay were similar between groups. No device-related adverse events occurred.\nCONCLUSION: In this preliminary procedure-stratified analysis, Maestro-assisted EGS was associated with shorter surgery times and a trend toward shorter length of stay and lower conversion rates in complex procedures such as colectomy, while maintaining comparable safety outcomes. The platform appeared adaptable across diverse emergency indications and may support minimally invasive approaches in emergency settings. Larger, prospective studies will be necessary to confirm these observations and define the role of collaborative robotic platforms in emergency surgical care.",
+   "watched": [],
+   "related": [
+    {
+     "pmid": "42839242",
+     "date": "2026-10-09",
+     "title_zh": "急診右側結腸切除治療惡性阻塞：微創與開腹手術之全國性傾向分數配對世代研究",
+     "score": 5,
+     "one_liner": "在1147名惡性阻塞急診右側結腸切除病人中（PSM後各99人），比較MIS與開腹手術，MIS住院天數短3天，併發症OR 0.48。",
+     "sim": 0.275
+    },
+    {
+     "pmid": "42957792",
+     "date": "2026-10-31",
+     "title_zh": "發炎性腸道疾病的機器人手術：系統性回顧",
+     "score": 4,
+     "one_liner": "在34篇IBD研究中，比較機器人與傳統手術，併發症相近、手術較久，未報效應值。",
+     "sim": 0.246
+    },
+    {
+     "pmid": "42957792",
+     "date": "2026-11-01",
+     "title_zh": "發炎性腸道疾病的機器人手術：系統性回顧",
+     "score": 4,
+     "one_liner": "在34篇IBD研究中，比較機器人與傳統手術，併發症相近、手術較久，未報效應值。",
+     "sim": 0.246
+    }
+   ],
+   "title_zh": "拓展急診一般外科的微創選項：新型 MIS 平台的多中心評估",
+   "abstract_zh": "目的：急診一般外科手術（EGS）的併發症風險較高，微創手術（MIS）可能減少手術創傷，但仍受到人力、作業安排與技術障礙的限制。Maestro® 平台是一套協作式機器人系統，旨在提升外科醫師於 MIS 過程中的自主性。本研究依手術類型分層，比較 Maestro 輔助與傳統腹腔鏡 EGS。\n方法：這項多中心回溯性研究比較了24例 Maestro 輔助 EGS（2024年7月至2025年4月），以及由同一手術團隊執行的25例連續傳統腹腔鏡手術。分析結果包括手術時間、轉開腹率、術後併發症、住院天數及30天死亡率。分析依手術類型分層：闌尾切除、急診結腸切除及小腸阻塞手術。另以描述性方式呈現沒有基準對照病例的其他 Maestro 手術病例。\n結果：在可比較的手術組別中，Maestro 輔助手術的手術時間較短：闌尾切除為33.5［31.5–42.3］對76.0［70.0–81.0］分鐘，p＝0.002；急診結腸切除為135.0［122.0–165.0］對197.5［159.3–220.0］分鐘，p＝0.08；小腸阻塞手術為107.0［28.0–110.0］對108.0［90.8–127.5］分鐘，p＝0.54。Maestro 組無病例需要轉為開腹手術，基準對照組則有25例中的3例（12%）。兩組併發症發生率及住院天數相近。未發生裝置相關不良事件。\n結論：在這項依手術類型分層的初步分析中，Maestro 輔助 EGS 與較短的手術時間相關；在結腸切除等複雜手術中，亦呈現住院天數較短及轉開腹率較低的趨勢，同時維持相近的安全性結果。此平台似乎可適用於多種急診適應症，並可能有助於在急診情境採行微創手術。仍需要更大型的前瞻性研究，以確認這些觀察結果，並界定協作式機器人平台在急診外科照護中的角色。",
+   "evidence_level": "回溯性研究",
+   "score": 4,
+   "score_reason": "同團隊、多中心且依術式比較具有初步參考價值，但比較樣本僅49例，無法排除病例選擇與複雜度差異。對大腸直腸外科最相關的急診結腸切除，手術時間差異未達統計顯著，尚不足支持採購或改變流程。",
+   "relevance": "中度相關",
+   "relevance_why": "涵蓋急診結腸切除與小腸阻塞手術，但研究混合多種術式，結腸切除的樣本數與個別安全性結果未交代。",
+   "novelty": "仍屬早期",
+   "one_liner": "在49例急診手術中，比較Maestro與傳統腹腔鏡，闌尾切除時間為33.5對76分鐘。",
+   "action": "目前不需改變做法；急診結腸切除的時間差異未達顯著，且樣本不足以確認安全性。",
+   "pico": {
+    "P": "多中心急診一般外科手術病人，比較樣本共49例，含闌尾切除、急診結腸切除及小腸阻塞手術；另有未具對照的Maestro病例，數目未提供。",
+    "I": "Maestro協作式機器人平台輔助微創手術，24例，手術期間為2024年7月至2025年4月。",
+    "C": "同一手術團隊執行的連續25例傳統腹腔鏡手術。",
+    "O": "手術時間、轉開腹率、術後併發症、住院天數及30天死亡率；摘要未指定主要與次要結果層級。"
+   },
+   "effects": [
+    {
+     "outcome": "轉為開腹手術",
+     "ok": true,
+     "i_label": "Maestro輔助",
+     "c_label": "傳統腹腔鏡",
+     "i_rate": 0.0,
+     "c_rate": 12.0,
+     "i_raw": "0/24",
+     "c_raw": "3/25",
+     "arr": 12.0,
+     "benefit": true,
+     "event_bad": true,
+     "nnt": 8,
+     "kind": "NNT",
+     "note": ""
+    }
+   ],
+   "key_numbers": [
+    "闌尾切除：33.5對76.0分鐘，p＝0.002",
+    "結腸切除：135.0對197.5分鐘，p＝0.08",
+    "轉開腹：Maestro 0/24，腹腔鏡3/25（12%）"
+   ],
+   "cautions": [
+    "回溯性非隨機比較，病例選擇與手術複雜度可能混雜時間差異。",
+    "總比較樣本僅49例，各術式人數及效果信賴區間未報。",
+    "併發症相近不代表安全性等效；住院縮短趨勢亦缺絕對數據。"
+   ],
+   "unassessable": [
+    "病例選擇標準、平台使用決策及兩組疾病嚴重度是否相當",
+    "傳統腹腔鏡對照組的收案期間及是否為同期對照",
+    "各術式樣本數、各組基線特徵及混雜因子調整方法",
+    "手術時間的定義、方括號數值的統計意義及學習曲線影響",
+    "結果評估者盲法、資料完整性及30天追蹤完整率",
+    "併發症定義、嚴重度分級及兩組絕對事件數",
+    "兩組住院天數、30天死亡率及術式別轉開腹結果",
+    "未具對照的額外Maestro病例數及其是否納入安全性分析",
+    "研究註冊、預先指定分析、多重比較處理及樣本數估算",
+    "利益衝突、廠商參與、設備成本及實際人力需求"
+   ],
+   "context_verdict": "延伸前作",
+   "context": "先前的惡性阻塞急診右側結腸切除研究比較MIS與開腹手術，本篇則將問題延伸至急診微創手術內部，比較協作式機器人平台與傳統腹腔鏡。兩篇比較組與病例組成都不同，不能據此認定Maestro能重現前作的住院或併發症優勢；本篇樣本更小，也未提供結腸切除專屬的完整安全性數據。",
+   "summary_provider": "openai",
+   "summary_model": "gpt-6.1-sol",
+   "summary_usage": {
+    "input_tokens": 3217,
+    "input_tokens_details": {
+     "cache_write_tokens": 3214,
+     "cache_write_tokens_details": {
+      "ttl_12h_tokens": 0,
+      "ttl_30m_tokens": 3214
+     },
+     "cached_tokens": 0
+    },
+    "output_tokens": 2085,
+    "output_tokens_details": {
+     "reasoning_tokens": 295
+    },
+    "total_tokens": 5302
+   },
+   "added_at": "2026-11-28T11:47:18+08:00"
+  },
+  {
+   "pmid": "43101479",
+   "title": "The oral-gut immune axis: a bidirectional hypothesis of the oral cavity as an immune programming hub for systemic and gut mucosal immunity",
+   "journal": "Front Immunol",
+   "journal_full": "Frontiers in immunology",
+   "issn": "1664-3224",
+   "issn_linking": "1664-3224",
+   "impact_factor": 7.0,
+   "if_year": "2026",
+   "year": "2026",
+   "month": "",
+   "doi": "10.3390/biomedicines13102521",
+   "ptype": "Review",
+   "ptype_list": [
+    "Review"
+   ],
+   "authors": "Wang Q, A L, Huan Y, Fang R, Cao C, Suo M",
+   "abstract": "The oral cavity has long been viewed simply as the site of food intake. Research in recent years has shown that the oral mucosa is a site of chronic low-grade inflammation that continuously produces inflammatory mediators. Given its specific structure, microbial products and immune mediators in the oral cavity can enter the bloodstream, while swallowed saliva continuously delivers oral microorganisms and their products to the gut. Oral dysbiosis, particularly in periodontitis, has been associated with systemic immune reprogramming, including trained immunity of monocytes, neutrophil priming, and expansion of gut-homing T helper 17 (Th17) cells. These modifications may contribute to intestinal barrier dysfunction, alterations in gut microbiota composition, and an increased risk of inflammatory bowel disease, colorectal cancer, and metabolic dysfunction-associated steatotic liver disease. However, current evidence is largely associative: the presence of oral bacteria in intestinal tissue does not establish that they initiate intestinal disease, and an inflamed gut may itself favor the colonization of oral-derived taxa. Bidirectional influences between oral and gut inflammation therefore cannot be excluded, and reverse causation remains plausible. Genetic studies have identified polymorphisms in genes of innate immunity, such as nucleotide-binding oligomerization domain-containing protein 2 (NOD2), interleukin-23 receptor (IL23R), and the interleukin-1 gene cluster (IL1 cluster), in both periodontitis and gastrointestinal diseases. However, because these loci are highly pleiotropic and have been associated with multiple inflammatory disorders affecting different organs, shared susceptibility genes alone cannot distinguish a genuine oral-to-gut axis from independent diseases sharing common immune-related genetic architecture. We propose the Oral-Gut Immune Axis (OGIA) here as a testable hypothesis, not as an established paradigm. OGIA is a predominantly, but not exclusively, oral-to-gut directional model that positions the oral cavity as a potential immune programming hub. Under specific genetic and microbial conditions, periodontal inflammation may act as an upstream contributor to gastrointestinal pathology. This framework generates testable predictions and identifies oral-targeted interventions as candidate preventive strategies, while acknowledging that current evidence remains insufficient to establish causality. Accordingly, the OGIA framework does not claim that microbial translocation is a demonstrated cause of human gastrointestinal disease. It treats translocation as one candidate mechanism among several, to be discriminated from systemic immune signaling in future studies.",
+   "watched": [],
+   "related": [
+    {
+     "pmid": "42396665",
+     "date": "2026-07-03",
+     "title_zh": "全身性疾病中的口腔-腸道軸：屏障-代謝-免疫三維調控模型（綜述）",
+     "score": 2,
+     "one_liner": "本文提出口腔-腸道軸失調的屏障-代謝-免疫三維理論框架，屬概念性分類與機制假說，未涉及臨床試驗數據。",
+     "sim": 0.17
+    },
+    {
+     "pmid": "42358992",
+     "date": "2026-06-26",
+     "title_zh": "去除T細胞上的CD5分子改變其分化與細胞激素分泌：探討牙周病菌P. gingivalis LPS對口腔上皮與免疫細胞影響之體外模型研究",
+     "score": 1,
+     "one_liner": "在體外模型中，比較CD5基因剔除與野生型T細胞，發現去除CD5會增加T細胞活化並改變Csf1/Rankl轉錄，屬牙周病基礎機轉研究。",
+     "sim": 0.163
+    },
+    {
+     "pmid": "42781201",
+     "date": "2026-09-25",
+     "title_zh": "腸道菌群與先天性免疫在CRC起始與進展中的交互作用：機制與治療潛力",
+     "score": 2,
+     "one_liner": "本文綜述腸道菌群與先天性免疫在CRC發生發展中的雙向調控機制，未提供任何臨床試驗或人體介入數據。",
+     "sim": 0.155
+    }
+   ],
+   "title_zh": "口腔—腸道免疫軸：以口腔作為全身性與腸道黏膜免疫程式化樞紐的雙向假說",
+   "abstract_zh": "長久以來，口腔一直被單純視為攝取食物的場所。近年研究顯示，口腔黏膜是慢性低度發炎的部位，會持續產生發炎介質。由於口腔的特殊結構，其中的微生物產物與免疫介質可進入血液循環，而吞入的唾液則持續將口腔微生物及其產物帶入腸道。口腔菌相失衡，尤其是牙周炎中的菌相失衡，與全身性免疫重新程式化有關，包括單核球的訓練性免疫、嗜中性球的預活化，以及具有腸道歸巢能力的輔助型T細胞17（Th17）擴增。這些變化可能促成腸道屏障功能障礙、腸道菌相組成改變，以及發炎性腸道疾病、大腸直腸癌與代謝功能障礙相關脂肪性肝病風險增加。然而，目前證據大多屬於關聯性：在腸道組織中發現口腔細菌，並不能證明這些細菌啟動了腸道疾病，而發炎的腸道本身也可能有利於口腔來源菌群定殖。因此，不能排除口腔與腸道發炎之間存在雙向影響，反向因果關係仍有可能。遺傳研究已在牙周炎與胃腸道疾病中，辨識出先天免疫相關基因的多型性，例如含核苷酸結合寡聚化結構域蛋白2（NOD2）、介白素23受體（IL23R），以及介白素1基因群（IL1 cluster）。然而，由於這些基因座具有高度多效性，且與影響不同器官的多種發炎性疾病有關，僅憑共同的易感性基因，無法區分真正的口腔至腸道作用軸，與共享免疫相關遺傳架構的獨立疾病。我們在此提出口腔—腸道免疫軸（OGIA），將其定位為可檢驗的假說，而非已確立的典範。OGIA是一個主要、但非完全由口腔指向腸道的方向性模型，將口腔定位為潛在的免疫程式化樞紐。在特定遺傳與微生物條件下，牙周發炎可能是促成胃腸道病理變化的上游因素。此架構可產生可檢驗的預測，並將針對口腔的介入措施列為候選預防策略，同時承認目前證據仍不足以確立因果關係。因此，OGIA架構並未宣稱微生物移位已被證實是人類胃腸道疾病的成因。此架構將微生物移位視為數個候選機制之一，未來研究需將其與全身性免疫訊號傳遞的作用加以區辨。",
+   "evidence_level": "綜述",
+   "score": 2,
+   "score_reason": "作者清楚區分關聯與因果，但本文主要提出機轉假說，摘要未提供定量整合或臨床介入效果。對CRC與IBD研究構想有參考價值，對台灣大腸直腸外科日常決策的直接效益有限。",
+   "relevance": "低度相關",
+   "relevance_why": "雖涉及CRC與IBD，內容仍以免疫機轉及假說為主，未提供外科處置或預防策略的臨床成效。",
+   "novelty": "仍屬早期",
+   "one_liner": "在未列人數的文獻綜述中，提出口腔—腸道免疫軸假說，無組間比較或臨床效應數據。",
+   "action": "目前不需改變做法；勿為預防CRC或IBD而新增口腔介入，本文尚無因果或介入效益證據。",
+   "pico": {
+    "P": "討論牙周炎、發炎性腸道疾病、CRC及代謝功能障礙相關脂肪性肝病；摘要未提供研究數或總人數。",
+    "I": "口腔菌相失衡、牙周發炎及其可能引發的免疫重新程式化；口腔介入僅列為待驗證策略。",
+    "C": "無對照組",
+    "O": "未界定主要或次要臨床終點；討論腸道屏障功能、腸道菌相與胃腸道疾病風險的可能關聯。"
+   },
+   "effects": [],
+   "key_numbers": [
+    "摘要未提供收錄研究數或總樣本數",
+    "未提供CRC或IBD的絕對發生率與效應量",
+    "未提供介入效果、信賴區間或p值"
+   ],
+   "cautions": [
+    "腸道檢出口腔菌不等於致病，反向因果仍可能成立。",
+    "共享免疫基因具多效性，不能單憑此證明口腔至腸道因果。",
+    "無組間絕對風險或效應量，無法量化臨床效益。"
+   ],
+   "unassessable": [
+    "文獻搜尋策略、納入排除標準及搜尋完整性",
+    "納入研究數、樣本數與人體及非人體證據比例",
+    "原始研究的偏誤風險及混雜因子控制",
+    "證據品質評定與發表偏誤",
+    "口腔介入對CRC或IBD的臨床效益與傷害",
+    "經費來源與利益衝突"
+   ],
+   "context_verdict": "延伸前作",
+   "context": "相較先前「全身性疾病中的口腔-腸道軸」提出的屏障—代謝—免疫框架，本篇進一步聚焦口腔作為免疫程式化樞紐的可檢驗假說。它補充強調反向因果、共享基因多效性，以及微生物移位與全身性免疫訊號需分別驗證，但仍未補上臨床介入或因果證據。",
+   "summary_provider": "openai",
+   "summary_model": "gpt-6.1-sol",
+   "summary_usage": {
+    "input_tokens": 3328,
+    "input_tokens_details": {
+     "cache_write_tokens": 3325,
+     "cache_write_tokens_details": {
+      "ttl_12h_tokens": 0,
+      "ttl_30m_tokens": 3325
+     },
+     "cached_tokens": 0
+    },
+    "output_tokens": 1824,
+    "output_tokens_details": {
+     "reasoning_tokens": 205
+    },
+    "total_tokens": 5152
+   },
+   "added_at": "2026-11-28T11:47:18+08:00"
+  },
+  {
+   "pmid": "43101402",
+   "title": "Application and future prospects of bispecific antibodies in the treatment of colorectal cancer",
+   "journal": "Front Immunol",
+   "journal_full": "Frontiers in immunology",
+   "issn": "1664-3224",
+   "issn_linking": "1664-3224",
+   "impact_factor": 7.0,
+   "if_year": "2026",
+   "year": "2026",
+   "month": "",
+   "doi": "10.1016/j.canlet.2026.218578",
+   "ptype": "Review",
+   "ptype_list": [
+    "Review"
+   ],
+   "authors": "Long K, Zeng Y, Chen C, Yao Q",
+   "abstract": "Over the past decade, the incidence of colorectal cancer (CRC) has continued to rise, imposing a substantial disease burden on both patients and society. Improvements in treatment strategies-including surgery, chemotherapy, targeted therapy, and immunotherapy-have significantly improved clinical outcomes. Immunotherapy, particularly immune checkpoint inhibitors, has shown promising efficacy in rectal cancer studies. Nevertheless, multiple CRC subtypes are still hindered by an immunosuppressive tumor microenvironment, the development of therapeutic resistance, and low response rates to immunotherapy, collectively limiting further gains in clinical benefit. As an emerging therapeutic modality, bispecific antibodies (BsAbs) possess two binding specificities, enabling them to bind simultaneously to the same or different antigens, thereby generating multifaceted anti-tumor effects. Therefore, BsAbs can help overcome treatment resistance and potentiate antitumor immune responses. To date, numerous BsAbs have been used in clinical trials to assess their safety and efficacy across diverse CRC subtypes. This review summarizes the main classes of BsAbs used for CRC treatment, focusing on their mechanisms of action and recent advances in clinical research. We further discuss existing challenges for BsAbs and the potential strategies.",
+   "watched": [],
+   "related": [
+    {
+     "pmid": "42835854",
+     "date": "2026-10-07",
+     "title_zh": "線粒體功能障礙作為大腸直腸癌免疫治療反應之代謝檢查點",
+     "score": 2,
+     "one_liner": "本篇綜述提出線粒體功能障礙為CRC免疫治療反應之代謝檢查點概念，整合腫瘤細胞與T細胞代謝機轉文獻，無臨床數據。",
+     "sim": 0.179
+    },
+    {
+     "pmid": "42835854",
+     "date": "2026-10-08",
+     "title_zh": "線粒體功能障礙作為大腸直腸癌免疫治療反應的代謝檢查點",
+     "score": 2,
+     "one_liner": "綜述線粒體功能障礙如何作為CRC腫瘤細胞與T細胞代謝檢查點，調控免疫逃逸與ICI治療反應，純機轉討論無臨床數據。",
+     "sim": 0.179
+    },
+    {
+     "pmid": "42433343",
+     "date": "2026-07-11",
+     "title_zh": "奈米醫學遞送系統重塑大腸直腸癌免疫抑制微環境：標靶免疫檢查點抑制劑的協同策略與機制",
+     "score": 3,
+     "one_liner": "本文綜述奈米醫學遞送系統與免疫檢查點抑制劑於CRC治療的協同機制與研究進展，屬機制性文獻回顧，無臨床試驗數據。",
+     "sim": 0.171
+    }
+   ],
+   "title_zh": "雙特異性抗體在大腸直腸癌治療中的應用與未來展望",
+   "abstract_zh": "過去十年間，大腸直腸癌（CRC）的發生率持續上升，對病人與社會造成沉重的疾病負擔。治療策略的進步，包括手術、化學治療、標靶治療與免疫治療，已顯著改善臨床結果。免疫治療，尤其是免疫檢查點抑制劑，在直腸癌研究中展現出令人期待的療效。然而，多種 CRC 亞型仍受到免疫抑制性腫瘤微環境、治療抗藥性的產生，以及免疫治療反應率偏低所限制，這些因素共同阻礙了臨床效益的進一步提升。作為一種新興治療方式，雙特異性抗體（BsAbs）具有兩種結合特異性，能同時結合相同或不同的抗原，從而產生多面向的抗腫瘤作用。因此，BsAbs 有助於克服治療抗藥性，並增強抗腫瘤免疫反應。迄今，已有許多 BsAbs 用於臨床試驗，以評估其在不同 CRC 亞型中的安全性與療效。本篇綜述彙整用於 CRC 治療的 BsAbs 主要類別，著重於其作用機轉及臨床研究的最新進展。我們進一步討論 BsAbs 現存的挑戰與潛在策略。",
+   "evidence_level": "綜述",
+   "score": 3,
+   "score_reason": "可作為雙特異性抗體的入門更新，但摘要未提供個別試驗設計、療效或毒性數據，無法判斷臨床效益。對參與晚期 CRC 多專科討論或試驗轉介者較有閱讀價值，尚不足以改變外科實務。",
+   "relevance": "中度相關",
+   "relevance_why": "直接涉及 CRC 新興全身治療，但未提供手術、器官保留或圍手術期治療的實證結果。",
+   "novelty": "仍屬早期",
+   "one_liner": "本篇綜述CRC雙特異性抗體的機轉與臨床進展，未提供樣本數、組間比較或量化療效。",
+   "action": "目前不需改變做法；對標準治療後進展的CRC病人，仍須查核個別試驗才能評估轉介。",
+   "pico": {
+    "P": "不同亞型的 CRC；摘要未提供納入研究數或病人總數",
+    "I": "雙特異性抗體（BsAbs），涵蓋不同類別與作用機轉",
+    "C": "摘要未交代各臨床試驗是否設有對照組及其治療內容",
+    "O": "討論安全性、療效、作用機轉及研發挑戰；未指定主要或次要臨床終點"
+   },
+   "effects": [],
+   "key_numbers": [
+    "納入研究數、病人總數：摘要均未提供",
+    "反應率、存活率：未提供絕對數值或組間差異",
+    "毒性發生率及陰性試驗結果：摘要均未提供"
+   ],
+   "cautions": [
+    "機轉上的抗腫瘤潛力，不等同已證實改善存活或器官保留。",
+    "未提供對照結果、絕對療效或信賴區間，無法估計效益大小。",
+    "未區分CRC分子亞型、治療線別與抗體類別，勿視為同等有效。"
+   ],
+   "unassessable": [
+    "文獻搜尋策略、納入排除標準與研究品質評讀方式",
+    "各抗體的標的、試驗期別、治療線別與 CRC 分子亞型分布",
+    "個別試驗的隨機分派、分派隱蔽、盲法及 ITT 分析",
+    "個別試驗的失訪率、追蹤時間與試驗註冊",
+    "療效大小、安全性、嚴重不良事件及生活品質",
+    "作者利益衝突、資金來源與成本效益"
+   ],
+   "context_verdict": "延伸前作",
+   "context": "相較先前兩篇線粒體代謝檢查點綜述，本篇將克服 CRC 免疫抑制與治療抗性的討論，轉向雙特異性抗體。與奈米醫學遞送系統綜述同樣關注免疫微環境與免疫治療增效，但探討的是不同治療平台；摘要雖提及臨床試驗進展，仍無量化結果可判斷何者較有效。",
+   "summary_provider": "openai",
+   "summary_model": "gpt-6.1-sol",
+   "summary_usage": {
+    "input_tokens": 3080,
+    "input_tokens_details": {
+     "cache_write_tokens": 3077,
+     "cache_write_tokens_details": {
+      "ttl_12h_tokens": 0,
+      "ttl_30m_tokens": 3077
+     },
+     "cached_tokens": 0
+    },
+    "output_tokens": 1385,
+    "output_tokens_details": {
+     "reasoning_tokens": 186
+    },
+    "total_tokens": 4465
+   },
+   "added_at": "2026-11-28T11:47:18+08:00"
+  },
+  {
+   "pmid": "43101057",
+   "title": "Eosinophils in cancer immunity: context-dependent plasticity, biomarker potential, and therapeutic opportunities",
+   "journal": "Front Immunol",
+   "journal_full": "Frontiers in immunology",
+   "issn": "1664-3224",
+   "issn_linking": "1664-3224",
+   "impact_factor": 7.0,
+   "if_year": "2026",
+   "year": "2026",
+   "month": "",
+   "doi": "10.7150/thno.54546",
+   "ptype": "Review",
+   "ptype_list": [
+    "Review"
+   ],
+   "authors": "Li N, Chen W, Zeng Y, Wang N, Wang J",
+   "abstract": "Eosinophils, traditionally associated with type 2 immunity, are increasingly recognized as context-dependent regulators of cancer immunity. Their effects are not intrinsically anti-tumorigenic or pro-tumorigenic but are shaped by five partially distinct dimensions of context: tumor type and stage, anatomical compartment and microlocalization, cytokine milieu and activation state, the circulating-versus-tissue compartment, and treatment exposure. This Review critically synthesizes mechanistic and clinical evidence defining this functional plasticity, with explicit separation of murine and human evidence throughout. Eosinophils can directly kill tumor cells through granule proteins and reactive oxygen species, recruit and activate cytotoxic lymphocytes, promote vascular normalization, and participate in interleukin-33-dependent anti-tumor circuits. In other settings, they can facilitate metastatic dissemination, angiogenesis, tissue remodeling, and immune suppression. These opposing functions help explain the heterogeneous clinical associations reported across malignancies. Tissue eosinophils at the invasive tumor front are associated with longer time to recurrence in colorectal cancer, whereas peripheral eosinophil dynamics have emerged as candidate biomarkers during immune checkpoint inhibitor therapy in non-small cell lung cancer; eosinophilic malignant pleural effusion may also define a distinct prognostic subgroup. We critically distinguish prognostic, predictive, and pharmacodynamic biomarker claims, and emphasize that most reported associations remain prognostic rather than demonstrated predictors of treatment benefit. We further discuss therapeutic opportunities involving the interleukin-5/interleukin-33/eotaxin axis, induced eosinophils, and eosinophil-assisted cellular therapy, graded by their level of clinical maturity and weighed against the risks of systemic eosinophil activation. We argue that clinically useful eosinophil biomarkers will require integration of abundance with phenotype, spatial localization, tissue compartment, and treatment context. This framework clarifies when eosinophils are protective, harmful, or therapeutically exploitable and highlights priorities for prospective human studies in cancer immunology and precision immunotherapy.",
+   "watched": [],
+   "related": [
+    {
+     "pmid": "42979116",
+     "date": "2026-11-05",
+     "title_zh": "嗜酸性球在自體免疫疾病中的角色：情境依賴的致病機轉、功能異質性與治療轉譯",
+     "score": 2,
+     "one_liner": "本綜述跨自體免疫疾病整理嗜酸性球角色；IBD證據仍以觀察或臨床前研究為主，未報量化效應。",
+     "sim": 0.226
+    },
+    {
+     "pmid": "42979116",
+     "date": "2026-11-06",
+     "title_zh": "嗜酸性球在自體免疫疾病中的角色：情境依賴的致病機轉、功能異質性與治療轉譯",
+     "score": 2,
+     "one_liner": "本綜述跨自體免疫疾病整理嗜酸性球角色；IBD證據仍以觀察或臨床前研究為主，未報量化效應。",
+     "sim": 0.226
+    },
+    {
+     "pmid": "42967492",
+     "date": "2026-11-03",
+     "title_zh": "Interleukin-37在癌症中的角色：腫瘤免疫、預後與治療標靶的情境依賴性作用",
+     "score": 2,
+     "one_liner": "在多癌別文獻（人數未報）中，整理IL-37高低表現與預後的關聯，方向依癌別而異，未報量化效應。",
+     "sim": 0.195
+    }
+   ],
+   "title_zh": "癌症免疫中的嗜酸性球：情境依賴的可塑性、生物標記潛力與治療契機",
+   "abstract_zh": "嗜酸性球傳統上被認為與第二型免疫相關，如今愈來愈被視為癌症免疫中具有情境依賴性的調節者。其作用本質上並非抗腫瘤或促腫瘤，而是受到五個部分相異的情境面向所塑造：腫瘤類型與分期、解剖區室與微觀定位、細胞激素環境與活化狀態、循環與組織區室的差異，以及治療暴露。本綜述批判性地整合界定此功能可塑性的機轉與臨床證據，並在全文中明確區分小鼠與人類證據。嗜酸性球可透過顆粒蛋白與活性氧物種直接殺死腫瘤細胞、招募並活化細胞毒性淋巴球、促進血管正常化，以及參與介白素-33依賴的抗腫瘤迴路。在其他情境下，嗜酸性球則可能促進轉移播散、血管新生、組織重塑與免疫抑制。這些相反的功能有助於解釋不同惡性腫瘤中所報告之臨床關聯的異質性。在大腸直腸癌中，位於腫瘤侵犯前緣的組織嗜酸性球與較長的復發時間相關；而在非小細胞肺癌接受免疫檢查點抑制劑治療期間，周邊血嗜酸性球的動態變化已成為候選生物標記；嗜酸性球性惡性肋膜積液也可能界定出預後不同的亞群。我們批判性地區分預後性、預測性與藥效動態生物標記的主張，並強調多數已報告的關聯仍屬預後性，而非已證實可預測治療效益的指標。我們進一步討論涉及介白素-5／介白素-33／嗜酸性球趨化因子軸、誘導型嗜酸性球，以及嗜酸性球輔助細胞治療的治療契機，依其臨床成熟度分級，並權衡全身性嗜酸性球活化的風險。我們主張，具有臨床實用性的嗜酸性球生物標記，需要整合其數量、表型、空間定位、組織區室與治療情境。此架構釐清嗜酸性球何時具有保護性、有害性或可供治療利用，並凸顯癌症免疫學與精準免疫治療領域中，前瞻性人體研究的優先方向。",
+   "evidence_level": "綜述",
+   "score": 3,
+   "score_reason": "作者明確區分小鼠與人類證據，以及預後關聯與療效預測，具有批判閱讀價值；但摘要未提供量化效應或可直接改變大腸直腸癌處置的臨床驗證，全文閱讀優先度偏低。",
+   "relevance": "中度相關",
+   "relevance_why": "涉及大腸直腸癌侵犯前緣嗜酸性球與復發的關聯，但主要內容仍是跨癌別免疫機轉與早期轉譯。",
+   "novelty": "仍屬早期",
+   "one_liner": "在多癌別文獻（人數未報）中，整理嗜酸性球不同情境與預後的關聯，未報量化效應。",
+   "action": "目前不需改變做法；勿僅憑血中或腫瘤嗜酸性球多寡，調整大腸直腸癌治療或追蹤。",
+   "pico": {
+    "P": "涵蓋大腸直腸癌、非小細胞肺癌及其他惡性腫瘤的機轉與臨床文獻；研究篇數及總人數未報，包含小鼠與人類證據。",
+    "I": "嗜酸性球數量、表型、空間定位、所在區室及治療期間動態；另討論相關治療策略。",
+    "C": "無單一統一對照組；各研究比較條件未於摘要交代。",
+    "O": "未指定單一主要終點；討論復發時間、預後、治療效益預測、生物標記價值及治療安全性。"
+   },
+   "effects": [],
+   "key_numbers": [
+    "大腸直腸癌復發：未報人數、絕對復發率或效應值",
+    "肺癌免疫治療：未報絕對反應率或預測準確度",
+    "相關治療策略：未報人體絕對效益或不良事件率"
+   ],
+   "cautions": [
+    "預後相關不等於可預測治療效益，更不代表調控嗜酸性球有效。",
+    "血中與腫瘤侵犯前緣的嗜酸性球不可互代，跨癌別方向亦可能相反。",
+    "摘要未報樣本數、絕對風險、效應值或信賴區間，無法判斷效益大小。"
+   ],
+   "unassessable": [
+    "文獻搜尋範圍、納入排除標準與是否採系統性方法",
+    "納入研究的數量、樣本數、研究設計與偏誤風險",
+    "人體預後研究對分期、治療及其他混雜因子的調整",
+    "生物標記閾值、量測再現性與獨立外部驗證",
+    "各臨床研究的追蹤長度、失訪率及缺失資料處理",
+    "相關介入試驗的分派隱蔽、盲法、ITT分析與試驗註冊",
+    "作者利益衝突與資金來源",
+    "治療成本與成本效益"
+   ],
+   "context_verdict": "延伸前作",
+   "context": "相較前兩篇同題的自體免疫疾病嗜酸性球綜述，本篇將情境依賴與功能異質性的討論延伸至癌症，加入大腸直腸癌侵犯前緣定位及免疫治療生物標記的議題。這是疾病場景與轉譯框架的延伸，並非對前作臨床療效的直接驗證；IL-37綜述則無直接可比結果。",
+   "summary_provider": "openai",
+   "summary_model": "gpt-6.1-sol",
+   "summary_usage": {
+    "input_tokens": 3209,
+    "input_tokens_details": {
+     "cache_write_tokens": 3206,
+     "cache_write_tokens_details": {
+      "ttl_12h_tokens": 0,
+      "ttl_30m_tokens": 3206
+     },
+     "cached_tokens": 0
+    },
+    "output_tokens": 1978,
+    "output_tokens_details": {
+     "reasoning_tokens": 318
+    },
+    "total_tokens": 5187
+   },
+   "added_at": "2026-11-28T11:47:18+08:00"
+  },
+  {
+   "pmid": "43102731",
+   "title": "Anatomical stratification and robot-assisted radical prostatectomy for prostate cancer after colorectal cancer surgery",
+   "journal": "J Robot Surg",
+   "journal_full": "Journal of robotic surgery",
+   "issn": "1863-2491",
+   "issn_linking": "1863-2483",
+   "impact_factor": 4.2,
+   "if_year": "2026",
+   "year": "2026",
+   "month": "Nov",
+   "doi": "10.1016/j.eururo.2016.01.026",
+   "ptype": "Review",
+   "ptype_list": [
+    "Review"
+   ],
+   "authors": "Liu S, He Y, Gu Z",
+   "abstract": "Colorectal cancer (CRC) and prostate cancer (PCa) are the most common malignancies of the digestive and genitourinary tracts in men, respectively, and their coexistence is increasing as populations age and survival improves. Second primary PCa is the most frequent second primary malignancy among male CRC survivors, yet current guidelines provide no dedicated recommendations for diagnosis or treatment in this setting. Pelvic anatomy after CRC surgery is not uniform: the prior colorectal procedure determines the relationship between the colorectal anastomosis and the posterior aspect of the prostate, and therefore whether the Denonvilliers fascia-anterior rectal space is preserved, scarred or absent. This variable is the principal determinant of surgical difficulty and approach choice and can be assessed preoperatively. Drawing on a SEER analysis and published evidence, this review summarises the epidemiological association and shared mechanisms of the two tumours (host and metabolic factors, molecular pathways, genetic susceptibility and treatment-related second primaries), describes procedure-specific anatomical and functional changes, and proposes an approach-selection matrix defined by two independent axes: abdominal access difficulty and posterior-plane risk. Transperitoneal, extraperitoneal, single-port transvesical and transperineal routes are compared, followed by a seven-step surgical framework for robot-assisted radical prostatectomy, together with oncological and functional outcomes, complications and centre-level quality control. The reverse challenge of CRC developing after PCa treatment, and the limitations of a predominantly retrospective evidence base, are also discussed. The resulting anatomy-based framework links the pre-treatment colorectal history to a reproducible diagnostic and surgical strategy for PCa in CRC survivors.",
+   "watched": [],
+   "related": [],
+   "title_zh": "大腸直腸癌手術後攝護腺癌的解剖分層與機器人輔助根除性攝護腺切除術",
+   "abstract_zh": "大腸直腸癌（CRC）與攝護腺癌（PCa）分別是男性消化道及泌尿生殖道最常見的惡性腫瘤，隨著人口老化及存活改善，兩者並存的情形日益增加。第二原發性PCa是男性CRC存活者最常見的第二原發惡性腫瘤，但現行指引尚未針對此情境提供專門的診斷或治療建議。CRC手術後的骨盆解剖並非一致：先前的大腸直腸手術方式決定大腸直腸吻合處與攝護腺後方的相對關係，進而決定Denonvilliers筋膜—直腸前方間隙是保留、瘢痕化，或已不存在。此變項是手術難度與入路選擇的主要決定因素，且可於術前評估。本綜述依據一項SEER分析及已發表證據，彙整兩種腫瘤的流行病學關聯與共同機轉（宿主及代謝因素、分子路徑、遺傳易感性，以及治療相關的第二原發癌），描述各種手術特有的解剖及功能變化，並提出由兩個獨立軸線界定的入路選擇矩陣：腹部進入難度與後方剝離平面風險。本文比較經腹膜、腹膜外、單孔經膀胱及經會陰入路，接著提出機器人輔助根除性攝護腺切除術的七步驟手術架構，並討論腫瘤學與功能性結果、併發症及中心層級的品質管控。本文亦討論PCa治療後發生CRC的反向挑戰，以及證據基礎主要來自回溯性研究的限制。最終形成的解剖導向架構，將治療前的大腸直腸手術病史，連結至CRC存活者發生PCa時可重現的診斷與手術策略。",
+   "evidence_level": "綜述",
+   "score": 5,
+   "score_reason": "提供跨科手術規劃的實用解剖架構，遇到CRC術後新診斷PCa的個案時值得讀全文。惟證據主要為回溯性研究，摘要未提供比較性效應數據或架構驗證，尚不足以判定最佳入路。",
+   "relevance": "中度相關",
+   "relevance_why": "直接涉及CRC術後骨盆解剖與跨科手術風險，但主要治療介入屬泌尿科攝護腺手術。",
+   "novelty": "仍屬早期",
+   "one_liner": "在CRC術後PCa族群（人數未報）中，比較4種手術入路，提出雙軸解剖選路架構，未量化效益。",
+   "action": "遇CRC術後新診斷PCa，先調閱既往術式與吻合位置，與泌尿科共同評估入路，勿據此認定最佳術式。",
+   "pico": {
+    "P": "CRC手術後發生PCa的男性；綜述納入研究數與總人數未於摘要提供。",
+    "I": "依腹部進入難度及後方剝離平面風險分層，規劃機器人輔助根除性攝護腺切除術。",
+    "C": "概念性比較經腹膜、腹膜外、單孔經膀胱與經會陰入路；摘要未提供正式對照組資料。",
+    "O": "討論手術難度、腫瘤學與功能性結果、併發症及中心品質管控；未指定主要與次要結果。"
+   },
+   "effects": [],
+   "key_numbers": [
+    "選路矩陣含2軸：腹部進入難度、後方剝離平面風險",
+    "比較4種入路；摘要未提供各入路病例數",
+    "提出7步驟手術架構；未報效應值或陰性比較結果"
+   ],
+   "cautions": [
+    "證據主要為回溯性研究，入路比較易受選案與中心經驗影響。",
+    "摘要未報事件數、絕對發生率或信賴區間，無法量化利弊。",
+    "解剖選路架構未呈現驗證結果，不能視為已證實改善預後。"
+   ],
+   "unassessable": [
+    "文獻搜尋策略、納入排除標準及是否系統性搜尋",
+    "納入研究數、總樣本數及研究間重疊情形",
+    "SEER分析的設計、樣本數、調整變項與具體結果",
+    "原始研究的偏誤風險評估與混雜控制",
+    "各入路的腫瘤學、功能性及併發症絕對結果",
+    "追蹤期間、失訪率及結果定義的一致性",
+    "解剖分層的評估方法、觀察者一致性及外部驗證",
+    "綜述計畫註冊、資金來源及利益衝突",
+    "成本與台灣醫療環境的可行性分析"
+   ],
+   "context_verdict": "無相關前作",
+   "context": "無相關前作",
+   "summary_provider": "openai",
+   "summary_model": "gpt-6.1-sol",
+   "summary_usage": {
+    "input_tokens": 2827,
+    "input_tokens_details": {
+     "cache_write_tokens": 2824,
+     "cache_write_tokens_details": {
+      "ttl_12h_tokens": 0,
+      "ttl_30m_tokens": 2824
+     },
+     "cached_tokens": 0
+    },
+    "output_tokens": 1709,
+    "output_tokens_details": {
+     "reasoning_tokens": 305
+    },
+    "total_tokens": 4536
+   },
+   "added_at": "2026-11-28T11:47:18+08:00"
+  }
+ ]
+}
