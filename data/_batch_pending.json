@@ -1,0 +1,124 @@
+{
+ "batch_id": null,
+ "date": "2026-11-29",
+ "submitted_at": "2026-11-29T10:54:25+08:00",
+ "provider": "openai",
+ "model": "gpt-6.1-sol",
+ "papers": [
+  {
+   "pmid": "43102909",
+   "title": "ACOD1 counteracts inflammatory programming in intestinal monocyte-derived cells during inflammatory bowel disease",
+   "journal": "Sci Immunol",
+   "journal_full": "Science immunology",
+   "issn": "2470-9468",
+   "issn_linking": "2470-9468",
+   "impact_factor": 16.4,
+   "if_year": "2026",
+   "year": "2026",
+   "month": "Nov",
+   "doi": "10.1126/sciimmunol.aec6061",
+   "ptype": "Journal Article",
+   "ptype_list": [],
+   "authors": "Jones G, Drury B, Alegbe T, Harris B, Krzak M, Thompson E",
+   "abstract": "Monocytes not only replenish intestinal macrophages in health but also accumulate in diseases such as inflammatory bowel disease (IBD). The heterogeneity of intestinal monocyte-derived cells and the molecular pathways governing their behavior across these contexts remain unclear. Here, we identify a discrete monocyte-derived population expanded in human IBD that is marked by CD319, CD274, and CCRL2 expression, is enriched for IBD susceptibility genes, and exhibits hyperinflammatory behavior. We demonstrate concurrent induction of regulatory features within this population, including selective expression of aconitate decarboxylase 1 (ACOD1), which restrained inflammatory behavior. We identify that this regulatory program was induced locally in the inflamed intestine through cell-intrinsic IFN-γ receptor signaling. Loss of Acod1 in mice led to heightened proinflammatory responses within monocytic cells and increased susceptibility to colitis. Thus, IFN-γ instructs elicited monocyte-derived cells to mount simultaneous proinflammatory and regulatory programs, with ACOD1 acting as an intrinsic brake to prevent excessive responses.",
+   "watched": [],
+   "related": []
+  },
+  {
+   "pmid": "43098999",
+   "title": "SIRT1-mediated deacetylation of Lysyl-tRNA synthetase reprograms lipid metabolism to promote colorectal tumorigenesis",
+   "journal": "Cell Death Dis",
+   "journal_full": "Cell death & disease",
+   "issn": "2041-4889",
+   "issn_linking": "",
+   "impact_factor": 12.2,
+   "if_year": "2026",
+   "year": "2026",
+   "month": "Sep",
+   "doi": "10.1038/s41467-019-12909-9",
+   "ptype": "Journal Article",
+   "ptype_list": [],
+   "authors": "Li C, Wang Q, Liu K, Yao S, Fei B, Huang Z",
+   "abstract": "Aminoacyl-tRNA synthetases (AARSs) have long been recognized for their canonical role in protein synthesis, catalyzing the attachment of amino acids to their cognate tRNAs. However, accumulating evidence has revealed that many AARSs also exert non-canonical functions under various physiological and pathological conditions. Despite this, the specific contributions of AARSs to tumorigenesis remain poorly understood. In this study, we demonstrated that lysyl-tRNA synthetase (LysRS), a key member of the AARS family, is significantly overexpressed in colorectal cancer (CRC) and associated with poor prognosis. Mechanistically, LysRS undergoes reversible acetylation at K175 and K249, which regulates its ubiquitination and stability. Specifically, PCAF-mediated acetylation promotes LysRS ubiquitination and degradation, whereas SIRT1-mediated deacetylation, particularly under glucose starvation, enhances LysRS stability and increases its nuclear accumulation. Within the nucleus, LysRS physically interacts with the transcriptional coactivator PGC-1β and drives the expression of fatty acid oxidation (FAO)-related genes, including MCAD, LCAD, and CPT1A, thereby enabling metabolic adaptation to nutrient stress. Functionally, a deacetylation-mimetic LysRS mutant (2KR) enhances FAO activity, suppresses lipid droplet accumulation, and accelerates tumor growth in vivo. Importantly, pharmacological blockade of FAO largely abolished the tumor-promoting effect of the 2KR mutant in a xenograft model. Collectively, our findings uncover a previously unrecognized SIRT1-LysRS-PGC-1β axis that drives CRC progression through metabolic reprogramming, and highlight LysRS acetylation as a potential prognostic biomarker and therapeutic target in CRC.",
+   "watched": [],
+   "related": [
+    {
+     "pmid": "42918774",
+     "date": "2026-10-25",
+     "title_zh": "LncRNA HITT 藉由穩定 SIRT6 限制 H3/H4 乙醯化並抑制大腸直腸癌生長",
+     "score": 3,
+     "one_liner": "在大腸直腸癌細胞及體內模型（樣本數未報）中，HITT搭配MDL-800抑制生長；對照與效應量未報。",
+     "sim": 0.154
+    }
+   ]
+  },
+  {
+   "pmid": "43099000",
+   "title": "HMGCS2-mediated ketogenesis maintains intestinal barrier in inflammatory bowel disease by inhibiting ferroptosis",
+   "journal": "Cell Death Dis",
+   "journal_full": "Cell death & disease",
+   "issn": "2041-4889",
+   "issn_linking": "",
+   "impact_factor": 12.2,
+   "if_year": "2026",
+   "year": "2026",
+   "month": "Sep",
+   "doi": "10.2147/JIR.S509875",
+   "ptype": "Journal Article",
+   "ptype_list": [],
+   "authors": "Han J, Li X, Wang Y, Yang G, Zheng S, Lin L",
+   "abstract": "Complete mucosal healing is a key therapeutic goal in inflammatory bowel disease (IBD). While ferroptosis-mediated epithelial cell death is known to compromise the mucosal barrier as the cornerstone of mucosal healing, the precise mechanisms driving this process during IBD pathogenesis remain to be fully elucidated. In this study, we discover that the mitochondrial metabolic enzyme 3-hydroxy-3-methylglutaryl-CoA synthase-2 (HMGCS2) expression is downregulated in the inflamed intestinal tissues of patients with IBD and in colitis mice. Intestinal epithelial-specific Hmgcs2 knockout (Hmgcs2INT-KO) accelerates colitis progression and disrupts the mucosal barrier. Hmgcs2INT-KO mice exhibit characteristic ferroptotic mitochondrial changes and elevated lipid reactive oxygen species and iron. Ketone ester (KE), the extra supplement of HMGCS2 product β-hydroxybutyrate (BHB), reverses the effects of Hmgcs2 deficiency on epithelial ferroptosis and the mucosal barrier in colitis. Mechanistically, HMGCS2 functions as a metabolic regulator that upregulates protein kinase C epsilon (PKC-ε) expression via histone H3 lysine 9 β-hydroxybutyrylation (H3K9bhb). This epigenetic event triggers the PKC-ε/YAP/TFRC axis to inhibit ferroptosis and safeguard the mucosal barrier. Thus, HMGCS2-mediated ketogenesis protects the intestinal mucosal barrier by epigenetically inhibiting epithelial ferroptosis, highlighting HMGCS2 as a promising therapeutic target in IBD.",
+   "watched": [],
+   "related": []
+  },
+  {
+   "pmid": "43102356",
+   "title": "DNA Damage Repair Systems in 5-Fluorouracil Resistance of Colorectal Cancer: Mechanistic Insights and Therapeutic Intervention Strategies",
+   "journal": "J Vis Exp",
+   "journal_full": "Journal of visualized experiments : JoVE",
+   "issn": "1940-087X",
+   "issn_linking": "1940-087X",
+   "impact_factor": null,
+   "if_year": "2026",
+   "year": "2026",
+   "month": "Nov",
+   "doi": "10.3791/73831",
+   "ptype": "Video-Audio Media, Review",
+   "ptype_list": [
+    "Video-Audio Media",
+    "Review"
+   ],
+   "authors": "Tang D, Yu Y, Xu P, Wang X, Liu S",
+   "abstract": "5-Fluorouracil (5-FU) is a cornerstone chemotherapeutic agent for colorectal cancer; however, primary and acquired resistance remain major barriers to effective 5-FU-based therapy. The review focuses on evidence linking DDR alterations to 5-FU response or resistance in colorectal cancer (CRC) and frames the literature according to molecular context, direct versus extrapolated evidence, and preclinical, exploratory clinical, or established clinical status. 5-FU induces cytotoxic stress through multiple mechanisms, including thymidylate synthase inhibition, disruption of nucleotide metabolism, incorporation of uracil and fluorinated metabolites into DNA, and induction of DNA damage and replication stress. Adaptive alterations in major DNA damage response (DDR) components, including mismatch repair (MMR), base excision repair (BER), homologous recombination (HR), non-homologous end joining (NHEJ), and DNA polymerase theta-mediated end joining (TMEJ), together with context-dependent contributions from nucleotide excision repair (NER)-associated factors, may enable tumor cells to repair or tolerate DNA lesions and sustain survival under therapeutic pressure. DDR-related targets, including PARP, APE1, POLQ, WRN, ATR, CHK1, and WEE1, have emerged as potential therapeutic targets for enhancing 5-FU sensitivity in selected molecular contexts. Translational approaches, including immunotherapy, organoid-based drug sensitivity testing, circulating tumor DNA monitoring, and single-cell and spatial omics, provide complementary tools for investigating biomarker-guided treatment strategies and resistance evolution. This review examines how DDR alterations contribute to 5-FU resistance in colorectal cancer and evaluates DDR-related therapeutic vulnerabilities with emphasis on molecular context, strength of evidence, biomarker stratification, and translational challenges.",
+   "watched": [],
+   "related": [
+    {
+     "pmid": "43035716",
+     "date": "2026-11-17",
+     "title_zh": "癌症 DNA 損傷反應中的表觀轉錄體 RNA 修飾：RNA 命運、基因組維護與治療抗性的機轉連結",
+     "score": 2,
+     "one_liner": "跨癌別機轉綜述，未提供病人數或組間比較，探討RNA修飾如何影響DNA修復與治療抗性。",
+     "sim": 0.214
+    },
+    {
+     "pmid": "43035716",
+     "date": "2026-11-18",
+     "title_zh": "癌症 DNA 損傷反應中的表觀轉錄體 RNA 修飾：RNA 命運、基因組維護與治療抗性的機轉連結",
+     "score": 2,
+     "one_liner": "跨癌別機轉綜述，未提供病人數或組間比較，探討RNA修飾如何影響DNA修復與治療抗性。",
+     "sim": 0.214
+    },
+    {
+     "pmid": "42794557",
+     "date": "2026-09-27",
+     "title_zh": "使大腸直腸癌對PARP抑制劑增敏：生物標記、機轉與聯合治療策略",
+     "score": 2,
+     "one_liner": "本文綜述PARP抑制劑在大腸直腸癌中的抗藥機轉、候選生物標記（TP53、RAD51、MRE11）與聯合增敏策略，尚無臨床數據支持。",
+     "sim": 0.194
+    }
+   ]
+  }
+ ],
+ "submission_id": "08fd8abf33dd4e3fae6dd2f2415a8c22",
+ "state": "preparing"
+}
