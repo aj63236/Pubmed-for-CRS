@@ -1,0 +1,646 @@
+{
+ "batch_id": null,
+ "date": "2026-12-01",
+ "submitted_at": "2026-12-01T18:30:24+08:00",
+ "provider": "openai",
+ "model": "gpt-6.1-sol",
+ "papers": [
+  {
+   "pmid": "43108516",
+   "title": "Application of Intelligent Digital Monitoring for Colorectal Cancer Nutrition: Systematic Review and Meta-Analysis",
+   "journal": "JMIR Mhealth Uhealth",
+   "journal_full": "JMIR mHealth and uHealth",
+   "issn": "2291-5222",
+   "issn_linking": "2291-5222",
+   "impact_factor": 6.3,
+   "if_year": "2026",
+   "year": "2026",
+   "month": "Nov",
+   "doi": "10.1055/s-0043-1771445",
+   "ptype": "Systematic Review, Meta-Analysis",
+   "ptype_list": [
+    "Systematic Review",
+    "Meta-Analysis",
+    "Review"
+   ],
+   "authors": "Cao X, Zhao Y, Niu L, Yang Z, Wang J, Wang L",
+   "abstract": "BACKGROUND: Nutritional problems are common during colorectal cancer (CRC) treatment and recovery; digital technologies may extend nutrition care beyond clinical visits. Intermittent care may miss intake, symptoms, and nutritional status; prior reviews addressed broader digital health or mobile app interventions rather than monitoring-informed CRC nutrition management.\nOBJECTIVE: This review evaluated intelligent digital monitoring-supported nutrition management with respect to anthropometric outcomes, nutritional status, dietary intake, quality of life, and nutrition-related biochemical markers in adults with CRC.\nMETHODS: We searched PubMed, Embase, Web of Science, Scopus, CENTRAL, ProQuest Dissertations and Theses Global, China National Knowledge Infrastructure, Wanfang Data, VIP Database, and SinoMed from inception through June 30, 2026. Eligible interventions required repeated nutrition-related data collection, digitally traceable recording or transmission, and data-informed feedback or action. We included randomized controlled trials (RCTs), nonrandomized comparative studies, prospective cohorts, and prospective single-arm studies. Risk of bias was assessed using Cochrane Risk of Bias 2 (RoB 2) and ROBINS-I (Risk of Bias in Non-Randomized Studies of Interventions) tools. Comparable RCTs were pooled using random-effects models; all other studies were synthesized narratively. Evidence certainty was assessed using the GRADE (Grading of Recommendations Assessment, Development, and Evaluation) approach.\nRESULTS: Ultimately, 14 unique studies from 15 reports (2617 participants), including 7 RCTs, were included; 9 were conducted in China. All RCTs had some concerns; 5 of 7 nonrandomized studies had serious risk of bias. Body weight was synthesized narratively. Patient-Generated Subjective Global Assessment (PG-SGA) scores were lower than in controls (3 RCTs; n=244; mean difference [MD] -1.50, 95% CI -1.85 to -1.15; moderate certainty). Primary analysis showed higher energy intake (2 RCTs; n=138; MD 204.30 kcal/d, 95% CI 191.57 to 217.04; very low certainty), but this finding was not robust in a post hoc small-sample sensitivity analysis (95% CI -379.28 to 787.88; P=.14). Effects were unclear for BMI (3 RCTs; n=305; MD 0.82 kg/m², 95% CI -0.27 to 1.90; low certainty), protein intake (2 RCTs; n=138; MD 20.16 g/d, 95% CI -37.39 to 77.72; I²=74%; very low certainty), quality of life (3 RCTs; n=188; MD 16.82, 95% CI -14.62 to 48.26; I²=95%; very low certainty), albumin (2 RCTs; n=188; MD 4.75 g/L, 95% CI -36.48 to 45.98; I²=98%; very low certainty), and hemoglobin (2 RCTs; n=188; MD 9.36 g/L, 95% CI -104.87 to 123.59; I²=95%; very low certainty).\nCONCLUSIONS: Intelligent digital monitoring-supported nutrition management may improve nutritional status, but effects on energy intake and other outcomes remain uncertain. Monitoring should complement, not replace, professional nutritional assessment and individualized care. Few trials, risk-of-bias concerns, heterogeneity, and geographic concentration limit conclusions; larger multicenter RCTs with standardized outcomes and defined monitoring-feedback components are needed.",
+   "watched": [],
+   "related": [
+    {
+     "pmid": "42613928",
+     "date": "2026-08-20",
+     "title_zh": "數位健康介入對大腸直腸癌（CRC）患者營養狀態與生活品質之影響：隨機對照試驗之系統性回顧與統合分析",
+     "score": 5,
+     "one_liner": "在1210名CRC病人（11篇RCT）中，比較數位健康介入與常規照護，QoL顯著改善（SMD 0.67）但異質性極高，NS無顯著差異。",
+     "sim": 0.247
+    },
+    {
+     "pmid": "42613928",
+     "date": "2026-08-21",
+     "title_zh": "數位健康介入對大腸直腸癌（CRC）患者營養狀態與生活品質（QoL）之影響：隨機對照試驗系統性回顧與統合分析",
+     "score": 4,
+     "one_liner": "在11篇RCT、1210名CRC患者中，數位健康介入對營養狀態無效（MD 2.23, p=.27），QoL中等改善（SMD 0.67, p=.02）但異質性極高。",
+     "sim": 0.247
+    },
+    {
+     "pmid": "42811288",
+     "date": "2026-10-01",
+     "title_zh": "數位健康介入對直腸癌保留括約肌手術後低位前位切除症候群（LARS）之成效：系統性回顧與統合分析",
+     "score": 6,
+     "one_liner": "在8篇研究（7篇納入統合分析）中，比較數位健康介入與常規照護，LARS分數顯著降低（MD -3.00）但QoL異質性極高。",
+     "sim": 0.189
+    }
+   ]
+  },
+  {
+   "pmid": "43111620",
+   "title": "Bromelain supplementation in ulcerative colitis with and without primary sclerosing cholangitis management: a randomized, placebo-controlled, clinical trial",
+   "journal": "Eur J Nutr",
+   "journal_full": "European journal of nutrition",
+   "issn": "1436-6215",
+   "issn_linking": "1436-6207",
+   "impact_factor": 4.5,
+   "if_year": "2026",
+   "year": "2026",
+   "month": "Nov",
+   "doi": "10.1007/s00394-026-04168-4",
+   "ptype": "Randomized Controlled Trial",
+   "ptype_list": [
+    "Randomized Controlled Trial"
+   ],
+   "authors": "Samieyan R, Sadeghi A, Pasand M, Rahmanian M, Mohammadi P, Yari Z",
+   "abstract": "BACKGROUND: Bromelain, a proteolytic enzyme with anti-inflammatory and antioxidant properties, has been investigated as a potential adjunct therapy for ulcerative colitis in experimental studies. This study aimed to evaluate the effects of bromelain supplementation on inflammatory, oxidative, and clinical parameters in UC patients, with and without concomitant primary sclerosing cholangitis (PSC+ and PSC - , respectively).\nMETHODS: In this controlled clinical trial, Seventy patients were assigned to receive either 600 mg bromelain or the same amount of placebo for eight weeks. Serum levels of TNF-α, hs-CRP, TAC, and bilirubin fractions, as well as fecal calprotectin, IBDQ, and SCCAI scores, were measured at baseline and the end of intervention.\nRESULTS: Our analysis showed that bromelain supplementation resulted in a significant reduction in stool calprotectin levels in the PSC- (P < 0.01), a significant reduction in TNF-α in the PSC- groups (P < 0.01), a significant increase in TAC in both PSC- (P < 0.01) and PSC+ (P < 0.01), a significant reduction in indirect bilirubin in PSC+ interventions compared with controls (P = 0.01), a significant increase in both intervention groups (PSC+ and PSC-), and a significant reduction in PSC+ and PSC- patients with UC (P < 0.01).\nCONCLUSIONS: In conclusion, our results indicate that bromelain may act as a complementary therapeutic agent in UC, especially in patients with concurrent PSC, where it can enhance antioxidant capacity and improve clinical outcomes. Further studies are needed to find the optimal dosage in PSC+ and PSC-patients. The study was registered on ClinicalTrials.gov with the registration number NCT06351696 on 2024-04-09.",
+   "watched": [],
+   "related": [
+    {
+     "pmid": "42486598",
+     "date": "2026-07-24",
+     "title_zh": "原發性硬化性膽管炎",
+     "score": 2,
+     "one_liner": "本文綜述PSC之流行病學、自然病史、監測策略，並討論腸道發炎、膽酸療法與微生物群介入等新興治療方向。",
+     "sim": 0.182
+    },
+    {
+     "pmid": "42486598",
+     "date": "2026-07-25",
+     "title_zh": "原發性硬化性膽管炎",
+     "score": 2,
+     "one_liner": "本文為PSC敘述性綜述，概述流行病學、自然病史、監測策略，並介紹膽酸療法、抗纖維化藥物及微生物群介入等新興治療方向。",
+     "sim": 0.182
+    },
+    {
+     "pmid": "42946524",
+     "date": "2026-10-29",
+     "title_zh": "兒童原發性硬化性膽管炎：獨特面向與處置策略",
+     "score": 2,
+     "one_liner": "本篇為兒童PSC綜述，未報樣本數或組間比較，整理診斷、IBD關聯與處置現況。",
+     "sim": 0.181
+    }
+   ]
+  },
+  {
+   "pmid": "43108259",
+   "title": "Robotic versus laparoscopic stapling for rectal transection in rectal cancer surgery: a systematic review and meta-analysis",
+   "journal": "J Robot Surg",
+   "journal_full": "Journal of robotic surgery",
+   "issn": "1863-2491",
+   "issn_linking": "1863-2483",
+   "impact_factor": 4.2,
+   "if_year": "2026",
+   "year": "2026",
+   "month": "Nov",
+   "doi": "10.4103/jmas.jmas_154_22",
+   "ptype": "Systematic Review, Meta-Analysis",
+   "ptype_list": [
+    "Systematic Review",
+    "Meta-Analysis",
+    "Comparative Study",
+    "Review"
+   ],
+   "authors": "Magalhães I, de Oliveira Paixão F, Averbach P",
+   "abstract": "PURPOSE: Robotic articulating staplers were introduced to overcome the poor manoeuvrability of laparoscopic staplers in the narrow pelvis, on the hypothesis that fewer cartridge firings reduce anastomotic leakage. They are costly, and the hybrid alternative remains widely practised. This review compared both staplers, with the number of stapler firings and anastomotic leakage as primary outcomes.\nMETHODS: PubMed, Embase and Cochrane CENTRAL were searched to June 2026 for comparative studies of robotic versus conventional laparoscopic staplers for rectal transection in rectal cancer surgery. Random-effects meta-analysis (restricted maximum likelihood, Knapp-Hartung) pooled odds ratios and risk differences. Risk of bias used RoB 2 and ROBINS-I V2; certainty, GRADE.\nRESULTS: Six cohorts were included: one randomised trial, five non-randomised, 753 patients. Anastomotic leakage occurred in 11/322 (3.4%) robotic and 30/431 (7.0%) laparoscopic transections: odds ratio 0.50 (95% confidence interval 0.23-1.10); risk difference - 3.7% (- 6.8 to - 0.6). The number of stapler firings differed by - 0.37 (- 0.80 to 0.06); three or more cartridges were needed less often in all three reporting cohorts (odds ratio 0.29, 0.05-1.55). Intervals for operative time, hospital stay, distal margin, stoma and conversion included the null. Complications could not be pooled: four cohorts, four constructs. Certainty was very low to moderate.\nCONCLUSION: Point estimates favoured robotic stapling, but the primary analyses did not exclude the null and the absolute leakage estimate was sensitive to excluding either of the two largest cohorts. All cohorts used the EndoWrist stapler. Whether robotic staplers reduce anastomotic leakage remains uncertain and requires adequately powered contemporaneous comparisons.\nTRIAL REGISTRATION: CRD420261386452, registered 5 August 2026, after the database searches and before data extraction. No funding was received.",
+   "watched": [],
+   "related": [
+    {
+     "pmid": "42900273",
+     "date": "2026-10-21",
+     "title_zh": "達文西 Xi 與 Si 機器人手術系統用於直腸癌手術之圍手術期與腫瘤學結果比較：系統性回顧與統合分析",
+     "score": 6,
+     "one_liner": "在843名直腸癌病人中，比較Xi與Si，手術時間差−27.7分鐘，未達顯著。",
+     "sim": 0.251
+    },
+    {
+     "pmid": "42900273",
+     "date": "2026-10-22",
+     "title_zh": "達文西 Xi 與 Si 機器人手術系統用於直腸癌手術之圍手術期與腫瘤學結果比較：系統性回顧與統合分析",
+     "score": 6,
+     "one_liner": "在843名直腸癌病人中，比較Xi與Si，手術時間差−27.7分鐘，未達顯著。",
+     "sim": 0.251
+    },
+    {
+     "pmid": "42803842",
+     "date": "2026-09-29",
+     "title_zh": "新輔助化放療後直腸癌手術：機器人與腹腔鏡手術之比較",
+     "score": 5,
+     "one_liner": "在6,538名nCRT後直腸癌病人的統合分析中，比較機器人與腹腔鏡TME，轉開腹率降低(RR 0.38)但手術時間增加37分鐘，其餘結果無差異。",
+     "sim": 0.244
+    }
+   ]
+  },
+  {
+   "pmid": "43111256",
+   "title": "Impact of surgical approach on postoperative sexual function in patients with rectal cancer: a pairwise PRISMA-accordant systematic review and meta-analysis",
+   "journal": "J Sex Med",
+   "journal_full": "The journal of sexual medicine",
+   "issn": "1743-6109",
+   "issn_linking": "1743-6095",
+   "impact_factor": 3.6,
+   "if_year": "2026",
+   "year": "2026",
+   "month": "Nov",
+   "doi": "10.1093/jsxmed/qdag353",
+   "ptype": "Systematic Review, Meta-Analysis",
+   "ptype_list": [
+    "Systematic Review",
+    "Meta-Analysis"
+   ],
+   "authors": "Farooqi M, Sherwani M, Horrell E, Younan S, Hawkins A, Farooqi N",
+   "abstract": "INTRODUCTION: Patients with rectal cancer who undergo total mesorectal excision (TME) may experience various degrees of sexual dysfunction postoperatively. The choice of surgical approach (Laparoscopic, Robotic, Open, and Trans-anal) may impact the incidence of sexual dysfunction in these patients, though the best approach is still unclear. We aim to compare the impact of the surgical approach on postoperative sexual function in patients with rectal cancer.\nMETHODS: In compliance with PRIMSA standards, we systematically searched multiple databases. Only studies that prospectively collected sexual function data using validated questionnaires were included in our analysis. Quality assessment was carried out to ensure the quality of the included studies. Data were systematically extracted and tabulated. A meta-analysis comparing postoperative sexual function after robotic and laparoscopic surgery was done.\nRESULTS: We included 24 studies, encompassing 4016 patients. On systematic review, most studies reported better postoperative sexual function with the robotic approach compared to the other three approaches. On meta-analysis, female sexual function was better in the robotic group as compared to the laparoscopic group at both 6 months [MD: 2.68, 95% CI 1.41-3.95 (I2 = 0%)] and 12 months [MD: 2.49, 95% CI 0.70-4.28 (I2 = 0%)], while there was no significant difference in male sexual function between the robotic and laparoscopic approaches at 12 months postoperatively [MD: 0.80, 95% CI -0.19, 2.63 (I2 = 0%)], with unclear results at 6 months.\nDISCUSSION: Compared to other approaches, robotic surgery appears to be associated with better postoperative sexual function following rectal cancer surgery, with more consistent evidence of benefit in female patients, while findings in male patients were less consistent on meta-analysis.\nPROSPERO REGISTRATION: CRD42024545901.",
+   "watched": [],
+   "related": [
+    {
+     "pmid": "42665960",
+     "date": "2026-08-30",
+     "title_zh": "直腸癌多模式治療後性功能障礙結果與報告差異：系統性回顧與敘述性綜合",
+     "score": 5,
+     "one_liner": "在25篇直腸癌研究（4071名病人）中，檢視性功能結果報告方式，發現女性僅佔34.2%，且5篇研究僅限男性分析。",
+     "sim": 0.25
+    },
+    {
+     "pmid": "42665960",
+     "date": "2026-08-31",
+     "title_zh": "直腸癌多模式治療後性功能障礙結果與報告落差：系統性回顧與敘事整合分析",
+     "score": 5,
+     "one_liner": "彙整25篇直腸癌治療研究（n=4071）發現性功能報告存在嚴重性別落差，女性僅佔34.2%且報告常被簡化為總分。",
+     "sim": 0.25
+    },
+    {
+     "pmid": "42474600",
+     "date": "2026-07-21",
+     "title_zh": "2026年直腸癌機器人手術：證據的階層式評析",
+     "score": 6,
+     "one_liner": "敘述性綜述整合REAL試驗等證據，指出機器人TME於中低位直腸癌3年局部復發率1.6% vs. 4.0%優於腹腔鏡。",
+     "sim": 0.212
+    }
+   ]
+  },
+  {
+   "pmid": "43107949",
+   "title": "Modified ultrasonic scalpel hemorrhoidectomy incorporating figure-eight closure versus conventional hemorrhoidectomy for mixed hemorrhoids: a randomized controlled trial",
+   "journal": "BMC Surg",
+   "journal_full": "BMC surgery",
+   "issn": "1471-2482",
+   "issn_linking": "1471-2482",
+   "impact_factor": 2.4,
+   "if_year": "2026",
+   "year": "2026",
+   "month": "Sep",
+   "doi": "10.18203/2349-2902.isj20171610",
+   "ptype": "Randomized Controlled Trial, Comparative Study",
+   "ptype_list": [
+    "Randomized Controlled Trial",
+    "Comparative Study"
+   ],
+   "authors": "Yu K, Xue P, Wu J",
+   "abstract": "BACKGROUND: Hemorrhoidectomy remains the mainstay treatment for advanced mixed hemorrhoids; however, postoperative pain, delayed wound healing, and complications remain important concerns after surgery. This study aimed to evaluate the efficacy and safety of a modified ultrasonic scalpel hemorrhoidectomy incorporating figure-eight closure.\nMETHODS: This was a single-center, single-blind, randomized, parallel-controlled trial. A total of 78 patients with grade III-IV mixed hemorrhoids were randomly assigned to undergo either modified ultrasonic scalpel hemorrhoidectomy incorporating figure-eight closure (n = 39) or Milligan-Morgan hemorrhoidectomy (n = 39). The primary outcomes were incision healing time and time to return to normal activities. Secondary outcomes included postoperative pain, complications, anal function, and patient satisfaction. The trial was approved by the institutional ethics committee and registered in the Chinese Clinical Trial Registry (ChiCTR2100047229).\nRESULTS: The intervention group showed significantly shorter incision healing time (P < 0.05) and faster return to normal activities. The intervention group also demonstrated lower resting pain scores at 8 h after operation and lower defecation pain scores on postoperative days 2, 5, 6, and 7 (P < 0.05). In addition, the incidence of urinary retention and postoperative bleeding scores were lower in the intervention group than in the control group (P < 0.05). However, no significant differences were observed in overall clinical efficacy, postoperative anal function, or patient satisfaction (P > 0.05).\nCONCLUSIONS: Modified ultrasonic scalpel hemorrhoidectomy incorporating figure-eight closure was associated with faster wound healing and earlier recovery compared with Milligan-Morgan hemorrhoidectomy. These findings suggest that this technique may provide short-term postoperative benefits; however, further multicenter studies with larger sample sizes and longer follow-up are required to confirm its long-term efficacy and safety.\nTRIAL REGISTRATION: Chinese Clinical Trial Registry, ChiCTR2100047229. Registered on 11 June 2021.",
+   "watched": [
+    "urinary retention",
+    "hemorrhoidectomy",
+    "hemorrhoid"
+   ],
+   "related": [
+    {
+     "pmid": "42755308",
+     "date": "2026-09-19",
+     "title_zh": "單極電燒消融術作為第二至三級痔瘡疾病的微創治療選項",
+     "score": 4,
+     "one_liner": "在61名第II-III級痔瘡患者中，比較切除性痔瘡切除術與單極電燒消融術，MPCA組手術時間及止痛需求較低，但復發3例vs 0例（p=0.102）。",
+     "sim": 0.212
+    },
+    {
+     "pmid": "42755308",
+     "date": "2026-09-20",
+     "title_zh": "單極電燒消融術作為II-III級痔瘡疾病的微創治療選項",
+     "score": 3,
+     "one_liner": "在61名II-III級痔瘡患者中，比較EH（n=32）與MPCA（n=29），MPCA手術時間、止痛需求較少但復發3例vs 0例（p=0.102）。",
+     "sim": 0.212
+    },
+    {
+     "pmid": "42427264",
+     "date": "2026-07-10",
+     "title_zh": "複方亞甲藍（亞甲藍+羅哌卡因）與脂質體布比卡因用於混合痔手術後疼痛控制之比較：基於臨床研究的綜合分析",
+     "score": 4,
+     "one_liner": "在150名混合痔切除術患者中，比較脂質體布比卡因與複方亞甲藍肛周浸潤，發現前者72小時累積疼痛評分及類鴉片需求皆顯著較低。",
+     "sim": 0.192
+    }
+   ]
+  },
+  {
+   "pmid": "43112297",
+   "title": "Hyperthermic Intraperitoneal Chemotherapy Combined with Cytoreductive Surgery and Systemic Therapy Improves Prognosis in Colorectal Cancer with Peritoneal Metastases: An Updated Meta-Analysis",
+   "journal": "Oncology",
+   "journal_full": "Oncology",
+   "issn": "1423-0232",
+   "issn_linking": "0030-2414",
+   "impact_factor": 1.9,
+   "if_year": "2026",
+   "year": "2026",
+   "month": "Nov",
+   "doi": "10.1159/ocl/aebag002",
+   "ptype": "Meta-Analysis",
+   "ptype_list": [
+    "Meta-Analysis"
+   ],
+   "authors": "Hu K, Hu X, Jiang T, Dai X, Wu Y, Xie Z",
+   "abstract": "INTRODUCTION: Patients with colorectal cancer (CRC) and peritoneal metastases (PMs) have a poor prognosis. The efficacy of hyperthermic intraperitoneal chemotherapy (HIPEC) remains controversial. This study aimed to evaluate the efficacy of HIPEC combined with cytoreductive surgery (CRS) and systemic therapy in these patients.\nMETHODS: PubMed, Web of Science, Embase, and the Cochrane Library were searched from their inception to March 2026. The primary outcomes were progression-free survival (PFS) and overall survival (OS). Treatment effects were quantified as pooled hazard ratios (HRs) with 95% confidence intervals (CIs).\nRESULTS: This meta-analysis included 12 studies (2 randomized controlled trials), 9 cohort studies, and 1 case-control study), encompassing >2,700 patients. Pooled analysis showed that the addition of HIPEC significantly improved OS (HR = 0.60, 95% CI: [0.51, 0.70], p < 0.001, I2 = 18.2%), with a 40% reduction in mortality, and significant PFS benefit (HR = 0.51, 95% CI: [0.30, 0.87], p = 0.013, I2 = 76.3%), with a 49% reduction in the risk of progression or death. Subgroup analyses demonstrated consistent OS benefits across regions (Eastern: HR = 0.50, 95% CI: [0.32, 0.78]; Western: HR = 0.62, 95% CI: [0.52, 0.74]) and follow-up durations (<30 months: HR = 0.57, 95% CI: [0.51, 0.63]; ≥30 months: HR = 0.60, 95% CI: [0.42, 0.85]). No significant OS benefit was observed in either the peritoneal cancer index (PCI) <11 (HR = 0.71, p = 0.089) or PCI ≥ 11 (HR = 0.53, p = 0.063) subgroups. Regarding PFS, a significant benefit was observed only in patients with PCI < 11 (HR = 0.74, p = 0.043), whereas no significant difference was found in those with PCI ≥ 11 (HR = 0.45, p = 0.066).\nCONCLUSION: HIPEC combined with CRS and systemic therapy significantly improves prognosis in patients with CRC and PM.",
+   "watched": [],
+   "related": [
+    {
+     "pmid": "42755020",
+     "date": "2026-09-19",
+     "title_zh": "大腸癌腹膜轉移的偵測與治療：COLOPEC試驗與常規照護之比較",
+     "score": 6,
+     "one_liner": "在COLOPEC試驗202人與傾向分數配對之202名常規照護病人中，比較兩者，腹膜轉移偵測率24.4% vs 9.5%但五年OS/DFS無差異。",
+     "sim": 0.304
+    },
+    {
+     "pmid": "42755020",
+     "date": "2026-09-20",
+     "title_zh": "偵測與治療大腸癌腹膜轉移：COLOPEC試驗與常規照護之比較",
+     "score": 6,
+     "one_liner": "在202名COLOPEC試驗（T4/穿孔性大腸癌）與202名傾向配對常規照護病人中，前者腹膜轉移偵測（24.4%）與CRS-HIPEC治療（13.9%）皆較高，但5年OS/DFS無差異。",
+     "sim": 0.304
+    },
+    {
+     "pmid": "42474934",
+     "date": "2026-07-21",
+     "title_zh": "MSI-H/dMMR轉移性大腸直腸癌一線免疫治療對比化療：第三期試驗之系統性回顧與統合分析",
+     "score": 5,
+     "one_liner": "在超過600名MSI-H/dMMR轉移性大腸直腸癌病人中，統合2篇第三期試驗，一線免疫治療較化療顯著改善PFS(HR 0.61)與OS(HR 0.77)。",
+     "sim": 0.185
+    }
+   ]
+  },
+  {
+   "pmid": "43109385",
+   "title": "Effectiveness of a WeChat-Based Self-Compassion Intervention for Patients After Sphincter-Preserving Surgery for Rectal Cancer: Randomized Controlled Trial",
+   "journal": "J Med Internet Res",
+   "journal_full": "Journal of medical Internet research",
+   "issn": "1438-8871",
+   "issn_linking": "1438-8871",
+   "impact_factor": null,
+   "if_year": "2026",
+   "year": "2026",
+   "month": "Nov",
+   "doi": "10.3233/978-1-61499-830-3-131",
+   "ptype": "Randomized Controlled Trial",
+   "ptype_list": [
+    "Randomized Controlled Trial"
+   ],
+   "authors": "Wu C, Hong Q, Liang Y, Hao Y, Chen J, Shu Z",
+   "abstract": "BACKGROUND: Patients after sphincter-preserving surgery (SPS) for rectal cancer often need to manage persistent bowel symptoms during recovery and may experience psychological distress, including loneliness, anxiety, and depressive symptoms. Self-compassion interventions have been used among patients with cancer, but research on digital self-compassion interventions for this population, particularly during home-based recovery after discharge, remains limited.\nOBJECTIVE: This study aimed to evaluate the effect of a WeChat Mini Program-based self-compassion intervention on self-compassion in patients after SPS for rectal cancer. We also examined changes in cancer-related loneliness, anxiety, and depressive symptoms and evaluated intervention feasibility and platform usability.\nMETHODS: From September 2025 to February 2026, we conducted a single-center, two-arm, parallel-group, single-blind randomized controlled trial at a tertiary Grade A hospital in Anhui Province, China. A total of 160 patients were randomized 1:1 to the intervention or control group. The intervention group received a 4-week WeChat Mini Program-based self-compassion intervention, and the control group received routine postoperative follow-up. The primary outcome was self-compassion, and secondary outcomes were cancer-related loneliness, anxiety, and depressive symptoms. Outcomes were assessed at baseline (T0), at the end of the intervention (week 4; T1), 4 weeks after the intervention (week 8; T2), and 8 weeks after the intervention (week 12; T3). Intervention feasibility was evaluated based on task completion and platform use. The System Usability Scale (SUS) was used to assess platform usability among intervention-group participants who completed T3. Generalized estimating equations were used to examine between-group differences in changes over time, and multiple imputation was used for sensitivity analysis of missing data.\nRESULTS: A total of 160 participants were randomized, with 80 in each group. At T1, improvement in self-compassion was greater in the intervention group than in the control group (β=6.13, 95% CI 4.44-7.82; P<.001). This difference remained significant at T2 (β=5.25, 95% CI 3.60-6.90; P<.001) and T3 (β=6.52, 95% CI 4.66-8.38; P<.001). Reductions in cancer-related loneliness, anxiety, and depressive symptoms were also greater in the intervention group at all follow-up time points (all P<.001). Results of the multiple-imputation sensitivity analysis were generally consistent with the primary analysis. In the intervention group, 62 of 80 (77.5%) participants completed at least 75% of the training tasks. Among the 52 intervention-group participants who completed T3, the mean SUS score was 74.13 (SD 8.00), above the benchmark of 68.\nCONCLUSIONS: During home-based recovery after SPS for rectal cancer, the intervention group showed greater improvement in self-compassion and greater reductions in cancer-related loneliness, anxiety, and depressive symptoms than the control group, and these between-group differences were observed at T2 and T3. Further multicenter studies with longer follow-up are needed.",
+   "watched": [],
+   "related": [
+    {
+     "pmid": "42568201",
+     "date": "2026-08-09",
+     "title_zh": "心理行為介入對大腸直腸癌患者癌因性疲憊之效果：一項先導性隨機對照試驗",
+     "score": 3,
+     "one_liner": "在大腸直腸癌治療後患者（n=50）中，比較6週心理行為介入與常規照護，發現CRF顯著改善（p=0.014, g=-0.71），焦慮憂鬱未達顯著。",
+     "sim": 0.172
+    },
+    {
+     "pmid": "42568201",
+     "date": "2026-08-10",
+     "title_zh": "心理行為介入對大腸直腸癌患者癌因性疲憊之影響：一項先導性隨機對照試驗",
+     "score": 3,
+     "one_liner": "在50名治療後大腸直腸癌患者中，比較6週心理行為介入與常規照護，發現CRF顯著減輕（p=0.014，Hedges' g=-0.71）。",
+     "sim": 0.172
+    },
+    {
+     "pmid": "42811288",
+     "date": "2026-10-01",
+     "title_zh": "數位健康介入對直腸癌保留括約肌手術後低位前位切除症候群（LARS）之成效：系統性回顧與統合分析",
+     "score": 6,
+     "one_liner": "在8篇研究（7篇納入統合分析）中，比較數位健康介入與常規照護，LARS分數顯著降低（MD -3.00）但QoL異質性極高。",
+     "sim": 0.167
+    }
+   ]
+  },
+  {
+   "pmid": "43108617",
+   "title": "Transition of Care for Adolescents and Young Adults Living with Obesity: A Systematic Review with Indirect Evidence from Conditions Deemed Being Transferable",
+   "journal": "Obes Facts",
+   "journal_full": "Obesity facts",
+   "issn": "1662-4033",
+   "issn_linking": "1662-4025",
+   "impact_factor": 4.1,
+   "if_year": "2026",
+   "year": "2026",
+   "month": "Nov",
+   "doi": "10.1159/000549333",
+   "ptype": "Systematic Review",
+   "ptype_list": [
+    "Systematic Review"
+   ],
+   "authors": "Torbahn G, Kapp P, Brauchmann J, Laudenbach L, Vanersa N, Accioly Rocha E",
+   "abstract": "INTRODUCTION: Adolescence and early adulthood represent a critical phase for management of chronic diseases, including obesity. To improve transition of care in adolescents and young adults with obesity (AYALwO), the main goal was to summarize the current evidence on transition of care interventions (T-interventions) for obesity management. Anticipating a lack of evidence on T-interventions for AYALwO, we expanded the patient population to include individuals with other chronic diseases that can be appropriately transferred, such as diabetes.\nMETHODS: We searched three databases and one trial registry from 01/2013 to 07/2025 and screened reference lists of included trials, i.e., randomized controlled trials (RCTs) and non-randomized studies of interventions (NRSI) enrolling AYALwO, type 1 diabetes (T1D)/2, and RCTs only for inflammatory bowel disease (IBD), arthritis, or asthma (effects for these populations were considered transferable in case of lack of trials in AYALwO). We evaluated outcomes of T-interventions, e.g., glycated hemoglobin (HbA1c), quality of life, self-management, or transition readiness. The review process was completed by two reviewers independently. Results were synthesized via random-effects meta-analysis or descriptively.\nRESULTS: We included 14 RCTs (n = 9 T1D, n = 2 mixed population, n = 1 IBD, n = 1 arthritis, n = 1 asthma) and 4 NRSI (n = 2 T1D, n = 2 mixed population). Prespecified outcomes were mostly reported infrequently and/or heterogeneously. Effect measures were mostly inconclusive or not meaningful. No effect was shown for HbA1c in seven RCTs (mean difference 0.12% [95% confidence interval -0.59; 0.83]) or in two NRSI. A higher transfer rate by appointment reminders (one RCT) or consultation at the same physician for pediatric and adult care (one RCT) and an improvement of transition readiness for transition-oriented patient education programs (one RCT, one NRSI) were found. Certainty of evidence (CoE) was very low for all outcomes, mainly due to a high risk of bias, indirectness, and imprecision.\nCONCLUSION: We found no trial for AYALwO. Evidence on other chronic diseases was limited, showing that T-interventions lead to improvements in transfer rate or transition readiness (very low CoE). This highlights the need for future research regarding T-interventions in AYALwO.",
+   "watched": [],
+   "related": []
+  },
+  {
+   "pmid": "43112008",
+   "title": "Systematic Review: Key Biomarkers for Colorectal Cancer Management and Trend Analysis of Multi-Omics Studies",
+   "journal": "Asian Pac J Cancer Prev",
+   "journal_full": "Asian Pacific journal of cancer prevention : APJCP",
+   "issn": "2476-762X",
+   "issn_linking": "1513-7368",
+   "impact_factor": null,
+   "if_year": "2026",
+   "year": "2026",
+   "month": "Nov",
+   "doi": "10.31557/APJCP.2026.27.11.3957",
+   "ptype": "Systematic Review",
+   "ptype_list": [
+    "Systematic Review"
+   ],
+   "authors": "Sasikirana W, Oktriani R, Lukitaningsih E, Ratnasari N, Haryana S",
+   "abstract": "BACKGROUND: Biomarker discovery in colorectal cancer (CRC) has been conducted using various omics platforms; however, integrating findings across diverse sample types, methods, and applications remains rare. This study focused on the relationships among biomarkers, sample types, analytical methods, and clinical outcomes to identify a promising biomarker for colorectal cancer.\nMETHODS: A systematic review was conducted using Scopus, ScienceDirect, and PubMed, following the PRISMA guidelines for article screening and selection. The extracted data were then analyzed to map the relationships among biomarkers, sample types, analytical methods, and clinical applications. Candidate biomarkers were identified using a pivot chart. Subsequently, for an integrated metabolomic and transcriptomic study, candidate biomarkers were identified using Joint Pathway Analysis in MetaboAnalyst 6.0.\nRESULTS: Based on the data analysis, most biomarker studies were conducted in silico using omics databases (36%), followed by tissue samples (34%), cell lines (24%), blood (4%), and feces or serum (2%). Samples originating from tissue produced the highest number of detectable biomarkers. Among the 65 transcriptomic studies analyzed, 154 of 265 biomarkers (58%) were found in tissue, including FOXD1, LARS2, and GUCA2A. In proteomic studies, many biomarkers, including CerS4, ITGB3, histone H4, MRC2, and VAPA, were identified using mass spectrometry as the primary analysis platform. Among the 12 proteomic studies analyzed, 38 out of 44 identified biomarkers (80%) were used in prognostic applications, while KRT30 and WNT5a were identified in early-detection applications. Metabolomics identified several metabolites, including oleic acid, choline, and DG 40:4. The integration of transcriptomic and metabolomic data revealed several biomarkers involved in nitrogen metabolism, aminoacyl-tRNA biosynthesis, glutathione metabolism, inositol phosphate metabolism, and arachidonic acid metabolism.\nCONCLUSION: An omics approach is a comprehensive tool for discovering biomarkers in colorectal cancer. These predictive biomarkers may be developed to diagnose CRC and predict outcomes in CRC clinical management.",
+   "watched": [],
+   "related": [
+    {
+     "pmid": "42365416",
+     "date": "2026-06-28",
+     "title_zh": "整合血漿代謝組學與蛋白質組學分析揭示大腸直腸癌濕熱瘀毒證的生物學特徵",
+     "score": 2,
+     "one_liner": "在40名CRC濕熱瘀毒證、40名CRC非此證及40名健康人中，整合蛋白質/代謝組學建立診斷模型，準確率93.33%、敏感度80%、特異度100%。",
+     "sim": 0.154
+    }
+   ]
+  },
+  {
+   "pmid": "43108256",
+   "title": "Referral patterns for locoregional recurrent colon cancer and impact of tertiary care on outcomes",
+   "journal": "Tech Coloproctol",
+   "journal_full": "Techniques in coloproctology",
+   "issn": "1128-045X",
+   "issn_linking": "1123-6337",
+   "impact_factor": 2.6,
+   "if_year": "2026",
+   "year": "2026",
+   "month": "Sep",
+   "doi": "10.1007/s12029-025-01246-4",
+   "ptype": "Multicenter Study",
+   "ptype_list": [
+    "Multicenter Study"
+   ],
+   "authors": "Hochstenbach I, Rademaker E, Kok N, Wijsmuller A, de Reuver P, Melenhorst J",
+   "abstract": "BACKGROUND: Locoregional recurrence (LRR) after segmental colectomy occurs in 4-12% of patients and can present uni- or multifocal at the site of the primary tumor or on the peritoneal surface. Apart from intentional curative treatment of peritoneal recurrence, care for LRR is not centralized in the Netherlands. This study aimed to evaluate referral patterns for LRR and compared oncological outcomes between tertiary and nontertiary hospitals.\nMETHODS: This retrospective cross-sectional cohort study across 50 Dutch hospitals included patients who underwent curative resection of colon cancer in 2014 and 2015 and subsequently developed LRR. Predictors of referral to tertiary care were identified using a multivariable regression. Median overall survival (OS) and 3-year re-LRR incidence were compared between tertiary and nontertiary hospitals.\nRESULTS: A total of 658 patients with LRR were included and 193 (29.3%) were treated with curative intent, of whom 123 (63.7%) were treated at a tertiary center. Independent predictors for referral were peritoneal localization of LRR (odds ratio (OR) 15.9, 95% confidence interval (CI) 7.11-38.9) and age (≥ 70 years OR 0.27, 95% CI 0.11-0.63). Curative intent treatment at tertiary or nontertiary centers showed no significant differences in median OS (37.7 versus 45.0 months, p = 0.944), or 3-year re-LRR (51.8% versus 40.2%, p = 0.274). In the palliative setting, whether patients were discussed at a multidisciplinary team was associated with longer OS (9.6 versus 4.7 months, p < 0.001).\nCONCLUSION: Referral to tertiary centers was predominantly determined by peritoneal localization of recurrence, reflecting the current organization of care in the Netherlands. Following referral, no significant differences in OS or re-recurrence were observed between tertiary and nontertiary hospitals after curative-intent treatment.",
+   "watched": [],
+   "related": [
+    {
+     "pmid": "42755020",
+     "date": "2026-09-19",
+     "title_zh": "大腸癌腹膜轉移的偵測與治療：COLOPEC試驗與常規照護之比較",
+     "score": 6,
+     "one_liner": "在COLOPEC試驗202人與傾向分數配對之202名常規照護病人中，比較兩者，腹膜轉移偵測率24.4% vs 9.5%但五年OS/DFS無差異。",
+     "sim": 0.219
+    },
+    {
+     "pmid": "42755020",
+     "date": "2026-09-20",
+     "title_zh": "偵測與治療大腸癌腹膜轉移：COLOPEC試驗與常規照護之比較",
+     "score": 6,
+     "one_liner": "在202名COLOPEC試驗（T4/穿孔性大腸癌）與202名傾向配對常規照護病人中，前者腹膜轉移偵測（24.4%）與CRS-HIPEC治療（13.9%）皆較高，但5年OS/DFS無差異。",
+     "sim": 0.219
+    },
+    {
+     "pmid": "42543992",
+     "date": "2026-08-04",
+     "title_zh": "某三級醫療中心轉移性大腸直腸癌之臨床病理特徵與預後：一項雙向性觀察研究",
+     "score": 2,
+     "one_liner": "在印度單中心60名mCRC病人中，分析預後因子，發現腹膜轉移（OS HR 2.83）與分化不良（OS HR 3.05）為獨立不良預後因子。",
+     "sim": 0.155
+    }
+   ]
+  },
+  {
+   "pmid": "43111855",
+   "title": "Targeting phosphodiesterase 4 in inflammatory bowel disease: from inflammation to fibrosis",
+   "journal": "J Crohns Colitis",
+   "journal_full": "Journal of Crohn's & colitis",
+   "issn": "1876-4479",
+   "issn_linking": "1873-9946",
+   "impact_factor": 10.3,
+   "if_year": "2026",
+   "year": "2026",
+   "month": "Nov",
+   "doi": "10.1093/ecco-jcc/jjag163",
+   "ptype": "Review",
+   "ptype_list": [
+    "Review"
+   ],
+   "authors": "Fanizzi F, D'Amico F, Jairath V, Peyrin-Biroulet L, Danese S",
+   "abstract": "BACKGROUND: Inflammatory bowel diseases (IBDs), including Crohn's disease (CD) and ulcerative colitis (UC), remain associated with significant unmet needs despite major advances in the available therapeutic armamentarium. Phosphodiesterase 4 (PDE4), a key regulator of intracellular cyclic adenosine monophosphate signaling, has emerged as a promising therapeutic target because of its central role in modulating inflammatory and immune responses.\nMETHODS: The available evidence on PDE4 signaling and inhibition in IBD was reviewed.\nRESULTS: By regulating cAMP degradation, PDE4 influences cytokine production, immune cell activation, epithelial barrier integrity, and tissue remodeling, thereby providing a strong biological rationale for PDE4 inhibition in immune-mediated inflammatory diseases. This review summarizes the molecular basis of PDE4 signaling in intestinal inflammation and critically discusses current preclinical and clinical evidence regarding PDE4 inhibitors in IBD. Experimental studies have consistently demonstrated anti-inflammatory efficacy of PDE4 inhibition, while early clinical trials in UC have provided proof-of-concept evidence supporting the translational relevance of this pathway. However, the clinical development of first-generation PDE4 inhibitors has been limited by inconsistent efficacy and dose-limiting adverse events, particularly gastrointestinal intolerance and central nervous system-related toxicity. Recent advances in medicinal chemistry and drug delivery have promoted the development of next-generation PDE4 inhibitors with improved selectivity, potency and tolerability, including subtype-selective and gut-targeted compounds. Beyond inflammation control, increasing evidence also suggests a potential antifibrotic role of PDE4 inhibition, which may be particularly relevant in fibrostenotic CD, where effective anti-fibrotic therapies remain lacking.\nCONCLUSIONS: Overall, although PDE4 inhibition has not yet translated into an established therapeutic strategy, ongoing development work is encouraging for its future clinical potential in the therapeutic armamentarium for inflammatory bowel disease.",
+   "watched": [],
+   "related": [
+    {
+     "pmid": "42895117",
+     "date": "2026-10-20",
+     "title_zh": "PDE4DIP/Myomegalin 作為高基氏體－中心體支架：區室化訊息傳遞、微管組織與疾病相關路徑重塑",
+     "score": 2,
+     "one_liner": "綜述PDE4DIP跨疾病機轉，未報比較組與樣本數；大腸癌模型提示其促進MEK抑制劑抗藥性，未量化。",
+     "sim": 0.213
+    },
+    {
+     "pmid": "42895117",
+     "date": "2026-10-21",
+     "title_zh": "PDE4DIP/Myomegalin 作為高基氏體－中心體支架：區室化訊息傳遞、微管組織與疾病相關路徑重塑",
+     "score": 2,
+     "one_liner": "綜述PDE4DIP跨疾病機轉，未報比較組與樣本數；大腸癌模型提示其促進MEK抑制劑抗藥性，未量化。",
+     "sim": 0.213
+    },
+    {
+     "pmid": "42694559",
+     "date": "2026-09-06",
+     "title_zh": "ALDH2 透過 PDE4B 調控 p53 突變型大腸直腸癌之 Oxaliplatin 敏感性",
+     "score": 3,
+     "one_liner": "在CRC細胞株與公開資料庫中，發現ALDH2缺失經PDE4B上調造成p53突變型細胞對oxaliplatin產生抗藥性，roflumilast可逆轉此現象。",
+     "sim": 0.205
+    }
+   ]
+  },
+  {
+   "pmid": "43107840",
+   "title": "Glutamine Metabolism in Gastrointestinal Cancers: Insights From Colorectal and Gastric Tumors",
+   "journal": "Cancer Med",
+   "journal_full": "Cancer medicine",
+   "issn": "2045-7634",
+   "issn_linking": "2045-7634",
+   "impact_factor": 3.5,
+   "if_year": "2026",
+   "year": "2026",
+   "month": "Dec",
+   "doi": "10.1002/cam4.72276",
+   "ptype": "Review",
+   "ptype_list": [
+    "Review"
+   ],
+   "authors": "Jiang N, Liu J, Wang Y, Su Y, Li C, Muigano M",
+   "abstract": "Glutamine metabolism is increasingly recognized as a key metabolic feature supporting tumor growth and therapeutic resistance in gastrointestinal cancers. In colorectal and gastric cancers, accumulating evidence indicates a strong dependence on glutamine, driven by coordinated alterations in glutamine transport and intracellular metabolic pathways that sustain biosynthetic activity, redox balance, and immune evasion. Beyond its role in tumor cell-intrinsic metabolism, glutamine reprogramming also influences the tumor microenvironment by limiting nutrient availability to immune cells and promoting stress-adaptive signaling programs. As a result, pharmacological targeting of glutamine metabolism has attracted considerable interest as a therapeutic approach. Glutaminase inhibitors, including CB-839, as well as tumor-selective glutamine antagonists such as the prodrug DRP-104, have shown antitumor effects in preclinical studies and early clinical investigations. However, clinical responses remain variable, reflecting tumor metabolic heterogeneity, adaptive nutrient utilization, and microenvironmental protection mechanisms. These observations underscore the importance of identifying predictive metabolic biomarkers and developing rational combination strategies to enhance therapeutic efficacy. In this review, we summarize recent progress in understanding glutamine metabolism in colorectal and gastric cancers, focusing on molecular regulatory mechanisms, immunometabolic interactions, resistance to metabolic therapies, and translational advances. We also discuss current challenges and future opportunities for exploiting glutamine metabolic vulnerabilities to support the development of more precise treatment strategies in gastrointestinal malignancies.",
+   "watched": [],
+   "related": [
+    {
+     "pmid": "42758364",
+     "date": "2026-09-19",
+     "title_zh": "線粒體代謝物轉運蛋白：大腸直腸癌代謝重編程、表觀遺傳調控與治療脆弱性的交會點",
+     "score": 2,
+     "one_liner": "本綜述整理CRC中線粒體代謝物轉運蛋白（MPC、CIC、SLC1A5_var）於代謝重編程及表觀遺傳調控中的角色，屬機制性討論。",
+     "sim": 0.201
+    },
+    {
+     "pmid": "42758364",
+     "date": "2026-09-20",
+     "title_zh": "粒線體代謝物轉運蛋白：大腸直腸癌代謝重編程、表觀遺傳調控與治療脆弱性的交叉點",
+     "score": 2,
+     "one_liner": "本綜述整理粒線體代謝物轉運蛋白（MPC、CIC、SLC1A5_var）在CRC代謝重編程與表觀遺傳調控中的角色及潛在治療意涵。",
+     "sim": 0.201
+    },
+    {
+     "pmid": "42346101",
+     "date": "2026-06-25",
+     "title_zh": "大腸直腸癌的決定因子：連結生物標記、治療與飲食-微生物軸的整合性免疫代謝框架",
+     "score": 2,
+     "one_liner": "本文為概念性綜述，提出CRC腫瘤-免疫-宿主代謝共同演化的整合框架，強調MSS型CRC免疫治療抗藥的代謝機轉，無臨床數據。",
+     "sim": 0.193
+    }
+   ]
+  },
+  {
+   "pmid": "43112151",
+   "title": "From endocrine physiology to immune-microbiome integration: A bibliometric analysis of research on vitamin D and disease activity in inflammatory bowel disease (1999-2025)",
+   "journal": "Medicine (Baltimore)",
+   "journal_full": "Medicine",
+   "issn": "1536-5964",
+   "issn_linking": "0025-7974",
+   "impact_factor": 2.0,
+   "if_year": "2026",
+   "year": "2026",
+   "month": "Nov",
+   "doi": "10.1097/MD.0000000000051744",
+   "ptype": "Review",
+   "ptype_list": [
+    "Review"
+   ],
+   "authors": "Wang C, Wang C, Zou H, Yu S, Peng X",
+   "abstract": "BACKGROUND: Vitamin D functions as an immunoregulatory hormone that modulates epithelial barrier integrity, as well as both innate and adaptive immunity and gut microbial composition, all of which are mechanisms critically implicated in the pathogenesis of inflammatory bowel disease (IBD). Despite accumulating evidence linking vitamin D deficiency to increased disease severity, the global research landscape and evolving immunological paradigms remain poorly characterized.\nMETHODS: A bibliometric analysis of 526 publications (368 articles and 158 reviews) indexed in the Science Citation Index Expanded and published between 1999 and 2025 (searched on November 10, 2025; 2025 incomplete) was conducted. Bibliometrix, VOSviewer, and CiteSpace were used to map the knowledge structure, identify research hotspots, and trace the thematic evolution of vitamin D-IBD research.\nRESULTS: Annual output rose from 2 publications in 1999 to peaks of 41 (2017) and 47 (2019), a compound annual growth rate of 11.12%. The United States, China, and Western European nations dominated productivity, with Harvard Medical School and Katholieke Universiteit Leuven as major institutional hubs. Keyword and cluster analyses revealed 3 dominant immunological pillars: vitamin D receptor (VDR) signaling and innate immune regulation, clinical immune outcomes, including disease activity and therapeutic response, and the emerging microbiome-immune-VDR axis governing mucosal homeostasis. Timeline analysis demonstrated a conceptual evolution in 4 phases: skeletal-endocrine studies (1999-2008), VDR-mediated immunomodulation (2009-2012), clinical and mechanistic expansion (2013-2016), and integrated microbiota-epithelial-immune frameworks (2017-2021). Keyword burst analysis identified 8 bursts, shifting from bone mineral density and osteoporosis (1999-2011) to quality of life (2015-2019) and the gut microbiota (2020-2025), the only burst still active.\nCONCLUSIONS: This bibliometric study reveals a rapidly expanding, highly interdisciplinary research domain that has transitioned from classical endocrine concepts to sophisticated immune-centric models of IBD. The gut microbiota-vitamin D-immune axis is the current research frontier of this literature; whether vitamin D supplementation modifies disease activity remains to be established in adequately powered trials.",
+   "watched": [],
+   "related": [
+    {
+     "pmid": "42568357",
+     "date": "2026-08-09",
+     "title_zh": "胰臟炎與腸道菌群研究之全球概況與知識結構：基於WoSCC與Scopus的文獻計量學分析（2006-2025）",
+     "score": 1,
+     "one_liner": "文獻計量分析2006-2025年胰臟炎與腸道菌群相關研究，顯示發表量快速成長且研究焦點轉向機制與轉譯導向。",
+     "sim": 0.247
+    },
+    {
+     "pmid": "42568357",
+     "date": "2026-08-10",
+     "title_zh": "胰臟炎與腸道菌群研究之全球現況與知識結構：基於WoSCC與Scopus的文獻計量學分析（2006-2025）",
+     "score": 1,
+     "one_liner": "文獻計量分析2006-2025年胰臟炎與腸道菌群相關文獻，描述研究趨勢從臨床介入轉向機制與轉譯研究，無臨床outcome數據。",
+     "sim": 0.247
+    },
+    {
+     "pmid": "42755779",
+     "date": "2026-09-19",
+     "title_zh": "具核梭桿菌（Fusobacterium nucleatum）與大腸直腸癌之全球研究趨勢：文獻計量學與視覺化分析",
+     "score": 1,
+     "one_liner": "分析2000-2025年F. nucleatum與CRC相關文獻（中國708篇、美國584篇），描述發表趨勢與關鍵詞群集，未提供臨床outcome。",
+     "sim": 0.206
+    }
+   ]
+  },
+  {
+   "pmid": "43111267",
+   "title": "Leucine rich repeat kinase 2, gene dosage, and human disease",
+   "journal": "Hum Mol Genet",
+   "journal_full": "Human molecular genetics",
+   "issn": "1460-2083",
+   "issn_linking": "0964-6906",
+   "impact_factor": null,
+   "if_year": "2026",
+   "year": "2026",
+   "month": "Nov",
+   "doi": "10.1093/hmg/ddag125",
+   "ptype": "Review",
+   "ptype_list": [
+    "Review"
+   ],
+   "authors": "Longmore G, Herbst S, Lewis P",
+   "abstract": "The LRRK2 gene on chromosome 12 is a key contributor to genetically encoded risk for Parkinson's disease, accounting for a substantial proportion of the global genetic burden for this disorder. The LRRK2 locus has also been implicated in a number of other disorders, including inflammatory bowel disease and multibacillary Leprosy. A striking aspect of the LRRK2 locus is variation in copy number, with regard to both the entire gene, and dosage of disease associated coding variants. In this review, the emerging data relating to gene and allele dosage for LRRK2 in the context of Parkinson's disease will be assessed, and the key questions that these data pose for our understanding of the role that this gene plays in Parkinson's considered.",
+   "watched": [],
+   "related": []
+  },
+  {
+   "pmid": "43112007",
+   "title": "The Role of pks+ Escherichia coli in Driving Colorectal Carcinogenesis: An Expanded Scoping Review",
+   "journal": "Asian Pac J Cancer Prev",
+   "journal_full": "Asian Pacific journal of cancer prevention : APJCP",
+   "issn": "2476-762X",
+   "issn_linking": "1513-7368",
+   "impact_factor": null,
+   "if_year": "2026",
+   "year": "2026",
+   "month": "Nov",
+   "doi": "10.31557/APJCP.2026.27.11.3947",
+   "ptype": "Scoping Review",
+   "ptype_list": [
+    "Scoping Review"
+   ],
+   "authors": "Gunawan C, Sumarpo A",
+   "abstract": "OBJECTIVE: Colorectal cancer (CRC) remains a major global health concern, ranking as the third most frequently diagnosed malignancy worldwide. Growing evidence implicates the gut microbiome as a critical factor in colorectal carcinogenesis, with the polyketide synthase (pks) genomic island in E. coli emerging as a pivotal determinant. This scoping review synthesizes current findings to delineate the multifactorial mechanisms linking microbial virulence to host genomic instability in CRC.\nMETHODS: A scoping review was conducted in accordance with the PRISMA-ScR guidelines. A systematic search of the PubMed and Scopus databases was performed for literature published up to January 2026. The search strategy utilized a combination of MeSH and free-text terms, including \"polyketide synthase,\" \"pks,\" \"colibactin,\" \"Escherichia coli,\" \"E. coli,\" \"colorectal cancer,\" and \"colorectal neoplasms.\" Following predefined inclusion criteria, studies addressing the role of pks+ E. coli in colorectal carcinogenesis were independently screened by two reviewers and summarized.\nRESULTS: From the 765 identified records, 41 studies were included. Most were experimental investigations conducted across multiple regions, revealing consistent evidence that pks+ E. coli promotes CRC through integrated genotoxic, epigenetic, and immunomodulatory pathways. These bacterial effects collectively disrupt genomic integrity, resulting in DNA damage and contributing to a pro-inflammatory tumor microenvironment, ultimately leading to malignant transformation.\nCONCLUSION: This scoping review underscores the multifaceted role of pks+ E. coli in CRC pathogenesis, integrating microbial virulence with host genomic vulnerability. Further investigation is needed to elucidate these complex molecular pathways, with the aim of improving diagnostic approaches and therapeutic strategies.",
+   "watched": [],
+   "related": [
+    {
+     "pmid": "42377564",
+     "date": "2026-06-30",
+     "title_zh": "pks陽性大腸桿菌相關大腸直腸癌的分期特異性致癌機制與介入策略",
+     "score": 3,
+     "one_liner": "本文綜述pks陽性大腸桿菌colibactin誘發CRC的多階段致癌機制，並提出分期特異性介入策略框架（無臨床數據）。",
+     "sim": 0.352
+    },
+    {
+     "pmid": "42971659",
+     "date": "2026-11-04",
+     "title_zh": "老化與微生物叢：胃腸道癌症發生的前提條件",
+     "score": 3,
+     "one_liner": "在老化與胃腸癌文獻（人數未報）中，整理健康與不健康老化的菌相差異，未提供癌症風險差異數值。",
+     "sim": 0.191
+    },
+    {
+     "pmid": "43004180",
+     "date": "2026-11-11",
+     "title_zh": "大腸直腸癌的分子機轉：從癌化與分子分類到標靶治療",
+     "score": 3,
+     "one_liner": "本綜述整合CRC癌化、分子分類與治療機轉，無病人組間比較或量化療效。",
+     "sim": 0.184
+    }
+   ]
+  }
+ ],
+ "submission_id": "3bb1e47332c9451a99f5ffe91f1b40c4",
+ "state": "preparing"
+}
