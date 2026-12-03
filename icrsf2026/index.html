@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ICRSF 2026 議程行事曆</title>
+<meta name="robots" content="noindex">
+<style>
+/* VOICE: 清楚、實用，給科內主任與學長一眼看懂、一按就加
+   IDEA: 大會識別證＋口袋議程卡
+   PICTURE: 三個大按鈕就是主角，下方是可捲動的議程清單
+   COLOUR: 白底深墨字，會場色沿用日曆：201BC 藍、201DE 綠
+   LAYOUT: 單欄，手機優先，最寬 720px */
+:root{color-scheme:light dark;--bg:#ffffff;--ink:#14181c;--mute:#5b6670;--line:#e3e7ea;--card:#f5f7f8;--bc:#3f51b5;--de:#0b8043;--acc:#0b5d63;--on:#ffffff}
+@media(prefers-color-scheme:dark){:root{--bg:#0f1416;--ink:#e9eef0;--mute:#9aa7ad;--line:#263036;--card:#172024;--acc:#5fc4c9;--on:#0f1416}}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 "Noto Sans TC","PingFang TC","Microsoft JhengHei",system-ui,sans-serif;overflow-x:clip}
+main{max-width:720px;margin:0 auto;padding:28px max(5vw,16px) 48px}
+h1{font-size:clamp(26px,6vw,34px);line-height:1.15;margin:0 0 8px;text-wrap:balance}
+.meta{color:var(--mute);margin:0 0 24px}
+.btns{display:grid;gap:12px;margin-bottom:12px}
+.btn{display:block;text-decoration:none;color:#fff;background:var(--acc);border-radius:14px;padding:16px 18px;min-height:56px;font-size:18px;font-weight:700;line-height:1.3}
+.btn{color:var(--on)}
+.btn small{display:block;font-weight:400;font-size:14px;opacity:.92;margin-top:4px}
+.btn.alt{background:var(--card);color:var(--ink);border:1px solid var(--line)}
+.btn .tag{display:inline-block;font-size:12px;font-weight:700;padding:1px 8px;border-radius:99px;background:rgba(255,255,255,.25);margin-left:6px;vertical-align:2px}
+.tag[hidden]{display:none!important}
+.btn.alt .tag{background:var(--acc);color:var(--on)}
+.btn:focus-visible{outline:3px solid var(--ink);outline-offset:2px}
+.note{font-size:14px;color:var(--mute);margin:8px 0 0}
+h2{font-size:20px;margin:36px 0 4px}
+.day{margin-top:20px}
+.day h3{font-size:17px;margin:0 0 6px;padding-bottom:6px;border-bottom:2px solid var(--ink)}
+.row{display:grid;grid-template-columns:96px 1fr;gap:4px 12px;padding:9px 0;border-bottom:1px solid var(--line)}
+.t{font-variant-numeric:tabular-nums;white-space:nowrap;font-size:14px;color:var(--mute);padding-top:2px}
+.ti{font-size:15px;line-height:1.45}
+.room{display:inline-block;font-size:12px;font-weight:700;color:#fff;border-radius:6px;padding:0 6px;margin-right:6px;vertical-align:1px}
+.r-bc{background:var(--bc)}.r-de{background:var(--de)}.r-x{background:#8a6d1e}
+footer{margin-top:32px;font-size:13px;color:var(--mute)}
+footer a{color:inherit}
+@media(max-width:420px){.row{grid-template-columns:1fr}.t{padding:0}}
+</style>
+</head>
+<body>
+<main>
+<h1>ICRSF 2026 大腸直腸外科年會議程</h1>
+<p class="meta">12/4（五）至 12/6（日）・台北國際會議中心 TICC・共 46 場（201BC、201DE 兩個會場與晚宴）</p>
+
+<div class="btns" id="btns">
+  <a class="btn" id="b-apple" href="webcal://aj63236.github.io/Pubmed-for-CRS/icrsf2026/icrsf2026.ics">iPhone／iPad／Mac：訂閱到行事曆<span class="tag" hidden>建議</span>
+    <small>跳出視窗後按「訂閱」再按「加入」，會多一個「ICRSF 2026」行事曆，不需要時整個刪掉即可。</small></a>
+  <a class="btn alt" id="b-google" href="https://calendar.google.com/calendar/render?cid=webcal%3A%2F%2Faj63236.github.io%2FPubmed-for-CRS%2Ficrsf2026%2Ficrsf2026.ics">Google 日曆：訂閱<span class="tag" hidden>建議</span>
+    <small>在電腦上開最順。Android 手機若沒有反應，請改用下面的「下載 .ics」。</small></a>
+  <a class="btn alt" id="b-ics" href="icrsf2026.ics">下載 .ics 檔，一次匯入全部 46 場<span class="tag" hidden>建議</span>
+    <small>iPhone 會出現「全部加入」；Samsung 日曆、Outlook 也能直接開啟匯入。</small></a>
+</div>
+<p class="note">用 LINE 打開的話，請點右上角「⋯」改用 Safari 或 Chrome 開啟，按鈕才會作用。</p>
+
+<h2>議程一覽</h2>
+<p class="note" style="margin-top:0">同一時段兩個會場並行，藍色是 201BC，綠色是 201DE。</p>
+<div id="list"></div>
+
+<footer>議程以大會官網為準：<a href="https://twicrsf.org/p/daily-program">twicrsf.org/p/daily-program</a></footer>
+</main>
+<script>
+{
+const S = [{"d": "2026-12-04", "s": "08:00", "e": "09:40", "r": "201BC", "t": "影片競賽 Video Competition"}, {"d": "2026-12-04", "s": "08:00", "e": "10:00", "r": "201DE", "t": "D1 右半結腸切除影片 Right Colectomy Video（SP／Xi／Hugo）"}, {"d": "2026-12-04", "s": "10:00", "e": "12:00", "r": "201BC", "t": "S1 全骨盆腔臟器切除影片 TPE Video"}, {"d": "2026-12-04", "s": "10:20", "e": "11:20", "r": "201DE", "t": "S5 肛門瘻管 Anal Fistula"}, {"d": "2026-12-04", "s": "12:00", "e": "12:30", "r": "201BC", "t": "L1 午餐會（武田 Takeda）Lunch Symposium"}, {"d": "2026-12-04", "s": "13:00", "e": "13:20", "r": "201BC", "t": "開幕典禮 Opening Ceremony"}, {"d": "2026-12-04", "s": "13:20", "e": "14:30", "r": "201BC", "t": "S2 吻合之外：直腸癌手術 Beyond the Anastomosis"}, {"d": "2026-12-04", "s": "13:20", "e": "14:30", "r": "201DE", "t": "中文口頭論文報告 Mandarin Oral Presentations"}, {"d": "2026-12-04", "s": "14:50", "e": "15:50", "r": "201BC", "t": "S3 日韓台聯合研討會 Japan-Korea-Taiwan Joint Symposium"}, {"d": "2026-12-04", "s": "14:50", "e": "16:15", "r": "201DE", "t": "S6 突破傳統界線 Beyond Conventional Boundaries"}, {"d": "2026-12-04", "s": "16:10", "e": "17:10", "r": "201BC", "t": "S4 女性外科醫師 Women in Surgery"}, {"d": "2026-12-04", "s": "16:30", "e": "17:20", "r": "201DE", "t": "S7 性別議題 Gender Issues（中文場）"}, {"d": "2026-12-05", "s": "06:00", "e": "07:00", "r": "", "t": "台北城市路跑 5K Taipei City Fun Run"}, {"d": "2026-12-05", "s": "08:20", "e": "09:50", "r": "201BC", "t": "D2 經肛微創／黏膜下剝離影片 TAMIS / ESD Video"}, {"d": "2026-12-05", "s": "08:20", "e": "09:20", "r": "201DE", "t": "S11 側方骨盆淋巴結廓清 Lateral Pelvic LND"}, {"d": "2026-12-05", "s": "09:40", "e": "10:40", "r": "201DE", "t": "S12 發炎性腸道疾病進階治療 Advanced IBD Therapy"}, {"d": "2026-12-05", "s": "10:10", "e": "12:00", "r": "201BC", "t": "D3 側方淋巴結／全直腸繫膜切除影片 PLND / TME Video"}, {"d": "2026-12-05", "s": "11:00", "e": "12:00", "r": "201DE", "t": "S13 HIPEC 的兩難 The HIPEC Dilemma（中文場）"}, {"d": "2026-12-05", "s": "12:00", "e": "12:20", "r": "201BC", "t": "L2 午餐會（安進 Amgen）Lunch Symposium"}, {"d": "2026-12-05", "s": "12:00", "e": "12:30", "r": "201DE", "t": "L4 午餐會（台灣東洋 TTY）Lunch Symposium"}, {"d": "2026-12-05", "s": "12:20", "e": "12:50", "r": "201BC", "t": "L3 午餐會（嬌生 J&J）Lunch Symposium"}, {"d": "2026-12-05", "s": "12:30", "e": "13:00", "r": "201DE", "t": "L5 午餐會（羅氏 Roche）Lunch Symposium"}, {"d": "2026-12-05", "s": "13:00", "e": "15:00", "r": "201BC", "t": "S8 直腸 MRI 判讀工作坊 Rectal MRI Workshop（Gina Brown）"}, {"d": "2026-12-05", "s": "13:00", "e": "14:00", "r": "201DE", "t": "S14 內視鏡治療新前線 The Endoscopic Frontier（ESD）"}, {"d": "2026-12-05", "s": "14:20", "e": "15:20", "r": "201DE", "t": "S15 專題演講：AI 對外科的衝擊 Plenary: AI in Surgery"}, {"d": "2026-12-05", "s": "15:20", "e": "16:20", "r": "201BC", "t": "S9 直腸癌的十字路口 Rectal Cancer at the Crossroads（TNT／W&W／Salvage）"}, {"d": "2026-12-05", "s": "15:40", "e": "16:40", "r": "201DE", "t": "S16 低位前切除症候群 The LARS Challenge"}, {"d": "2026-12-05", "s": "16:40", "e": "17:50", "r": "201BC", "t": "S10 全直腸繫膜切除的藝術 The Art of TME"}, {"d": "2026-12-05", "s": "17:00", "e": "17:40", "r": "201DE", "t": "S17 TWCRS 論文獎得主 The Winner of TWCRS Articles"}, {"d": "2026-12-05", "s": "18:45", "e": "21:00", "r": "3F", "t": "年會晚宴 ICRSF 2026 Gala Dinner"}, {"d": "2026-12-06", "s": "08:00", "e": "09:50", "r": "201BC", "t": "D4 單孔經肛微創影片 SP-TAMIS Video"}, {"d": "2026-12-06", "s": "08:00", "e": "10:20", "r": "201DE", "t": "D6 肛門瘻管影片 Fistula Video"}, {"d": "2026-12-06", "s": "10:00", "e": "10:50", "r": "201BC", "t": "S18 專題演講：外科職涯發展 Plenary: Development of Surgical Career"}, {"d": "2026-12-06", "s": "10:20", "e": "10:44", "r": "Poster", "t": "海報口頭報告 Poster Presentation"}, {"d": "2026-12-06", "s": "10:50", "e": "12:00", "r": "201DE", "t": "S21 從手術刀到科學：論文發表 From Scalpel to Science"}, {"d": "2026-12-06", "s": "11:00", "e": "12:00", "r": "201BC", "t": "S19 精準醫療 Precision Medicine（中文場）"}, {"d": "2026-12-06", "s": "12:00", "e": "12:30", "r": "201BC", "t": "L6 午餐會（Pierre Fabre）Lunch Symposium"}, {"d": "2026-12-06", "s": "12:00", "e": "12:30", "r": "201DE", "t": "L8 午餐會（必治妥 BMS）Lunch Symposium"}, {"d": "2026-12-06", "s": "12:30", "e": "12:50", "r": "201BC", "t": "L7 午餐會（默克 Merck）Lunch Symposium"}, {"d": "2026-12-06", "s": "12:30", "e": "12:50", "r": "201DE", "t": "L9 午餐會（默沙東 MSD）Lunch Symposium"}, {"d": "2026-12-06", "s": "13:00", "e": "13:50", "r": "201BC", "t": "會員大會 General Assembly"}, {"d": "2026-12-06", "s": "14:00", "e": "15:40", "r": "201BC", "t": "D5 結腸手術影片 Colon Video（Hugo／達文西左半結腸）"}, {"d": "2026-12-06", "s": "14:00", "e": "15:00", "r": "201DE", "t": "S22 憩室炎辯論：開不開刀 Debate: Diverticulitis（中文場）"}, {"d": "2026-12-06", "s": "15:20", "e": "16:30", "r": "201DE", "t": "S23 痔瘡 Hemorrhoids"}, {"d": "2026-12-06", "s": "16:00", "e": "16:50", "r": "201BC", "t": "S20 性別友善 Gender-Friendly Care（中文場）"}, {"d": "2026-12-06", "s": "16:50", "e": "17:10", "r": "201BC", "t": "閉幕典禮＋抽獎 Closing Ceremony + Lucky Draw"}];
+const esc = s => String(s).replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const days = [['2026-12-04','12/4（五）Day 1'],['2026-12-05','12/5（六）Day 2'],['2026-12-06','12/6（日）Day 3']];
+const cls = r => r === '201BC' ? 'r-bc' : r === '201DE' ? 'r-de' : 'r-x';
+document.getElementById('list').innerHTML = days.map(([d, label]) => {
+  const rows = S.filter(s => s.d === d).map(s =>
+    `<div class="row"><div class="t">${esc(s.s)}–${esc(s.e)}</div><div class="ti">${s.r ? `<span class="room ${cls(s.r)}">${esc(s.r)}</span>` : ''}${esc(s.t)}</div></div>`
+  ).join('');
+  return `<section class="day"><h3>${label}</h3>${rows}</section>`;
+}).join('');
+
+const ua = navigator.userAgent || '';
+const box = document.getElementById('btns');
+const mark = id => { const b = document.getElementById(id); b.querySelector('.tag').hidden = false; box.prepend(b); };
+if (/Android/i.test(ua)) { box.prepend(document.getElementById('b-google')); mark('b-ics'); document.getElementById('b-ics').classList.remove('alt'); document.getElementById('b-apple').classList.add('alt'); }
+else if (/iPhone|iPad|iPod|Macintosh/i.test(ua)) { mark('b-apple'); }
+}
+</script>
+</body>
+</html>

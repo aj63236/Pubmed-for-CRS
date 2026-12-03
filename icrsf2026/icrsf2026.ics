@@ -1,0 +1,849 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//aj63236//ICRSF 2026 program//ZH-TW
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALDESC:ICRSF 2026／大腸直腸外科年會 12/4–12/6 台北國
+ 際會議中心，共 46 場。議程以官網為準：https://twicrsf.org
+ /p/daily-program
+X-WR-CALNAME:ICRSF 2026 年會議程
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+X-WR-TIMEZONE:Asia/Taipei
+BEGIN:VTIMEZONE
+TZID:Asia/Taipei
+COMMENT:This timezone only works from 1970-01-01 to 2038-01-01.
+BEGIN:STANDARD
+DTSTART:19700101T000000
+TZNAME:CST
+TZOFFSETFROM:+0800
+TZOFFSETTO:+0800
+END:STANDARD
+BEGIN:DAYLIGHT
+DTSTART:19740401T010000
+RDATE:19750401T010000,19790701T010000
+TZNAME:CDT
+TZOFFSETFROM:+0800
+TZOFFSETTO:+0900
+END:DAYLIGHT
+BEGIN:STANDARD
+DTSTART:19741001T000000
+RDATE:19751001T000000,19791001T000000
+TZNAME:CST
+TZOFFSETFROM:+0900
+TZOFFSETTO:+0800
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+SUMMARY:201BC｜影片競賽 Video Competition
+DTSTART;TZID=Asia/Taipei:20261204T080000
+DTEND;TZID=Asia/Taipei:20261204T094000
+DTSTAMP:20261203T052712Z
+UID:7a8vscu09c6vm3fb3939putfe4@icrsf2026.aj63236.github.io
+DESCRIPTION:ICRSF 2026 第 1 天 Day 1\n影片競賽 Video Competition\n
+ 座長 Moderators: Cheng-Wei Huang\, Yen-Chen Shao\n評審 Judges：12 位
+ \n議程 Program: https://twicrsf.org/p/daily-program
+LOCATION:台北國際會議中心（TICC）201BC
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:201DE｜D1 右半結腸切除影片 Right Colectomy Video（SP／X
+ i／Hugo）
+DTSTART;TZID=Asia/Taipei:20261204T080000
+DTEND;TZID=Asia/Taipei:20261204T100000
+DTSTAMP:20261203T052712Z
+UID:dv5cgmd42j4m6jn7vo5llmba24@icrsf2026.aj63236.github.io
+DESCRIPTION:ICRSF 2026 第 1 天 Day 1\nVideo: From the Start to the End\n
+ 影片：手術從頭到尾\n\nD1-1 Right Colectomy – da Vinci SP\n　
+ 右半結腸切除術 – 達文西 SP 單孔\nD1-2 Right Colectomy – da
+  Vinci Xi\n　右半結腸切除術 – 達文西 Xi\nD1-3 Right Colectomy
+  – Hugo\n　右半結腸切除術 – Hugo 機器人\n\n座長 Moderator
+ s: Yoon-Suk Lee\, Mina Ming-Yin Shen\n討論 Panel: Tsujinaka\, Mazlan\, S
+ hiomi\n術者 Cases: Hirano\, Tsukamoto\, Brandão\n\n議程以官網為
+ 準 Program: https://twicrsf.org/p/daily-program
+LOCATION:台北國際會議中心（TICC）201DE
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:201BC｜S1 全骨盆腔臟器切除影片 TPE Video
+DTSTART;TZID=Asia/Taipei:20261204T100000
+DTEND;TZID=Asia/Taipei:20261204T120000
+DTSTAMP:20261203T052712Z
+UID:mninrg8gjvr0dfglrgictp31qc@icrsf2026.aj63236.github.io
+DESCRIPTION:ICRSF 2026 第 1 天 Day 1\nVideo: From the Start to the End 
+ – TPE\n影片：全骨盆腔臟器切除（TPE）從頭到尾\n\nS1-1 La
+ p TPE with soft tissue exenteration\n　腹腔鏡 TPE 合併軟組織廓
+ 清\nS1-2 Robotic extended resections – low anterior resection\, TAHBSO
+ \, upper vaginectomy and lateral vessels and ureterolysis for recurrent co
+ lonic cancer\n　復發性結腸癌的機器人擴大切除：低位前切
+ 除、全子宮雙側附件切除、上段陰道切除、側方血管處
+ 理與輸尿管剝離\nS1-3 TPE with colonic flap\n　TPE 合併結腸瓣
+ 重建\n\n座長 Moderators: Jin Kim\, Chu-Cheng Chang\n討論 Panel: Koni
+ shi\, Ngu\, Cheng-Wei Huang\n講者 Speakers: Uehara\, Lee\, Malakorn\n\n
+ 議程以官網為準 Program: https://twicrsf.org/p/daily-program
+LOCATION:台北國際會議中心（TICC）201BC
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:201DE｜S5 肛門瘻管 Anal Fistula
+DTSTART;TZID=Asia/Taipei:20261204T102000
+DTEND;TZID=Asia/Taipei:20261204T112000
+DTSTAMP:20261203T052712Z
+UID:b9mrl9soqk07in831kd687fkhc@icrsf2026.aj63236.github.io
+DESCRIPTION:ICRSF 2026 第 1 天 Day 1\nAnal Fistula 肛門瘻管\n\n10:20
+  The Novel Anal Fistula Surgery "Suture External Sphincter Series"\n　新
+ 式肛瘻手術：「外括約肌縫合」系列\n10:32 Recent Advances in
+  Management of High Complex Anal Fistulas\n　高位複雜性肛瘻治療
+ 的最新進展\n10:44 Role of Imaging in Anorectal Sepsis: A Surgeon-Focu
+ sed Perspective\n　影像在肛門直腸膿瘍的角色：外科醫師觀
+ 點\n10:56 Refining Modified LIFT for Complex Anal Fistulas: Open or Close
+  the Internal Opening?\n　複雜肛瘻的改良式 LIFT：內口該開放
+ 還是縫合？\n11:08 Discussion 討論\n\n座長 Moderators: Seow-Choen
+ \, Pao-Shiu Hsieh\n講者 Speakers: Rojanasakul\, Garg\, Mantoo\, Ming-Hao
+  Hsieh\n\n議程以官網為準 Program: https://twicrsf.org/p/daily-progr
+ am
+LOCATION:台北國際會議中心（TICC）201DE
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:201BC｜L1 午餐會（武田 Takeda）Lunch Symposium
+DTSTART;TZID=Asia/Taipei:20261204T120000
+DTEND;TZID=Asia/Taipei:20261204T123000
+DTSTAMP:20261203T052712Z
+UID:dj2krckcdj8jhhbp2i03d61bdo@icrsf2026.aj63236.github.io
+DESCRIPTION:ICRSF 2026 第 1 天 Day 1\nMandarin Lunch Symposium (I) · Ta
+ keda（中文場）\n\nFrom Evidence to Practice: Integrating Fruquintinib
+  into Modern …\n　從實證到臨床：將 Fruquintinib 納入現代治
+ 療（官網標題不完整）\n\n講者 Speaker: Kuo-Cheng Huang\n座長 
+ Moderator: Yuan-Yao Tsai\n\n議程以官網為準 Program: https://twicrsf
+ .org/p/daily-program
+LOCATION:台北國際會議中心（TICC）201BC
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:201BC｜開幕典禮 Opening Ceremony
+DTSTART;TZID=Asia/Taipei:20261204T130000
+DTEND;TZID=Asia/Taipei:20261204T132000
+DTSTAMP:20261203T052712Z
+UID:fpj5juonprdnd31igv58bkn7lg@icrsf2026.aj63236.github.io
+DESCRIPTION:ICRSF 2026 第 1 天 Day 1\n開幕典禮 Opening Ceremony\n主
+ 持 Host: William Tzu-Liang Chen\n\n議程以官網為準 Program: https:/
+ /twicrsf.org/p/daily-program
+LOCATION:台北國際會議中心（TICC）201BC
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:201BC｜S2 吻合之外：直腸癌手術 Beyond the Anastomosis
+DTSTART;TZID=Asia/Taipei:20261204T132000
+DTEND;TZID=Asia/Taipei:20261204T143000
+DTSTAMP:20261203T052712Z
+UID:od6fh7uecugo0p3u98vi3n1ef0@icrsf2026.aj63236.github.io
+DESCRIPTION:ICRSF 2026 第 1 天 Day 1\nBeyond the Anastomosis: Innovation
+ s\, Safety\, and Challenges in Rectal Cancer Surgery\n吻合之外：直
+ 腸癌手術的創新、安全與挑戰\n\n13:20 Single-stapled Colorectal
+  Anastomosis Made Safe and Easy\n　讓單釘合大腸直腸吻合安全
+ 又簡單\n13:32 TaTME + Delayed Coloanal Anastomosis in the Era of Roboti
+ c Surgery\n　機器人手術時代的 TaTME 合併延遲性結腸肛門
+ 吻合\n13:44 Robotic Dual Technical Modification of Colorectal Anastomosi
+ s: An Optimal Strategy for a Watch-and-Wait Approach to Defer Defunctionin
+ g Stoma\n　機器人吻合的雙重技術改良：以觀察等待延後
+ 轉流造口的最佳策略\n13:56 Anastomotic Leakage Prediction Model af
+ ter Rectal Cancer Resection\n　直腸癌切除術後吻合漏預測模型
+ \n14:08 Delay Leakage in Rectal Cancer Patients after Radiotherapy\n　直
+ 腸癌放療後病人的延遲性吻合漏\n14:20 Discussion 討論\n\n座
+ 長 Moderators: Byung Soh Min\, Yen-Chen Shao\n講者 Speakers: Ngu\, Seow
+ -En\, Hye-Jin Kim\, In Ja Park\, Chu-Cheng Chang\n\n議程以官網為準 
+ Program: https://twicrsf.org/p/daily-program
+LOCATION:台北國際會議中心（TICC）201BC
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:201DE｜中文口頭論文報告 Mandarin Oral Presentations
+DTSTART;TZID=Asia/Taipei:20261204T132000
+DTEND;TZID=Asia/Taipei:20261204T143000
+DTSTAMP:20261203T052712Z
+UID:e2j3prlt6c8uj15f7e1g1675e0@icrsf2026.aj63236.github.io
+DESCRIPTION:ICRSF 2026 第 1 天 Day 1\nMandarin Oral Presentations 中文
+ 口頭論文報告（每篇 5 分鐘）\n\n13:20 Textbook Outcome after Mi
+ nimally Invasive Mesorectal Excision for Rectal Cancer: Associated Factors
+  and Long-Term Survival\n　直腸癌微創全直腸繫膜切除後的教
+ 科書式結果：相關因子與長期存活\n13:25 Neoadjuvant immune ch
+ eckpoint inhibition in mismatch repair–deficient colon cancer: a single-
+ centre real-world series including patients with stage IV disease and pati
+ ents who never reached surgery\n　dMMR 結腸癌的術前免疫檢查點
+ 抑制劑：單中心真實世界經驗（含第四期及最終未手術
+ 者）\n13:30 Nearly a Decade of Experience With Total Neoadjuvant Therapy
+  for Rectal Cancer: Tumor Response and Long-Term Oncologic Outcomes\n　
+ 直腸癌全程前導治療近十年經驗：腫瘤反應與長期腫瘤
+ 學結果\n13:35 Association between ctDNA and cancer recurrence in stage 
+ III colorectal cancer after adjuvant therapy\n　第三期大腸直腸癌
+ 輔助治療後 ctDNA 與復發的關聯\n13:40 Metabolic interplay betwee
+ n Bacteroides thetaiotaomicron-derived 5-MTA and MTAP status shapes colore
+ ctal cancer progression\n　B. thetaiotaomicron 衍生的 5-MTA 與 MTAP 
+ 狀態的代謝交互作用影響大腸直腸癌進展\n13:45 Transabdomin
+ al and Transanal Single-Port Robotic Surgery for Colorectal Disease: Early
+  Outcomes in a Single-Center Cohort\n　經腹與經肛單孔機器人大
+ 腸直腸手術：單中心早期結果\n13:50 Out-of-Pocket Expenditure a
+ nd Postoperative Complications Following Hemorrhoid Surgery: A Tertiary-Ce
+ nter Matched Cohort Study\n　痔瘡手術的自費支出與術後併發
+ 症：醫學中心配對世代研究\n13:55 Impact of Previous Abdominal S
+ urgery on Robotic-assisted Rectal Surgery in Patients with Locally Advance
+ d Rectal Adenocarcinoma: a Propensity Score Matching Study\n　腹部手
+ 術史對局部晚期直腸腺癌機器人手術的影響：傾向分數
+ 配對研究\n14:00 Beyond Distance\, Beyond Diversion: Bringing Definitiv
+ e Colorectal Cancer Surgery to Rural Malaysia\n　跨越距離與轉流：
+ 把根治性大腸直腸癌手術帶到馬來西亞鄉村\n14:05 Early Exp
+ erience with the Hugo RAS System in Robotic-Assisted Right Colectomy: An E
+ xploratory Comparison with the da Vinci Surgical System\n　Hugo RAS 機
+ 器人右半結腸切除早期經驗：與達文西系統的探索性比
+ 較\n14:10 Discussion 討論\n\n座長 Moderators: Chih-I Chen\, Yi-Chang 
+ Chen\n\n議程以官網為準 Program: https://twicrsf.org/p/daily-program
+LOCATION:台北國際會議中心（TICC）201DE
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:201BC｜S3 日韓台聯合研討會 Japan-Korea-Taiwan Joint Sympo
+ sium
+DTSTART;TZID=Asia/Taipei:20261204T145000
+DTEND;TZID=Asia/Taipei:20261204T155000
+DTSTAMP:20261203T052712Z
+UID:iadph5j8gr3pq8qqgmcbtkc9jk@icrsf2026.aj63236.github.io
+DESCRIPTION:ICRSF 2026 第 1 天 Day 1\nJapan-Korea-Taiwan Joint Symposium
+  日韓台聯合研討會\n\n14:50 AI in Colorectal Surgery\n　AI 在大
+ 腸直腸外科的應用\n14:58 Digital Health Interventions in Colorectal
+  Cancer: Improving Postoperative Recovery and Patient Outcomes\n　大腸
+ 直腸癌的數位健康介入：改善術後恢復與病人預後\n15:06 
+ Automated Pelvimetry and Surgical Video: Making Colorectal Surgery Measura
+ ble\n　自動骨盆測量與手術影片：讓大腸直腸手術可被量
+ 化\n15:14 Extended surgery mainly on the bottom-up MIS surgery\n　以由
+ 下而上微創手術為主的擴大切除\n15:22 Machine Learning–based
+  Prediction of Peritoneal Recurrence in Locally Advanced (T3–4) Right-si
+ ded Colon Cancer: An International Multicenter Study from Korea\, Hong Kon
+ g and Taiwan\n　以機器學習預測局部晚期（T3–4）右側結腸
+ 癌腹膜復發：韓、港、台國際多中心研究\n15:30 Operative Ti
+ me in Robotic Rectal Cancer Surgery: Trial Data Versus Real-World Practice
+ \n　機器人直腸癌手術時間：臨床試驗與真實世界的比較
+ \n15:38 Discussion 討論\n\n座長 Moderators: Shigeki Yamaguchi\, Willia
+ m Chen\, Gyu-Seog Choi\n討論 Panel: Suk-Hwan Lee\, Jin-Tung Liang\n講
+ 者 Speakers: Kitaguchi\, Young Il Kim\, Shih-Feng Huang\, Ogura\, Seung H
+ o Song\, Shu-Hsuan Huang\n\n議程以官網為準 Program: https://twicrsf
+ .org/p/daily-program
+LOCATION:台北國際會議中心（TICC）201BC
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:201DE｜S6 突破傳統界線 Beyond Conventional Boundaries
+DTSTART;TZID=Asia/Taipei:20261204T145000
+DTEND;TZID=Asia/Taipei:20261204T161500
+DTSTAMP:20261203T052712Z
+UID:9bk3gd95qaav5mec5lnfdo1cio@icrsf2026.aj63236.github.io
+DESCRIPTION:ICRSF 2026 第 1 天 Day 1\nBeyond Conventional Boundaries 突
+ 破傳統界線\n\n14:50 Beyond Conventional Techniques: Innovative Approa
+ ches in Colorectal Cancer Surgery\n　超越傳統技術：大腸直腸癌
+ 手術的創新做法\n15:02 From Marking to Care: Stoma Management in the
+  Era of Robotic Rectal Surgery\n　從定位到照護：機器人直腸手
+ 術時代的造口管理\n15:14 Robotic Colorectal Cancer Surgery Using th
+ e da Vinci SP System\n　以達文西 SP 系統執行機器人大腸直腸
+ 癌手術\n15:26 Surgical Ergonomics in MIS Abdominal Surgery – Our Quie
+ t Suffering\n　微創腹部手術的人體工學：外科醫師默默承
+ 受的痛\n15:38 Robotics and ERAS: Colorectal Care Beyond the Hype\n　
+ 機器人手術與 ERAS：撇開炒作看大腸直腸照護\n15:50 Utiliza
+ tion of natural orifice in colorectal surgery\n　自然孔道在大腸直
+ 腸手術的應用\n16:02 Discussion 討論\n\n座長 Moderators: Hye-Jin 
+ Kim\, Chien-Chih Chen\n講者 Speakers: Jin Kim\, Tsujinaka\, Hirano\, Seo
+ w-En\, Cajucom\, William Chen\n\n議程以官網為準 Program: https://tw
+ icrsf.org/p/daily-program
+LOCATION:台北國際會議中心（TICC）201DE
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:201BC｜S4 女性外科醫師 Women in Surgery
+DTSTART;TZID=Asia/Taipei:20261204T161000
+DTEND;TZID=Asia/Taipei:20261204T171000
+DTSTAMP:20261203T052712Z
+UID:r7prnd85cup7n9e6dkhmmpd6jc@icrsf2026.aj63236.github.io
+DESCRIPTION:ICRSF 2026 第 1 天 Day 1\nWomen in Surgery 女性外科醫
+ 師\n\n16:10 Building a Career through Clinical Excellence\, Education\, a
+ nd Research\n　以臨床、教學與研究建立職涯\n16:22 Finding My 
+ Own Path: Reflections on My Journey as a Woman Surgeon\n　找到自己的
+ 路：身為女性外科醫師的心路歷程\n16:34 Perspectives and Futu
+ re Expectations from a 80th JSCP President's Viewpoint\n　第 80 屆日
+ 本大腸肛門病學會（JSCP）會長的觀點與展望\n16:46 Women in
+  the surgical field\, gender matters?\n　外科領域的女性：性別
+ 重要嗎？\n16:58 Discussion 討論\n\n座長 Moderators: Mina Ming-Yin 
+ Shen\, In Ja Park\n講者 Speakers: Hanaoka\, Se-jin Baek\, Shigeki Yamagu
+ chi\, Suk-Hwan Lee\n\n議程以官網為準 Program: https://twicrsf.org/p
+ /daily-program
+LOCATION:台北國際會議中心（TICC）201BC
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:201DE｜S7 性別議題 Gender Issues（中文場）
+DTSTART;TZID=Asia/Taipei:20261204T163000
+DTEND;TZID=Asia/Taipei:20261204T172000
+DTSTAMP:20261203T052712Z
+UID:fs1b4on8gq9d4r5dq75f6hng0k@icrsf2026.aj63236.github.io
+DESCRIPTION:ICRSF 2026 第 1 天 Day 1\nMandarin Session 性別議題 Gend
+ er Issues\n\n手套下的防線：開刀房銳利物扎傷與血液體液
+ 暴觸的真實風險、防護誤區與 PEP 處置實務\n　The Line of D
+ efense under the Gloves: Real Risks of Sharps Injuries and Blood/Body-Flui
+ d Exposure in the OR\, Common Protection Misconceptions\, and PEP Manageme
+ nt\n\n講者 Speaker: Po-Hsien Kuo\n座長 Moderator: Joyce Te Si Liang\n
+ \n議程以官網為準 Program: https://twicrsf.org/p/daily-program
+LOCATION:台北國際會議中心（TICC）201DE
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:台北城市路跑 5K Taipei City Fun Run
+DTSTART;TZID=Asia/Taipei:20261205T060000
+DTEND;TZID=Asia/Taipei:20261205T070000
+DTSTAMP:20261203T052712Z
+UID:j2vvgpo4jfeafjrv71injeafdg@icrsf2026.aj63236.github.io
+DESCRIPTION:ICRSF 2026 第 2 天 Day 2\nTaipei City Highlights Fun Run –
+  5K Through the Heart of Taipei\n台北城市亮點路跑：5 公里穿越
+ 台北市中心\n※ 官網起訖時間都寫 06:00，暫設 1 小時\n\n
+ 議程以官網為準 Program: https://twicrsf.org/p/daily-program
+LOCATION:台北國際會議中心（TICC）
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:201BC｜D2 經肛微創／黏膜下剝離影片 TAMIS / ESD Video
+DTSTART;TZID=Asia/Taipei:20261205T082000
+DTEND;TZID=Asia/Taipei:20261205T095000
+DTSTAMP:20261203T052712Z
+UID:c5s5r73v9ve368cr4cb7hqu10o@icrsf2026.aj63236.github.io
+DESCRIPTION:ICRSF 2026 第 2 天 Day 2\nVideo: From the Start to the End\n
+ 影片：手術從頭到尾\n\nD2-1 TAMIS 經肛微創手術（Chu-Cheng C
+ hang）\nD2-2 ESD 內視鏡黏膜下剝離術（Supakij Khomvilai）\n\n
+ 座長 Moderators: Chao-Wen Hsu\, Yuan-Tzu Lan\n討論 Panel: Fukuchi\, Ch
+ un-Kai Liao\, Hou-Hsuan Cheng\n\n議程以官網為準 Program: https://tw
+ icrsf.org/p/daily-program
+LOCATION:台北國際會議中心（TICC）201BC
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:201DE｜S11 側方骨盆淋巴結廓清 Lateral Pelvic LND
+DTSTART;TZID=Asia/Taipei:20261205T082000
+DTEND;TZID=Asia/Taipei:20261205T092000
+DTSTAMP:20261203T052712Z
+UID:r2kce5fjvebcnu78ifc3ijfuvk@icrsf2026.aj63236.github.io
+DESCRIPTION:ICRSF 2026 第 2 天 Day 2\nLateral Pelvic Lymph Node Dissecti
+ on: Who\, When\, and How?\n側方骨盆淋巴結廓清：對象、時機
+ 與方法\n\n08:20 Who Needs Lateral Pelvic Lymph Node Dissection for Rect
+ al Cancer\n　哪些直腸癌病人需要側方淋巴結廓清\n08:32 Trea
+ tment Strategy for Good Responder after nCCRT of Lateral Pelvic Lymph Node
+  Metastasis\n　側方淋巴結轉移在 nCCRT 後反應良好者的治療
+ 策略\n08:44 PLND – Who Really Benefits?\n　側方淋巴結廓清：
+ 誰真正受益？\n08:56 How to Prevent Incomplete Lymph Node Dissection 
+ and Inadequate PLND\n　如何避免淋巴結廓清不完全與 PLND 不
+ 足\n09:08 Discussion 討論\n\n座長 Moderators: Suk-Hwan Lee\, David Ta
+ o-Wei Ke\n講者 Speakers: George Chang\, Yoon-Suk Lee\, Hye-Jin Kim\, Kon
+ ishi\n\n議程以官網為準 Program: https://twicrsf.org/p/daily-program
+LOCATION:台北國際會議中心（TICC）201DE
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:201DE｜S12 發炎性腸道疾病進階治療 Advanced IBD Therapy
+DTSTART;TZID=Asia/Taipei:20261205T094000
+DTEND;TZID=Asia/Taipei:20261205T104000
+DTSTAMP:20261203T052712Z
+UID:8jcg33lchf6r391dtm9mb0201g@icrsf2026.aj63236.github.io
+DESCRIPTION:ICRSF 2026 第 2 天 Day 2\nEnglish / Mandarin Advanced IBD Th
+ erapy（英文／中文）\n發炎性腸道疾病進階治療\n\n09:40 Sur
+ gical Management of Inflammatory Bowel Disease: Lessons from the Korean Ex
+ perience\n　發炎性腸道疾病的外科治療：韓國經驗\n09:52 Su
+ rgery Is Not the Last Resort: Redefining Early Surgery in Crohn's Disease
+ \n　手術不是最後手段：重新定義克隆氏症的早期手術\n1
+ 0:04 From Evidence to the Operating Room: New Insights in Crohn's Disease 
+ Surgery\n　從實證到開刀房：克隆氏症手術的新觀點\n10:16 
+ Crohn's Disease Surgery in the Advanced Therapy Era: Pre-op Biological Opt
+ imization and Post-op Treat-to-Target Strategies\n　進階治療時代的
+ 克隆氏症手術：術前生物製劑優化與術後達標治療\n10:28 
+ Discussion 討論\n\n座長 Moderators: Hwei-Ming Wang\, Feng-Fan Chiang\n
+ 講者 Speakers: Se-jin Baek\, Yuan-Yao Tsai\, Chun-Chi Lin\, Shu-Chen Wei
+ \n\n議程以官網為準 Program: https://twicrsf.org/p/daily-program
+LOCATION:台北國際會議中心（TICC）201DE
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:201BC｜D3 側方淋巴結／全直腸繫膜切除影片 PLND / TM
+ E Video
+DTSTART;TZID=Asia/Taipei:20261205T101000
+DTEND;TZID=Asia/Taipei:20261205T120000
+DTSTAMP:20261203T052712Z
+UID:g2uj8bf08m08skqvootphl4bh0@icrsf2026.aj63236.github.io
+DESCRIPTION:ICRSF 2026 第 2 天 Day 2\nVideo: From the Start to the End\n
+ 影片：手術從頭到尾\n\nD3-1 PLND 側方骨盆淋巴結廓清（Aki
+ o Shiomi）\nD3-2 TME 全直腸繫膜切除（Byung Soh Min）\n\n座長 M
+ oderators: Gyu-Seog Choi\, Po-Li Wei\n討論 Panel: Ngu\, Hye-Jin Kim\, Ha
+ naoka\n\n議程以官網為準 Program: https://twicrsf.org/p/daily-progra
+ m
+LOCATION:台北國際會議中心（TICC）201BC
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:201DE｜S13 HIPEC 的兩難 The HIPEC Dilemma（中文場）
+DTSTART;TZID=Asia/Taipei:20261205T110000
+DTEND;TZID=Asia/Taipei:20261205T120000
+DTSTAMP:20261203T052712Z
+UID:7eunh967g59u1iesd56hq5meb4@icrsf2026.aj63236.github.io
+DESCRIPTION:ICRSF 2026 第 2 天 Day 2\nMandarin Session The HIPEC Dilemma
+  腹腔熱化療的兩難\n\n11:00 CRS Alone or CRS + HIPEC after PRODIGE 
+ 7?\n　PRODIGE 7 之後：單做減積手術，還是加 HIPEC？\n11:12 W
+ ho Really Benefits? Modern Patient Selection for CRS/HIPEC\n　誰真正
+ 受益？CRS/HIPEC 的病人選擇\n11:24 Complete Cytoreduction: Techniqu
+ es\, Limits\, and When to Stop\n　完全減積：技術、極限與何時
+ 該停\n11:36 Beyond HIPEC: PIPAC\, ctDNA\, and the Future of Intraperiton
+ eal Therapy\n　HIPEC 之後：PIPAC、ctDNA 與腹腔內治療的未來\n
+ 11:48 Discussion 討論\n\n座長 Moderators: Jeng-Kae Jiang\, Wen-Shih Hu
+ ang\n講者 Speakers: Chu-Cheng Chang\, Yu-Jen Hsu\, Jian-Syun Chen\, Shen
+ g-Chi Chang\n\n議程以官網為準 Program: https://twicrsf.org/p/daily-
+ program
+LOCATION:台北國際會議中心（TICC）201DE
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:201BC｜L2 午餐會（安進 Amgen）Lunch Symposium
+DTSTART;TZID=Asia/Taipei:20261205T120000
+DTEND;TZID=Asia/Taipei:20261205T122000
+DTSTAMP:20261203T052712Z
+UID:ka5qhmadn4tap6erg9i0ksp7lg@icrsf2026.aj63236.github.io
+DESCRIPTION:ICRSF 2026 第 2 天 Day 2\nMandarin Lunch Symposium (II) · A
+ mgen（中文場）\n\nBeyond First-Line Response: Optimizing Anti-EGFR St
+ rategies in mCRC\n　超越一線反應：轉移性大腸直腸癌抗 EGFR
+  策略的優化\n\n講者 Speaker: Tsung-Che Wu\n座長 Moderator: Yen-Ch
+ en Shao\n\n議程以官網為準 Program: https://twicrsf.org/p/daily-prog
+ ram
+LOCATION:台北國際會議中心（TICC）201BC
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:201DE｜L4 午餐會（台灣東洋 TTY）Lunch Symposium
+DTSTART;TZID=Asia/Taipei:20261205T120000
+DTEND;TZID=Asia/Taipei:20261205T123000
+DTSTAMP:20261203T052712Z
+UID:b014t1a3ggdkukv4famtekbb3c@icrsf2026.aj63236.github.io
+DESCRIPTION:ICRSF 2026 第 2 天 Day 2\nMandarin Lunch Symposium (IV) · T
+ TY（中文場）\n\nOptimizing Third-Line and Beyond Therapies for Metast
+ atic Colorectal Cancer in Taiwan: An Evidence-Based Consensus\n　台灣
+ 轉移性大腸直腸癌三線以後治療的優化：實證共識\n\n講
+ 者 Speaker: Meng-Che Hsieh\n座長 Moderator: Chia-Lin Chou\n\n議程以
+ 官網為準 Program: https://twicrsf.org/p/daily-program
+LOCATION:台北國際會議中心（TICC）201DE
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:201BC｜L3 午餐會（嬌生 J&J）Lunch Symposium
+DTSTART;TZID=Asia/Taipei:20261205T122000
+DTEND;TZID=Asia/Taipei:20261205T125000
+DTSTAMP:20261203T052712Z
+UID:krnogsnlhsa3tg5rladcscjddg@icrsf2026.aj63236.github.io
+DESCRIPTION:ICRSF 2026 第 2 天 Day 2\nMandarin Lunch Symposium (III) · 
+ Johnson & Johnson（中文場）\n\nFusion Surgery: Laparoscopic Staples i
+ n Robotic Surgery\n　融合手術：在機器人手術中使用腹腔鏡
+ 釘合器\n\n講者 Speaker: Mina Ming-Yin Shen\n座長 Moderator: David T
+ ao-Wei Ke\n\n議程以官網為準 Program: https://twicrsf.org/p/daily-pr
+ ogram
+LOCATION:台北國際會議中心（TICC）201BC
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:201DE｜L5 午餐會（羅氏 Roche）Lunch Symposium
+DTSTART;TZID=Asia/Taipei:20261205T123000
+DTEND;TZID=Asia/Taipei:20261205T130000
+DTSTAMP:20261203T052712Z
+UID:nvv6c3f441m95v2dp7l7bvqv20@icrsf2026.aj63236.github.io
+DESCRIPTION:ICRSF 2026 第 2 天 Day 2\nMandarin Lunch Symposium (V) · Ro
+ che（中文場）\n\nA Paradigm Shift in Colon Cancer Adjuvant Care: Syne
+ rgizing Immunotherapy with Chemotherapy to Extend Survival\n　結腸癌
+ 輔助治療的典範轉移：免疫治療合併化療延長存活\n\n講
+ 者 Speaker: Ching-Tso Chen\n座長 Moderator: Pao-Shiu Hsieh\n\n議程以
+ 官網為準 Program: https://twicrsf.org/p/daily-program
+LOCATION:台北國際會議中心（TICC）201DE
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:201BC｜S8 直腸 MRI 判讀工作坊 Rectal MRI Workshop（Gina B
+ rown）
+DTSTART;TZID=Asia/Taipei:20261205T130000
+DTEND;TZID=Asia/Taipei:20261205T150000
+DTSTAMP:20261203T052712Z
+UID:ufo5qkhro7ki7em9prmt5q03qo@icrsf2026.aj63236.github.io
+DESCRIPTION:ICRSF 2026 第 2 天 Day 2\nMastering Rectal MRI: A Practical 
+ Interpretation Workshop\n精通直腸 MRI：實戰判讀工作坊\n\n講
+ 者 Speaker: Gina Brown\n座長 Moderators: Wei-Ching Lin\, Chi-Feng Hsieh
+ \n\n議程以官網為準 Program: https://twicrsf.org/p/daily-program
+LOCATION:台北國際會議中心（TICC）201BC
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:201DE｜S14 內視鏡治療新前線 The Endoscopic Frontier（ESD
+ ）
+DTSTART;TZID=Asia/Taipei:20261205T130000
+DTEND;TZID=Asia/Taipei:20261205T140000
+DTSTAMP:20261203T052712Z
+UID:ddmf6oss2gl4ji0dcuu2cldin4@icrsf2026.aj63236.github.io
+DESCRIPTION:ICRSF 2026 第 2 天 Day 2\nThe Endoscopic Frontier 內視鏡
+ 治療新前線\n\n13:00 How Far Can We Go with Endoscopic Treatment of Co
+ lorectal Neoplasms? — Colorectal ESD: Current Strategies\, Limitations\,
+  and Future Perspectives\n　大腸直腸腫瘤的內視鏡治療能走多
+ 遠？大腸 ESD 的現行策略、限制與展望\n13:12 Endoscopic Treat
+ ment for Colorectal Cancer\n　大腸直腸癌的內視鏡治療\n13:24 Di
+ fferences in Concepts and Techniques Between Surgeons and Gastroenterologi
+ sts Performing Colorectal ESD\n　外科醫師與腸胃科醫師做大腸 
+ ESD 的觀念與技術差異\n13:36 Pitfalls of ESD for Sessile Colorectal
+  Lesion\n　無蒂大腸病灶 ESD 的陷阱\n13:48 Discussion 討論\n\n
+ 座長 Moderators: Simon Siu Man Ng\, Cheng-Ta Lai\n講者 Speakers: Fukuc
+ hi\, Khomvilai\, Chao-Wen Hsu\, Yuan-Tzu Lan\n\n議程以官網為準 Prog
+ ram: https://twicrsf.org/p/daily-program
+LOCATION:台北國際會議中心（TICC）201DE
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:201DE｜S15 專題演講：AI 對外科的衝擊 Plenary: AI in Su
+ rgery
+DTSTART;TZID=Asia/Taipei:20261205T142000
+DTEND;TZID=Asia/Taipei:20261205T152000
+DTSTAMP:20261203T052712Z
+UID:pkjr4rv4g1vnv2p6981g2o1jo4@icrsf2026.aj63236.github.io
+DESCRIPTION:ICRSF 2026 第 2 天 Day 2\nPlenary: The Impact of AI in Surge
+ ry\n專題演講：人工智慧對外科的衝擊\n\n14:20 AI and Surgery:
+  Path toward Automation\n　AI 與外科：邁向自動化之路\n14:45 Th
+ e Era of Intelligent Surgery: Translating AI Breakthroughs into Better Col
+ orectal Patient Care\n　智慧手術時代：把 AI 突破轉化為更好
+ 的大腸直腸病人照護\n15:10 Discussion 討論\n\n座長 Moderators:
+  Masaaki Ito\, William Chen\n討論 Panel: George Chang\, Jin Kim\, Byung 
+ Soh Min\n講者 Speakers: Andrew Hung\, Yang-Cheng Fann\n\n議程以官網
+ 為準 Program: https://twicrsf.org/p/daily-program
+LOCATION:台北國際會議中心（TICC）201DE
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:201BC｜S9 直腸癌的十字路口 Rectal Cancer at the Crossroad
+ s（TNT／W&W／Salvage）
+DTSTART;TZID=Asia/Taipei:20261205T152000
+DTEND;TZID=Asia/Taipei:20261205T162000
+DTSTAMP:20261203T052712Z
+UID:fn25tsq12g725no771p7fbv6f4@icrsf2026.aj63236.github.io
+DESCRIPTION:ICRSF 2026 第 2 天 Day 2\nRectal Cancer at the Crossroads: T
+ NT\, Organ Preservation\, and Surgical Salvage\n直腸癌的十字路口
+ ：全程前導治療、器官保留與救援手術\n\n15:20 When TNT Fall
+ s Short… Surgical Rescue Strategies after Regrowth and Incomplete Respon
+ se\n　TNT 不夠時：再生長與反應不完全後的救援手術策略
+ \n15:32 Implementing 'Watch and Wait' Strategy for Rectal Cancer in Hong K
+ ong: Opportunities and Challenges\n　香港推行直腸癌「觀察等待
+ 」策略：機會與挑戰\n15:44 Early Rectal Cancer Treatment Strategy
+ \n　早期直腸癌的治療策略\n15:56 Critical Appraisal of TNT for A
+ dvanced Rectal Cancer: Indication and Future Perspectives\n　晚期直腸
+ 癌 TNT 的批判性評讀：適應症與展望\n16:08 Discussion 討論\n
+ \n座長 Moderators: George Chang\, Jaw-Yuan Wang\n講者 Speakers: Konish
+ i\, Simon Ng\, Young Il Kim\, Suk-Hwan Lee\n\n議程以官網為準 Progra
+ m: https://twicrsf.org/p/daily-program
+LOCATION:台北國際會議中心（TICC）201BC
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:201DE｜S16 低位前切除症候群 The LARS Challenge
+DTSTART;TZID=Asia/Taipei:20261205T154000
+DTEND;TZID=Asia/Taipei:20261205T164000
+DTSTAMP:20261203T052712Z
+UID:p79fs76bb8d9n36rp0rav0pi70@icrsf2026.aj63236.github.io
+DESCRIPTION:ICRSF 2026 第 2 天 Day 2\nThe LARS Challenge: Predict\, Prev
+ ent\, and Manage\n低位前切除症候群（LARS）：預測、預防與
+ 處置\n\n15:40 Beyond the Surgical Plane: Exploring Autonomic Nerve Injur
+ y and LARS with EUREKA\n　手術平面之外：以 EUREKA 探討自主神
+ 經損傷與 LARS\n15:52 LARS after Rectal Cancer Surgery: Can We Predict 
+ Who Will Suffer?\n　直腸癌術後 LARS：能預測誰會受苦嗎？\n1
+ 6:04 Preventing LARS: What Can the Surgeon Really Do?\n　預防 LARS：
+ 外科醫師真正能做什麼？\n16:16 From Symptoms to Strategy: A Prac
+ tical Algorithm for Managing LARS\n　從症狀到策略：LARS 的實用
+ 處置流程\n16:28 Discussion 討論\n\n座長 Moderators: Songphol Malak
+ orn\, Carlo Cajucom\n講者 Speakers: Hanaoka\, Chung-Hung Yeh\, Seow-Choe
+ n\, Mazlan\n\n議程以官網為準 Program: https://twicrsf.org/p/daily-p
+ rogram
+LOCATION:台北國際會議中心（TICC）201DE
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:201BC｜S10 全直腸繫膜切除的藝術 The Art of TME
+DTSTART;TZID=Asia/Taipei:20261205T164000
+DTEND;TZID=Asia/Taipei:20261205T175000
+DTSTAMP:20261203T052712Z
+UID:6md2rcd540fcehof3tqju69mlg@icrsf2026.aj63236.github.io
+DESCRIPTION:ICRSF 2026 第 2 天 Day 2\nThe Art of TME 全直腸繫膜切
+ 除的藝術\n\n16:40 The Role of Assistance in TME\n　助手在 TME 中
+ 的角色\n16:52 Managing the Difficult TME\n　困難 TME 的處理\n17:0
+ 4 AI-based Real-time Navigation System for the Dissection Plane in Laparos
+ copic TME\n　腹腔鏡 TME 剝離平面的 AI 即時導航系統\n17:16 S
+ ingle-Port Robotic Surgery in TME: Current Role and Future Perspectives\n
+ 　單孔機器人 TME：現況與展望\n17:28 Laparoscopic Approach to t
+ he Perineal Phase of APR\n　APR 會陰階段的腹腔鏡做法\n17:40 Dis
+ cussion 討論\n\n座長 Moderators: Kay Uehara\, Been-Ren Lin\n講者 Spe
+ akers: Gyu-Seog Choi\, Konishi\, Masaaki Ito\, Ichiro Takemasa\, Shunsuke 
+ Tsukamoto\n\n議程以官網為準 Program: https://twicrsf.org/p/daily-pr
+ ogram
+LOCATION:台北國際會議中心（TICC）201BC
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:201DE｜S17 TWCRS 論文獎得主 The Winner of TWCRS Articles
+DTSTART;TZID=Asia/Taipei:20261205T170000
+DTEND;TZID=Asia/Taipei:20261205T174000
+DTSTAMP:20261203T052712Z
+UID:a6e6evs5ru6se9jte5b291o9ik@icrsf2026.aj63236.github.io
+DESCRIPTION:ICRSF 2026 第 2 天 Day 2\nThe Winner of TWCRS Articles 學
+ 會論文獎得主報告\n\n17:00 Comparison of Overall Survival between V
+ ectibix and Erbitux in the Treatment of Metastatic Colorectal Cancer: A Re
+ trospective Cohort Study from the TriNetX Global Collaborative Networks\n
+ 　Vectibix 與 Erbitux 治療轉移性大腸直腸癌的整體存活比
+ 較：TriNetX 回溯性世代研究\n17:10 LigaSure versus Ferguson Hemorr
+ hoidectomy: A Community Hospital Experience\n　LigaSure 與 Ferguson 痔
+ 瘡切除術比較：區域醫院經驗\n17:20 Predictive Factors and Prog
+ nosis of Stage I–III Colon Cancer Patients According to Early Recurrence
+  Time after Curative Resection\n　第一至三期結腸癌根治術後，
+ 依早期復發時間分析的預測因子與預後\n17:30 Discussion 討
+ 論\n\n座長 Moderators: Jian-Syun Chen\, Hung-Hsin Lin\n報告者 Presen
+ ters: Chia-Chang Yeh\, Po-Yi Kuo\, Pei-Huan Wu\n\n議程以官網為準 Pr
+ ogram: https://twicrsf.org/p/daily-program
+LOCATION:台北國際會議中心（TICC）201DE
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:年會晚宴 ICRSF 2026 Gala Dinner
+DTSTART;TZID=Asia/Taipei:20261205T184500
+DTEND;TZID=Asia/Taipei:20261205T210000
+DTSTAMP:20261203T052712Z
+UID:9fgigl03o68fkqmjrgc9ogdhpc@icrsf2026.aj63236.github.io
+DESCRIPTION:ICRSF 2026 第 2 天 Day 2\n年會晚宴 Gala Dinner\n地點 V
+ enue：3F 宴會廳 Banquet Hall\n議程 Program: https://twicrsf.org/p/da
+ ily-program
+LOCATION:台北國際會議中心（TICC）3F 宴會廳
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:201BC｜D4 單孔經肛微創影片 SP-TAMIS Video
+DTSTART;TZID=Asia/Taipei:20261206T080000
+DTEND;TZID=Asia/Taipei:20261206T095000
+DTSTAMP:20261203T052712Z
+UID:gcaijugt1uhg861uj847mr887c@icrsf2026.aj63236.github.io
+DESCRIPTION:ICRSF 2026 第 3 天 Day 3\nVideo: From the Start to the End\n
+ 影片：手術從頭到尾\n\nD4-1 SP-TAMIS 單孔機器人經肛微創
+ 手術（Yu-Yao Chang）\nD4-2 SP-TAMIS 單孔機器人經肛微創手術
+ （Soon Soo Yang）\n\n座長 Moderators: Ichiro Takemasa\, Jeng-Fu You\n
+ 討論 Panel: Yi-Jong Chern\, Yu-Jen Hsu\, Chien-Chang Lu\n\n議程以官
+ 網為準 Program: https://twicrsf.org/p/daily-program
+LOCATION:台北國際會議中心（TICC）201BC
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:201DE｜D6 肛門瘻管影片 Fistula Video
+DTSTART;TZID=Asia/Taipei:20261206T080000
+DTEND;TZID=Asia/Taipei:20261206T102000
+DTSTAMP:20261203T052712Z
+UID:uummmgmavs4517ks1dkjgb48ac@icrsf2026.aj63236.github.io
+DESCRIPTION:ICRSF 2026 第 3 天 Day 3\nVideo: From the Start to the End\n
+ 影片：手術從頭到尾\n\nD6-1 Fistula 肛門瘻管（Rojanasakul）
+ \nD6-2 Fistula 肛門瘻管（Garg）\n\n座長 Moderators: Surendra Manto
+ o\, Chao-Yang Chen\n討論 Panel: Ming-Hao Hsieh\, Cajucom\, Yu-Hao Su\n\n
+ 議程以官網為準 Program: https://twicrsf.org/p/daily-program
+LOCATION:台北國際會議中心（TICC）201DE
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:201BC｜S18 專題演講：外科職涯發展 Plenary: Development
+  of Surgical Career
+DTSTART;TZID=Asia/Taipei:20261206T100000
+DTEND;TZID=Asia/Taipei:20261206T105000
+DTSTAMP:20261203T052712Z
+UID:g7tpv46s06b5qota00et32p8v4@icrsf2026.aj63236.github.io
+DESCRIPTION:ICRSF 2026 第 3 天 Day 3\nPlenary Session: Development of Su
+ rgical Career\n專題演講：外科職涯發展\n\n10:00 How to Develop a
+ n Outstanding Surgical Department\n　如何打造一個傑出的外科部
+ 門\n10:20 Starting from zero\n　從零開始\n10:40 Discussion 討論\n
+ \n座長 Moderators: Isaac Seow-En\, David Tao-Wei Ke\n講者 Speakers: Fr
+ ancis Seow-Choen\, William Chen\n\n議程以官網為準 Program: https://
+ twicrsf.org/p/daily-program
+LOCATION:台北國際會議中心（TICC）201BC
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Poster Area｜海報口頭報告 Poster Presentation
+DTSTART;TZID=Asia/Taipei:20261206T102000
+DTEND;TZID=Asia/Taipei:20261206T104400
+DTSTAMP:20261203T052712Z
+UID:3mpvkqr548tp6fsq3lvve756s4@icrsf2026.aj63236.github.io
+DESCRIPTION:ICRSF 2026 第 3 天 Day 3\nPoster Presentation 海報口頭
+ 報告（每篇 4 分鐘）\n\n10:20 Rectosigmoid Metastasis from Invasive
+  Ductal Breast Carcinoma Mimicking Inflammatory Bowel Disease\n　侵襲
+ 性乳管癌轉移至直腸乙狀結腸，表現類似發炎性腸道疾
+ 病\n10:24 Metastatic Head and Neck Squamous Cell Carcinoma Presenting as 
+ a Transverse Colon Tumor: A Case Report\n　頭頸部鱗狀細胞癌轉移
+ ，以橫結腸腫瘤表現：病例報告\n10:28 Surgical Smoke Quantific
+ ation\n　手術煙霧定量\n10:32 Preoperative Systemic Inflammation Res
+ ponse Index (SIRI) as an Independent Prognostic Marker for Overall Surviva
+ l in Patients with Stage I-III Colorectal Cancer after Radical Resection\n
+ 　術前全身性發炎反應指數（SIRI）作為第一至三期大腸
+ 直腸癌根治術後整體存活的獨立預後指標\n10:36 Prognostic i
+ mpact of baseline body mass index\, neutrophil-to-lymphocyte ratio\, and s
+ ystemic immune-inflammation index in patients with locally advanced rectal
+  cancer undergoing intensified neoadjuvant chemoradiotherapy\n　BMI、NLR
+ 、SII 對接受強化前導化放療之局部晚期直腸癌的預後影
+ 響\n10:40 Hot Biopsy Forceps Debridement in Video-Assisted Anal Fistula T
+ reatment (VAAFT): A Technical Note\n　影像輔助肛瘻治療（VAAFT）
+ 中以熱切片鉗清創：技術報告\n\n報告者 Presenters: Yuan-Tzu 
+ Lan\, Che-Lun Lin\, Yi-Chun Du\, Chi-Han Yang\, Guan-Ying Chen\, Shu-Hsuan
+  Huang\n\n議程以官網為準 Program: https://twicrsf.org/p/daily-progr
+ am
+LOCATION:台北國際會議中心（TICC）Poster Area
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:201DE｜S21 從手術刀到科學：論文發表 From Scalpel to S
+ cience
+DTSTART;TZID=Asia/Taipei:20261206T105000
+DTEND;TZID=Asia/Taipei:20261206T120000
+DTSTAMP:20261203T052712Z
+UID:nmh6uu4dnnsqki6d9s6jm8aopc@icrsf2026.aj63236.github.io
+DESCRIPTION:ICRSF 2026 第 3 天 Day 3\nFrom Scalpel to Science: The Road 
+ to Publication\n從手術刀到科學：論文發表之路\n\n10:50 How to
+  Write a Clinical Paper\n　如何寫臨床論文\n11:02 How to Structure 
+ a Scientific Paper\n　科學論文的架構\n11:14 Common Reasons of Reje
+ ction\n　常見的退稿原因\n11:26 Using AI in Medical Writing: What I
+ s Helpful? What Is Dangerous?\n　用 AI 寫醫學論文：哪些有幫助
+ ？哪些危險？\n11:38 From Operating Room to Publication: Turning Clin
+ ical Experience into Scientific Evidence\n　從開刀房到發表：把
+ 臨床經驗變成科學證據\n11:50 Discussion 討論\n\n座長 Moderato
+ rs: Abe Fingerhut\, Hsiang Lin Tsai\n講者 Speakers: Shih-Ching Chang\, Y
+ i-Chang Chen\, In Ja Park\, Fingerhut\, Chih-Chien Wu\n\n議程以官網
+ 為準 Program: https://twicrsf.org/p/daily-program
+LOCATION:台北國際會議中心（TICC）201DE
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:201BC｜S19 精準醫療 Precision Medicine（中文場）
+DTSTART;TZID=Asia/Taipei:20261206T110000
+DTEND;TZID=Asia/Taipei:20261206T120000
+DTSTAMP:20261203T052712Z
+UID:nvbt0q94inananslvgt11daiuc@icrsf2026.aj63236.github.io
+DESCRIPTION:ICRSF 2026 第 3 天 Day 3\nMandarin Session Precision Medicin
+ e 精準醫療\n\n11:00 The Pathologist's Role in Translating NGS Findings
+  into Precision Cancer Care\n　病理科醫師如何把 NGS 結果轉化
+ 為精準癌症照護\n11:12 Genetic Testing in Non-metastatic CRC\n　非
+ 轉移性大腸直腸癌的基因檢測\n11:24 Genetic Testing in Metastat
+ ic CRC\n　轉移性大腸直腸癌的基因檢測\n11:36 From Genomics to
+  Surgery: The Surgeon's decision in Precision Oncology\n　從基因體到
+ 手術：精準腫瘤學中外科醫師的決策\n11:48 Discussion 討論
+ \n\n座長 Moderators: Hao-Wei Teng\, Po-Chuan Chen\n講者 Speakers: Chie
+ n-Feng Li\, Ching-Tso Chen\, Feng-Che Kuan\, Feng-Fan Chiang\n\n議程以
+ 官網為準 Program: https://twicrsf.org/p/daily-program
+LOCATION:台北國際會議中心（TICC）201BC
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:201BC｜L6 午餐會（Pierre Fabre）Lunch Symposium
+DTSTART;TZID=Asia/Taipei:20261206T120000
+DTEND;TZID=Asia/Taipei:20261206T123000
+DTSTAMP:20261203T052712Z
+UID:812o43f38dsrh366kns0go64l0@icrsf2026.aj63236.github.io
+DESCRIPTION:ICRSF 2026 第 3 天 Day 3\nMandarin Lunch Symposium (VI) · P
+ ierre Fabre（中文場）\n\nBRAFV600E-mutant mCRC: Redefining the Landsc
+ ape\n　BRAF V600E 突變轉移性大腸直腸癌：重新定義治療版
+ 圖\n\n講者 Speaker: Sheng-Chi Chang\n座長 Moderator: Yu-Jen Hsu\n\n
+ 議程以官網為準 Program: https://twicrsf.org/p/daily-program
+LOCATION:台北國際會議中心（TICC）201BC
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:201DE｜L8 午餐會（必治妥 BMS）Lunch Symposium
+DTSTART;TZID=Asia/Taipei:20261206T120000
+DTEND;TZID=Asia/Taipei:20261206T123000
+DTSTAMP:20261203T052712Z
+UID:ij5f30nc72aqrq19lbifqof03s@icrsf2026.aj63236.github.io
+DESCRIPTION:ICRSF 2026 第 3 天 Day 3\nMandarin Lunch Symposium (VIII) ·
+  BMS（中文場）\n\nAdvancing Immunotherapy in dMMR/MSI-H Colorectal Ca
+ ncer Outcomes\n　提升 dMMR/MSI-H 大腸直腸癌的免疫治療成效\n
+ \n講者 Speaker: Meng-Che Hsieh\n座長 Moderator: Chih-I Chen\n\n議程
+ 以官網為準 Program: https://twicrsf.org/p/daily-program
+LOCATION:台北國際會議中心（TICC）201DE
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:201BC｜L7 午餐會（默克 Merck）Lunch Symposium
+DTSTART;TZID=Asia/Taipei:20261206T123000
+DTEND;TZID=Asia/Taipei:20261206T125000
+DTSTAMP:20261203T052712Z
+UID:egokkmaddfqdsenlm34qtsf53o@icrsf2026.aj63236.github.io
+DESCRIPTION:ICRSF 2026 第 3 天 Day 3\nMandarin Lunch Symposium (VII) · 
+ Merck（中文場）\n\nAnti-EGFR Therapy in mCRC Redefining the Long-Term
+  Survival Horizon\n　轉移性大腸直腸癌抗 EGFR 治療：重新定
+ 義長期存活\n\n講者 Speaker: Chih-Chien Wu\n座長 Moderator: Hao-We
+ i Teng\n\n議程以官網為準 Program: https://twicrsf.org/p/daily-progr
+ am
+LOCATION:台北國際會議中心（TICC）201BC
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:201DE｜L9 午餐會（默沙東 MSD）Lunch Symposium
+DTSTART;TZID=Asia/Taipei:20261206T123000
+DTEND;TZID=Asia/Taipei:20261206T125000
+DTSTAMP:20261203T052712Z
+UID:hvigk0g0p4mqk78mqd0ul0kfs0@icrsf2026.aj63236.github.io
+DESCRIPTION:ICRSF 2026 第 3 天 Day 3\nMandarin Lunch Symposium (IX) · M
+ SD（中文場）\n\nNavigating Reimbursement Policies for First-Line / KN
+ 177 Treatment in MSI-H/dMMR Metastatic / Colorectal Cancer: Impact on Clin
+ ical Practice and irAE Management\n　MSI-H/dMMR 轉移性大腸直腸癌
+ 一線（KN177）治療的健保給付：對臨床與免疫相關不良事
+ 件處置的影響\n\n講者 Speaker: Ming-Huang Chen\n座長 Moderator: C
+ hun-Chi Lin\n\n議程以官網為準 Program: https://twicrsf.org/p/daily-
+ program
+LOCATION:台北國際會議中心（TICC）201DE
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:201BC｜會員大會 General Assembly
+DTSTART;TZID=Asia/Taipei:20261206T130000
+DTEND;TZID=Asia/Taipei:20261206T135000
+DTSTAMP:20261203T052712Z
+UID:29nbgv63i1pnqti26bg198lduk@icrsf2026.aj63236.github.io
+DESCRIPTION:ICRSF 2026 第 3 天 Day 3\n會員大會 Society Meeting (Gene
+ ral Assembly)\n理事長、秘書長報告，含頒獎\nPresident & Secret
+ ary-General reports\, award presentations\n\n議程以官網為準 Program
+ : https://twicrsf.org/p/daily-program
+LOCATION:台北國際會議中心（TICC）201BC
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:201BC｜D5 結腸手術影片 Colon Video（Hugo／達文西左半
+ 結腸）
+DTSTART;TZID=Asia/Taipei:20261206T140000
+DTEND;TZID=Asia/Taipei:20261206T154000
+DTSTAMP:20261203T052712Z
+UID:bpm5acgj4tltdpmto8osrudrj4@icrsf2026.aj63236.github.io
+DESCRIPTION:ICRSF 2026 第 3 天 Day 3\nVideo: From the Start to the End\n
+ 影片：手術從頭到尾\n\nD5-1 Colon – Hugo\n　結腸手術 – Hu
+ go 機器人（David Tao-Wei Ke）\nD5-2 Colon – da Vinci LH (Left Hemic
+ olectomy)\n　達文西左半結腸切除（Mina Ming-Yin Shen）\n\n座
+ 長 Moderators: Ching-Wen Huang\, Simon Ng\n討論 Panel: Soon Soo Yang\, 
+ Tzu-Chun Chen\n\n議程以官網為準 Program: https://twicrsf.org/p/dail
+ y-program
+LOCATION:台北國際會議中心（TICC）201BC
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:201DE｜S22 憩室炎辯論：開不開刀 Debate: Diverticulitis
+ （中文場）
+DTSTART;TZID=Asia/Taipei:20261206T140000
+DTEND;TZID=Asia/Taipei:20261206T150000
+DTSTAMP:20261203T052712Z
+UID:32vh54k5dkodp80rsnh318pb1c@icrsf2026.aj63236.github.io
+DESCRIPTION:ICRSF 2026 第 3 天 Day 3\nMandarin Session Debate: Diverticu
+ litis – Surgery Yes or No?\n辯論：憩室炎該不該開刀？\n\nCase
+  presentation + voting\n　病例報告＋現場投票\n\n辯論者 Debate
+ rs: Chun-Kai Liao\, Yen-Chen Shao\, Hou-Hsuan Cheng\, Hung-Hsin Lin\, Ying
+ -Chi Huang\, Je-Ming Hu\n座長 Moderators: Chia-Lin Chou\, Keng-Li Lin\n
+ \n議程以官網為準 Program: https://twicrsf.org/p/daily-program
+LOCATION:台北國際會議中心（TICC）201DE
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:201DE｜S23 痔瘡 Hemorrhoids
+DTSTART;TZID=Asia/Taipei:20261206T152000
+DTEND;TZID=Asia/Taipei:20261206T163000
+DTSTAMP:20261203T052712Z
+UID:n9j7lbct9m2vu4088r32grbiso@icrsf2026.aj63236.github.io
+DESCRIPTION:ICRSF 2026 第 3 天 Day 3\nEnglish / Mandarin Hemorrhoids 痔
+ 瘡（英文／中文）\n\n15:20 Less Pain\, Less Invasive – Is It Bett
+ er?\n　更少痛、更微創，就比較好嗎？\n15:32 Pain Management
+ \n　疼痛控制\n15:44 Laser Hemorrhoidoplasty: Innovation or Overpromis
+ ing?\n　雷射痔瘡成形術：創新還是過度承諾？\n15:56 Supple
+ ment of Enhancing Wound Recovery\n　促進傷口癒合的營養補充\n16
+ :08 Discussion 討論\n\n座長 Moderators: Te-Cheng Yueh\, Chien-Kuo Liu
+ \n講者 Speakers: Yen-Chen Shao\, Pin-Chun Chen\, Sheng-Chi Chang\, Yu-Ha
+ o Su\n\n議程以官網為準 Program: https://twicrsf.org/p/daily-program
+LOCATION:台北國際會議中心（TICC）201DE
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:201BC｜S20 性別友善 Gender-Friendly Care（中文場）
+DTSTART;TZID=Asia/Taipei:20261206T160000
+DTEND;TZID=Asia/Taipei:20261206T165000
+DTSTAMP:20261203T052712Z
+UID:oevesfubnkp2pipqfneju1vddg@icrsf2026.aj63236.github.io
+DESCRIPTION:ICRSF 2026 第 3 天 Day 3\nMandarin Session 性別友善 Gend
+ er-Friendly Care\n\n不只是痔瘡與肛裂：診間常見與非典型性
+ 傳染病（STD）的防線突破、問診技巧與未成年案例處置\n
+ 　More than Hemorrhoids and Fissures: Common and Atypical STDs in the Cli
+ nic — Breaking Through Barriers\, History-Taking Skills\, and Managing C
+ ases Involving Minors\n\n講者 Speaker: Yi-Chia Huang\n座長 Moderator: 
+ Chia-Yu Tsai\n\n議程以官網為準 Program: https://twicrsf.org/p/daily
+ -program
+LOCATION:台北國際會議中心（TICC）201BC
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:201BC｜閉幕典禮＋抽獎 Closing Ceremony + Lucky Draw
+DTSTART;TZID=Asia/Taipei:20261206T165000
+DTEND;TZID=Asia/Taipei:20261206T171000
+DTSTAMP:20261203T052712Z
+UID:j91qqmqa191c2oh6272rol0opk@icrsf2026.aj63236.github.io
+DESCRIPTION:ICRSF 2026 第 3 天 Day 3\n閉幕典禮＋抽獎 Closing Cere
+ mony + Lucky Draw\n\n議程以官網為準 Program: https://twicrsf.org/p/
+ daily-program
+LOCATION:台北國際會議中心（TICC）201BC
+END:VEVENT
+END:VCALENDAR
