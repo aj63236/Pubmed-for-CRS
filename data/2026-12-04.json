@@ -1,0 +1,1768 @@
+{
+ "date": "2026-12-04",
+ "generated_at": "2026-12-04T05:27:25+08:00",
+ "count": 18,
+ "papers": [
+  {
+   "pmid": "43127081",
+   "title": "Application of generative artificial intelligence in clinical teaching of colorectal surgery: an exploratory cluster-randomized controlled study",
+   "journal": "Int J Colorectal Dis",
+   "journal_full": "International journal of colorectal disease",
+   "issn": "1432-1262",
+   "issn_linking": "0179-1958",
+   "impact_factor": 2.9,
+   "if_year": "2026",
+   "year": "2026",
+   "month": "Sep",
+   "doi": "10.3389/frai.2026.1815315",
+   "ptype": "Randomized Controlled Trial",
+   "ptype_list": [
+    "Randomized Controlled Trial"
+   ],
+   "authors": "Liu Z, Wang M, Xu H, Hu S",
+   "abstract": "PURPOSE: To evaluate a faculty-supervised, ChatGPT-supported blended teaching model during a 4-week colorectal surgery internship.\nMETHODS: Thirty interns in four pre-existing internship groups participated between June and September 2025. An online draw assigned two groups (15 students) to conventional teaching and two (15 students) to ChatGPT-supported blended teaching. The primary educational outcome was the overall course score: 50% final theoretical examination and 50% practical examination. The practical score comprised 20% laparoscopic procedural assessment, 40% suturing, and 40% case analysis. The main analysis compared the 30 students by allocated teaching arm. A cluster-level analysis was performed as a sensitivity analysis.\nRESULTS: Mean overall scores were 76.77 (SD 3.80) in the control arm and 86.85 (SD 2.78) in the ChatGPT-supported arm. The student-level mean difference was 10.08 points (95% CI 7.58 to 12.58; P < 0.001). Holm-adjusted P values for the seven secondary outcomes ranged from < 0.001 to 0.003. In the cluster-level sensitivity analysis, the mean difference was 10.13 points (95% CI -0.19 to 20.45; exact P = 0.333).\nCONCLUSION: The ChatGPT-supported arm had higher short-term educational scores in the student-level analysis. Because allocation occurred in only four internship groups, the precision of this analysis may be overstated and the findings remain exploratory.",
+   "watched": [],
+   "related": [],
+   "title_zh": "生成式人工智慧應用於大腸直腸外科臨床教學：探索性群集隨機對照研究",
+   "abstract_zh": "目的：評估在為期4週的大腸直腸外科實習期間，由教師督導、ChatGPT支援的混成教學模式。方法：2025年6月至9月間，四個既有實習組共30名實習醫師參與研究。透過線上抽籤，將兩組（15名學生）分配至傳統教學，另兩組（15名學生）分配至ChatGPT支援的混成教學。主要教育結果為課程總成績：期末理論考試占50%，實作考試占50%。實作成績由腹腔鏡操作評量占20%、縫合占40%，以及病例分析占40%組成。主要分析依分配的教學組別比較30名學生，並以群集層級分析作為敏感度分析。結果：對照組平均總成績為76.77分（標準差3.80），ChatGPT支援組為86.85分（標準差2.78）。學生層級的平均差為10.08分（95%信賴區間7.58至12.58；P < 0.001）。七項次要結果經Holm校正後的P值介於 < 0.001至0.003。群集層級敏感度分析的平均差為10.13分（95%信賴區間−0.19至20.45；精確P值 = 0.333）。結論：學生層級分析顯示，ChatGPT支援組的短期教育成績較高。由於僅以四個實習組進行分配，此分析的精確度可能被高估，研究結果仍屬探索性。",
+   "evidence_level": "RCT",
+   "score": 5,
+   "score_reason": "雖採群集隨機分派，但僅四個群集，群集層級分析的信賴區間跨越零，效果仍不確定。對實習教學有參考價值，值得教學負責人讀全文，但不足以支持全面導入。",
+   "relevance": "中度相關",
+   "relevance_why": "直接涉及大腸直腸外科實習教學，但未評估病人照護結果或長期臨床能力。",
+   "novelty": "仍屬早期",
+   "one_liner": "30名大腸直腸外科實習醫師中，ChatGPT輔助比傳統教學總分高10.08分（學生層級）。",
+   "action": "目前不需改變做法；僅4群且群集分析未達顯著，不宜據此全面導入實習教學。",
+   "pico": {
+    "P": "四個既有大腸直腸外科實習組，共30名實習醫師，實習期4週",
+    "I": "教師督導、ChatGPT支援的混成教學；兩組共15人",
+    "C": "傳統教學；兩組共15人",
+    "O": "主要結果：課程總成績，由理論考試與實作考試各占50%；次要結果共七項，摘要未逐項列明"
+   },
+   "effects": [],
+   "key_numbers": [
+    "總成績：ChatGPT組86.85分，對照組76.77分",
+    "學生層級差10.08分；95% CI 7.58至12.58",
+    "群集差10.13分；95% CI −0.19至20.45；P=0.333"
+   ],
+   "cautions": [
+    "僅4個群集；學生層級分析可能高估精確度。",
+    "僅4週教學成績，不能推論長期能力或病人效益。",
+    "群集分析信賴區間跨零，尚不能確立教學效益。"
+   ],
+   "unassessable": [
+    "分派隱蔽及線上抽籤的具體執行方式",
+    "評分者盲法",
+    "是否符合完整ITT原則及缺失資料處理方式",
+    "失訪、退出或未完成考試情形",
+    "試驗註冊與預先指定分析計畫",
+    "考題及實作評量的效度、評分者一致性",
+    "組間基線能力與教學接觸時間是否均衡",
+    "組間污染、ChatGPT版本及實際使用程度",
+    "利益衝突與經費來源",
+    "導入成本及教師督導負擔"
+   ],
+   "context_verdict": "無相關前作",
+   "context": "無相關前作",
+   "summary_provider": "openai",
+   "summary_model": "gpt-6.1-sol",
+   "summary_usage": {
+    "input_tokens": 2830,
+    "input_tokens_details": {
+     "cache_write_tokens": 2827,
+     "cache_write_tokens_details": {
+      "ttl_12h_tokens": 0,
+      "ttl_30m_tokens": 2827
+     },
+     "cached_tokens": 0
+    },
+    "output_tokens": 1552,
+    "output_tokens_details": {
+     "reasoning_tokens": 386
+    },
+    "total_tokens": 4382
+   },
+   "added_at": "2026-12-04T05:24:17+08:00"
+  },
+  {
+   "pmid": "43127520",
+   "title": "Methyltransferase-like 3: structure, biological function and role in tumor immune escape and treatment",
+   "journal": "J Transl Med",
+   "journal_full": "Journal of translational medicine",
+   "issn": "1479-5876",
+   "issn_linking": "1479-5876",
+   "impact_factor": 9.7,
+   "if_year": "2026",
+   "year": "2026",
+   "month": "Sep",
+   "doi": "10.1016/j.phrs.2025.107666",
+   "ptype": "Review",
+   "ptype_list": [
+    "Review"
+   ],
+   "authors": "Liu G, Zhu Y, Zhang J, Wu J, Liao M, Zhao J",
+   "abstract": "Tumor immune escape (TIE) is a critical factor in tumorigenesis. As the most prevalent RNA modification in eukaryotes, N6-methyladenosine (m6A) is dynamically regulated and participates in the remodeling the tumor immune microenvironment. Methyltransferase-like 3 (METTL3), the core catalytic subunit of the m6A methyltransferase complex, exerts pivotal regulatory functions in this process. Accumulating evidence indicates that METTL3 modulates gene expression at the post-transcriptional level, contributing to TIE and significantly influencing the efficacy of tumor immunotherapy. In malignancies such as acute myelogenous leukemia, pancreatic cancer, and colorectal cancer, METTL3 drives both intrinsic metabolic reprogramming in tumor cells and functional phenotypic remodeling of tumor-infiltrating immune cells, thereby reshaping anti-tumor immune responses through dual pathways. However, the complete molecular network underlying METTL3-mediated TIE remains to be systematically elucidated. This review summarizes the molecular structure, biological functions, regulatory mechanisms of expression, and molecular regulatory networks of METTL3. It comprehensively elaborates on its mechanisms of action in TIE, focusing on tumor cell metabolic reprogramming and immune cell functional regulation, and analyzes its clinical expression profiles and therapeutic relevance. Furthermore, we discuss key unresolved scientific questions in this field, aiming to facilitate an in-depth understanding of the specific mechanisms of METTL3 in tumorigenesis and to promote its clinical translational applications. In conclusion, as a critical molecular hub bridging intrinsic tumor cell properties and microenvironmental immune responses, METTL3 represents a highly promising anti-tumor therapeutic target. Nevertheless, translating precise targeting strategies into tangible clinical benefits depends on further refined dissection of the regulatory network within the TIE and the development of highly specific targeted agents.",
+   "watched": [],
+   "related": [
+    {
+     "pmid": "42352951",
+     "date": "2026-06-26",
+     "title_zh": "大腸直腸癌中的N7-甲基鳥苷（m7G）修飾：分子機轉與臨床意涵",
+     "score": 2,
+     "one_liner": "本文綜述m7G RNA修飾（METTL1/WDR4、eIF4E等）在大腸直腸癌致病、進展、預後與治療中的分子機轉，屬純機轉整理無臨床數據。",
+     "sim": 0.197
+    },
+    {
+     "pmid": "42656730",
+     "date": "2026-08-28",
+     "title_zh": "大腸直腸癌中 m6A 修飾與代謝重編程的交互作用：從免疫微環境到臨床應用",
+     "score": 2,
+     "one_liner": "本文為綜述，整理 m6A 修飾如何透過代謝重編程調控 CRC 腫瘤微環境與免疫抑制，無臨床數據。",
+     "sim": 0.189
+    },
+    {
+     "pmid": "42656730",
+     "date": "2026-08-29",
+     "title_zh": "大腸直腸癌中m6A修飾與代謝重編程的相互作用：從免疫微環境到臨床應用",
+     "score": 2,
+     "one_liner": "本文綜述m6A修飾如何透過調控代謝重編程與腫瘤微環境促進CRC進展，屬機轉性整理，無量化臨床數據。",
+     "sim": 0.189
+    }
+   ],
+   "title_zh": "甲基轉移酶樣蛋白3：結構、生物功能及其在腫瘤免疫逃脫與治療中的角色",
+   "abstract_zh": "腫瘤免疫逃脫（TIE）是腫瘤發生的關鍵因素。N6-甲基腺苷（m6A）是真核生物中最常見的RNA修飾，受到動態調控，並參與腫瘤免疫微環境的重塑。甲基轉移酶樣蛋白3（METTL3）是m6A甲基轉移酶複合體的核心催化次單元，在此過程中發揮關鍵的調控功能。日益累積的證據顯示，METTL3在轉錄後層級調控基因表現，促成TIE，並顯著影響腫瘤免疫治療的療效。在急性骨髓性白血病、胰臟癌及大腸直腸癌等惡性腫瘤中，METTL3同時驅動腫瘤細胞內在的代謝重編程，以及腫瘤浸潤免疫細胞的功能表型重塑，進而透過雙重路徑重塑抗腫瘤免疫反應。然而，METTL3介導TIE的完整分子網絡仍有待系統性闡明。本綜述整理METTL3的分子結構、生物功能、表現調控機制及分子調控網絡。本文全面闡述其在TIE中的作用機制，著重於腫瘤細胞代謝重編程及免疫細胞功能調控，並分析其臨床表現特徵與治療相關性。此外，我們討論此領域尚未解決的關鍵科學問題，旨在促進對METTL3在腫瘤發生中特定機制的深入理解，並推動其臨床轉譯應用。總而言之，METTL3作為連結腫瘤細胞內在特性與微環境免疫反應的關鍵分子樞紐，是極具潛力的抗腫瘤治療標的。然而，要將精準標靶策略轉化為實際臨床效益，仍有賴於進一步精細解析TIE中的調控網絡，並開發高專一性的標靶藥物。",
+   "evidence_level": "綜述",
+   "score": 2,
+   "score_reason": "屬跨癌別機轉綜述，摘要未提供可評估臨床療效的量化資料，無法支持治療決策。對大腸直腸外科日常實務效益有限，較適合投入腫瘤免疫或轉譯研究者閱讀全文。",
+   "relevance": "低度相關",
+   "relevance_why": "雖涵蓋大腸直腸癌，但主軸為METTL3與免疫逃脫機轉，未提供外科介入或臨床治療比較。",
+   "novelty": "仍屬早期",
+   "one_liner": "本綜述整理METTL3調控腫瘤代謝與免疫逃脫的機轉，未提供人數、臨床對照或量化療效。",
+   "action": "目前不需改變做法；勿據此調整大腸直腸癌免疫治療，摘要未提供臨床療效證據。",
+   "pico": {
+    "P": "涵蓋急性骨髓性白血病、胰臟癌及大腸直腸癌等惡性腫瘤的文獻；研究篇數與病人人數未報告。",
+    "I": "METTL3的結構、功能、表現調控，以及其參與代謝重編程與免疫逃脫的機轉及標靶治療潛力。",
+    "C": "無對照組（綜述本身未設定臨床比較）。",
+    "O": "未設定主要與次要臨床outcome；討論腫瘤免疫逃脫、免疫細胞功能及潛在治療意義。"
+   },
+   "effects": [],
+   "key_numbers": [
+    "納入研究篇數與總病人人數：摘要未報告。",
+    "臨床療效絕對值、效應量與信賴區間：未報告。",
+    "陰性結果及治療不良事件發生率：未報告。"
+   ],
+   "cautions": [
+    "機轉與標靶潛力不等於臨床獲益，不能據此調整免疫治療。",
+    "跨癌別整理，無法直接將其他癌別機轉套用至大腸直腸癌。",
+    "未報告研究規模、絕對療效或信賴區間，無法量化效益。"
+   ],
+   "unassessable": [
+    "文獻搜尋策略、涵蓋期間、納入排除標準與研究選取完整性。",
+    "納入研究的設計、樣本數、偏誤風險及證據一致性。",
+    "所引臨床試驗的隨機化、分派隱匿、盲法、ITT分析、失訪率與試驗註冊。",
+    "大腸直腸癌特定族群的臨床療效、安全性及適用性。",
+    "資金來源、利益衝突及成本效益。"
+   ],
+   "context_verdict": "延伸前作",
+   "context": "相較前述兩篇探討大腸直腸癌m6A修飾、代謝重編程與免疫微環境的綜述，本篇聚焦m6A甲基轉移酶核心催化次單元METTL3，延伸至其結構、表現調控與跨癌別免疫逃脫機轉。這是機轉整理範圍的延伸，並未在摘要中補上可改變大腸直腸癌治療的量化臨床證據。",
+   "summary_provider": "openai",
+   "summary_model": "gpt-6.1-sol",
+   "summary_usage": {
+    "input_tokens": 3211,
+    "input_tokens_details": {
+     "cache_write_tokens": 3208,
+     "cache_write_tokens_details": {
+      "ttl_12h_tokens": 0,
+      "ttl_30m_tokens": 3208
+     },
+     "cached_tokens": 0
+    },
+    "output_tokens": 1585,
+    "output_tokens_details": {
+     "reasoning_tokens": 92
+    },
+    "total_tokens": 4796
+   },
+   "added_at": "2026-12-04T05:24:17+08:00"
+  },
+  {
+   "pmid": "43129512",
+   "title": "Gut microbiota-derived indole metabolites shape immune responses in inflammatory diseases",
+   "journal": "Front Immunol",
+   "journal_full": "Frontiers in immunology",
+   "issn": "1664-3224",
+   "issn_linking": "1664-3224",
+   "impact_factor": 7.0,
+   "if_year": "2026",
+   "year": "2026",
+   "month": "",
+   "doi": "10.3389/fimmu.2026.2002459",
+   "ptype": "Review",
+   "ptype_list": [
+    "Review"
+   ],
+   "authors": "Jing Y, Zhao J, Cao J, Qiu M, Pei L, Liu H",
+   "abstract": "Gut microbiota-derived indole metabolites are endogenous signaling molecules that shape host immunity and inflammatory responses. Altered indole metabolism has been associated with inflammatory bowel disease, rheumatoid arthritis, neuroinflammatory disorders, and pulmonary inflammation, as well as with metabolic and neurodegenerative conditions. Their effects are context dependent: indole-3-propionic acid, indole-3-lactic acid, and indole-3-carboxaldehyde generally support immune tolerance, epithelial barrier integrity, antioxidant defenses, and neuroprotection in preclinical models, whereas indole-3-acetic acid can aggravate local lung injury during bacterial pneumonia while limiting pathogen dissemination. This review summarizes the microbial biosynthesis and physiological functions of indole metabolites and examines receptor- and redox-responsive pathways involving the aryl hydrocarbon receptor, pregnane X receptor, and nuclear factor erythroid 2-related factor 2. We also assess clinical association studies, candidate biomarker applications, and dietary, microbial, and pharmacological interventions. Most therapeutic evidence remains preclinical; therefore, prospective cohorts and controlled human trials are needed to establish causality, dosing, efficacy, and long-term safety.",
+   "watched": [],
+   "related": [
+    {
+     "pmid": "42681875",
+     "date": "2026-09-03",
+     "title_zh": "腸道菌群衍生色胺酸代謝物透過調控AhR訊號傳導以修復發炎性腸道疾病之上皮屏障完整性",
+     "score": 1,
+     "one_liner": "本綜述整理腸道菌群色胺酸代謝物透過AhR訊號路徑修復IBD上皮屏障之機轉，尚無人體介入性試驗數據。",
+     "sim": 0.314
+    },
+    {
+     "pmid": "42735913",
+     "date": "2026-09-16",
+     "title_zh": "大腸直腸癌中的色胺酸代謝：從機轉洞見到新型治療策略",
+     "score": 2,
+     "one_liner": "本綜述整理色胺酸代謝三路徑（犬尿胺酸、血清素、吲哚）在CRC致病機轉中的角色，尚無臨床試驗數據。",
+     "sim": 0.231
+    },
+    {
+     "pmid": "42735913",
+     "date": "2026-09-17",
+     "title_zh": "大腸直腸癌中的色胺酸代謝：從機轉洞見到新穎治療策略",
+     "score": 2,
+     "one_liner": "本綜述整理色胺酸代謝三路徑（犬尿氨酸、血清素、菌群indole）於CRC致病及治療潛力，屬機轉性文獻整理，無臨床試驗數據。",
+     "sim": 0.231
+    }
+   ],
+   "title_zh": "腸道菌群衍生的吲哚代謝物形塑發炎性疾病中的免疫反應",
+   "abstract_zh": "腸道菌群衍生的吲哚代謝物是內源性訊號分子，可形塑宿主免疫與發炎反應。吲哚代謝改變與發炎性腸道疾病、類風濕性關節炎、神經發炎性疾病及肺部發炎，以及代謝性與神經退化性疾病有關。其作用取決於所處情境：在臨床前模型中，吲哚-3-丙酸、吲哚-3-乳酸及吲哚-3-甲醛通常有助於免疫耐受、上皮屏障完整性、抗氧化防禦及神經保護；相較之下，吲哚-3-乙酸在細菌性肺炎期間可能加重局部肺損傷，同時限制病原體播散。本綜述彙整吲哚代謝物的微生物生合成與生理功能，並探討涉及芳香烴受體、孕烷X受體及核因子紅血球衍生第2相關因子2的受體與氧化還原反應路徑。我們也評估臨床關聯性研究、候選生物標記的應用，以及飲食、微生物與藥物介入。大多數治療證據仍處於臨床前階段；因此，需要前瞻性世代研究與受控人體試驗，以確立因果關係、劑量、療效及長期安全性。",
+   "evidence_level": "綜述",
+   "score": 2,
+   "score_reason": "可作為吲哚代謝與免疫機轉的背景讀物，但摘要未提供可量化的人體治療效益，也無法評估文獻整理的完整性。對台灣大腸直腸外科的即時決策價值低，非今日優先閱讀全文。",
+   "relevance": "低度相關",
+   "relevance_why": "雖涵蓋IBD與腸道屏障，但主要是跨疾病機轉與臨床前證據，未提供外科介入或術後結局資料。",
+   "novelty": "仍屬早期",
+   "one_liner": "在發炎疾病研究（人數未載）中，綜述吲哚代謝物的免疫作用，未提供組間比較或臨床效益數值。",
+   "action": "目前不需改變做法；對IBD患者，勿僅依本篇新增吲哚代謝物或菌群治療，人體療效與安全性尚待確立。",
+   "pico": {
+    "P": "涵蓋IBD、類風濕性關節炎、神經發炎、肺部發炎及代謝與神經退化疾病的研究；研究篇數與受試者總數未載。",
+    "I": "腸道菌群衍生吲哚代謝物及相關飲食、微生物與藥物介入。",
+    "C": "無對照組（本篇為綜述，摘要未提供可抽取的單一介入比較）。",
+    "O": "未指定主要或次要結局；討論免疫反應、上皮屏障、抗氧化與神經保護、臨床關聯、生物標記及治療潛力。"
+   },
+   "effects": [],
+   "key_numbers": [
+    "納入研究篇數與人體受試者總數：摘要未載。",
+    "兩組絕對事件數或發生率：摘要未提供。",
+    "人體療效與長期安全性：未提供量化結果。"
+   ],
+   "cautions": [
+    "臨床前機轉與人體關聯性不能證明治療因果或臨床獲益。",
+    "作用具情境依賴性；部分代謝物可能加重局部肺損傷。",
+    "未報組間絕對效益或信賴區間，無法估算效益大小與精確度。"
+   ],
+   "unassessable": [
+    "文獻檢索策略、納入排除標準與研究選取完整性",
+    "納入研究篇數、樣本數及正式偏誤風險評估",
+    "所納入人體介入研究的分派隱蔽、盲法、ITT與失訪率",
+    "研究或綜述註冊資訊",
+    "資金來源與利益衝突",
+    "各項介入的劑量、療程、臨床效益及長期安全性",
+    "成本效益與台灣臨床適用性"
+   ],
+   "context_verdict": "延伸前作",
+   "context": "相較先前聚焦「色胺酸代謝物透過AhR修復IBD上皮屏障」的綜述，本篇擴展至多種發炎疾病，並涵蓋孕烷X受體與氧化還原反應路徑。也補充吲哚代謝物的作用具有情境依賴性，不能一概視為保護性；兩篇皆未提供足以改變臨床治療的人體介入證據。",
+   "summary_provider": "openai",
+   "summary_model": "gpt-6.1-sol",
+   "summary_usage": {
+    "input_tokens": 3046,
+    "input_tokens_details": {
+     "cache_write_tokens": 3043,
+     "cache_write_tokens_details": {
+      "ttl_12h_tokens": 0,
+      "ttl_30m_tokens": 3043
+     },
+     "cached_tokens": 0
+    },
+    "output_tokens": 1602,
+    "output_tokens_details": {
+     "reasoning_tokens": 303
+    },
+    "total_tokens": 4648
+   },
+   "added_at": "2026-12-04T05:24:17+08:00"
+  },
+  {
+   "pmid": "43127150",
+   "title": "Robotic natural orifice specimen extraction (NOSE) for colorectal cancer: patient selection, operative techniques, safety concerns, and implementation barriers",
+   "journal": "J Robot Surg",
+   "journal_full": "Journal of robotic surgery",
+   "issn": "1863-2491",
+   "issn_linking": "1863-2483",
+   "impact_factor": 4.2,
+   "if_year": "2026",
+   "year": "2026",
+   "month": "Dec",
+   "doi": "10.1016/j.sopen.2022.08.001",
+   "ptype": "Review",
+   "ptype_list": [
+    "Review"
+   ],
+   "authors": "Wang Y, Fu T, Wang X, Zhang Y, Xu X, Liu X",
+   "abstract": "Robotic natural orifice specimen extraction (NOSE) removes colorectal cancer specimens through the rectum or vagina without an abdominal extraction incision while preserving standard oncologic principles. This is a narrative review of patient selection, operative technique, perioperative and oncologic safety, and implementation barriers, drawing on retrospective cohorts, randomized trials, and meta-analyses of both robotic and laparoscopic NOSE. In carefully selected patients, same-platform robotic comparisons and pooled analyses associate robotic NOSE with fewer wound-related complications, less pain, and faster gastrointestinal recovery, without a detectable increase in short-term complications; however, cross-platform studies cannot isolate the effect of the extraction route, and transanal and transvaginal extraction carry different risks. Long-term oncologic and functional data are sparse, and the available survival estimates have wide confidence intervals; they show no short-term signal of inferiority but do not establish equivalence. Broader adoption requires adequately powered multicenter randomized trials, structured training, and formal cost-effectiveness evaluation.",
+   "watched": [],
+   "related": [
+    {
+     "pmid": "42972089",
+     "date": "2026-11-04",
+     "title_zh": "大腸直腸癌經肛門自然孔道取標本後的肛門直腸功能：系統性回顧與統合分析",
+     "score": 6,
+     "one_liner": "在1362名大腸直腸癌病人中，比較經肛門NOSE與TASE，Wexner平均差0.17分，未達顯著。",
+     "sim": 0.287
+    },
+    {
+     "pmid": "42972089",
+     "date": "2026-11-05",
+     "title_zh": "大腸直腸癌經肛門自然孔道取標本後的肛門直腸功能：系統性回顧與統合分析",
+     "score": 6,
+     "one_liner": "在1362名大腸直腸癌病人中，比較經肛門NOSE與TASE，Wexner平均差0.17分，未達顯著。",
+     "sim": 0.287
+    },
+    {
+     "pmid": "42888568",
+     "date": "2026-10-18",
+     "title_zh": "大腸直腸癌經自然孔道取標本手術與傳統小切口輔助取標本之結果比較：單中心回溯性研究",
+     "score": 5,
+     "one_liner": "126名大腸直腸癌病人中，NOSES對比小切口取標本，首日疼痛較低（3.2 vs 4.5分）。",
+     "sim": 0.245
+    }
+   ],
+   "title_zh": "大腸直腸癌機器人自然孔道取標本（NOSE）：病人選擇、手術技術、安全疑慮與推行障礙",
+   "abstract_zh": "機器人自然孔道取標本（NOSE）經由直腸或陰道取出大腸直腸癌標本，不需腹部取標本切口，同時維持標準腫瘤學原則。本文為敘述性綜述，探討病人選擇、手術技術、圍手術期與腫瘤學安全性，以及推行障礙，引用機器人與腹腔鏡NOSE的回溯性世代研究、隨機試驗及統合分析。在經審慎篩選的病人中，同為機器人平台的比較研究及合併分析顯示，機器人NOSE與較少的傷口相關併發症、較輕的疼痛及較快的腸胃功能恢復相關，且未偵測到短期併發症增加；然而，跨平台研究無法單獨辨識取標本途徑的效果，而經肛門與經陰道取標本各有不同風險。長期腫瘤學與功能資料仍少，現有存活估計值的信賴區間寬廣；這些資料未顯示短期較差的訊號，但不能確立等效性。若要更廣泛推行，仍需具足夠統計檢定力的多中心隨機試驗、結構化訓練，以及正式的成本效益評估。",
+   "evidence_level": "綜述",
+   "score": 6,
+   "score_reason": "適合作為建立機器人NOSE選案與推行框架的全文閱讀，但屬敘述性綜述，摘要未提供量化效果或系統性評讀方法。對台灣有意推行此術式的團隊具實用性，尚不足以支持常規擴大適應症。",
+   "relevance": "高度相關",
+   "relevance_why": "直接涉及大腸直腸癌微創手術的取標本策略、病人選擇及機器人手術導入。",
+   "novelty": "再確認已知",
+   "one_liner": "在大腸直腸癌病人（人數未報）中，綜述機器人NOSE與腹壁取標本，短期可能獲益但未報效果數值。",
+   "action": "目前不需改變做法；對擬行機器人NOSE的病人，仍須說明長期安全與功能證據不足。",
+   "pico": {
+    "P": "接受大腸直腸癌手術、考慮NOSE的病人；研究數與總人數未報。",
+    "I": "機器人NOSE，包含經肛門或經陰道取標本；亦引用腹腔鏡NOSE證據。",
+    "C": "機器人同平台的非NOSE取標本方式，以及跨平台比較；各研究對照細節未報。",
+    "O": "未指定主要與次要結果；討論傷口相關併發症、疼痛、腸胃功能恢復、短期併發症、長期腫瘤學與功能結果，以及成本效益。"
+   },
+   "effects": [],
+   "key_numbers": [
+    "研究數與總人數：摘要未提供",
+    "傷口併發症、疼痛及恢復：未報絕對數值",
+    "短期併發症未偵測增加；未報發生率或信賴區間"
+   ],
+   "cautions": [
+    "跨平台比較無法分離取標本途徑與手術平台的效果",
+    "長期資料稀少；未見短期劣勢不代表腫瘤學等效",
+    "摘要無絕對風險或效果量，無法判斷獲益幅度"
+   ],
+   "unassessable": [
+    "文獻搜尋範圍、納入排除標準及是否完整涵蓋證據",
+    "納入研究的偏誤風險評估與證據確定性",
+    "原始試驗的隨機分派、分派隱匿、盲法及ITT分析",
+    "原始研究的失訪率、追蹤長度及試驗註冊",
+    "各比較組的絕對事件數、效果量與信賴區間",
+    "具體選案門檻、術者經驗與學習曲線",
+    "利益衝突、經費來源及正式成本效益結果"
+   ],
+   "context_verdict": "延伸前作",
+   "context": "前述兩筆同題系統性回顧聚焦經肛門NOSE後的肛門直腸功能，本篇將討論延伸至機器人平台、選案、不同取標本途徑及推行障礙。先前126人回溯性研究顯示NOSES首日疼痛較低，與本篇所述短期疼痛優勢方向一致；但本篇不是新增比較試驗，也未補足長期腫瘤學等效性的證據。",
+   "summary_provider": "openai",
+   "summary_model": "gpt-6.1-sol",
+   "summary_usage": {
+    "input_tokens": 3014,
+    "input_tokens_details": {
+     "cache_write_tokens": 3011,
+     "cache_write_tokens_details": {
+      "ttl_12h_tokens": 0,
+      "ttl_30m_tokens": 3011
+     },
+     "cached_tokens": 0
+    },
+    "output_tokens": 1559,
+    "output_tokens_details": {
+     "reasoning_tokens": 272
+    },
+    "total_tokens": 4573
+   },
+   "added_at": "2026-12-04T05:24:17+08:00"
+  },
+  {
+   "pmid": "43123171",
+   "title": "FIT for purpose: Optimising colonoscopy referrals in screening, symptomatic patients and iron-deficiency anaemia",
+   "journal": "Sci Prog",
+   "journal_full": "Science progress",
+   "issn": "2047-7163",
+   "issn_linking": "0036-8504",
+   "impact_factor": 2.6,
+   "if_year": "2026",
+   "year": "2026",
+   "month": "",
+   "doi": "10.1177/00368504261502052",
+   "ptype": "Review",
+   "ptype_list": [
+    "Review"
+   ],
+   "authors": "Lim M, Bhandari D, Bhandari P, Longcroft-Wheaton G",
+   "abstract": "Colorectal cancer (CRC) remains the fourth most common malignancy in the UK, and the second leading cause of cancer related death worldwide with survival strongly dependent on stage at diagnosis. The faecal immunochemical test (FIT) offers a non-invasive, quantitative alternative for colorectal cancer screening and risk stratification, allowing colonoscopy to be targeted more effectively. This narrative review examined the international evidence on FIT use in population-based screening, symptomatic patients, and iron-deficiency anaemia. Data from national programmes, randomised trials, and meta-analyses were examined to evaluate diagnostic accuracy, resource implications, and evolving clinical applications. FIT-based screening programmes demonstrate high sensitivity for CRC, outperforming guaiac-based faecal occult blood testing. Threshold selection critically influences positivity rates and colonoscopy demand, with lower cut-offs improving sensitivity at the expense of specificity. In symptomatic populations, FIT ≥ 10 µg Hb/g achieves sensitivity of approximately 87-89% and negative predictive value exceeding 99%, supporting its role in triage and prioritisation. While there is evidence to suggest FIT may also help identify low risk subgroups within higher-risk populations such as iron-deficiency anaemia, the data remains limited. Internationally, FIT integration varies according to healthcare resources, screening strategies and colonoscopy capacity: annual to biennial organised programmes in Europe and Asia contrast with opportunistic, multi-option models in the United States. In conclusion, FIT is now central to CRC screening and diagnostic pathways and is seen as an acceptable and cost-effective test. Optimal implementation requires careful threshold selection, sustained participation, and integration with clinical risk factors. Future research should move beyond a single threshold approach, refining FIT based risk models and defining how FIT can be integrated into higher-risk populations such as patients with iron-deficiency anaemia.",
+   "watched": [],
+   "related": [
+    {
+     "pmid": "42470136",
+     "date": "2026-07-20",
+     "title_zh": "在FIT陽性閾值提供大腸鏡檢查之效果：高齡族群之迴歸不連續分析",
+     "score": 6,
+     "one_liner": "在FIT邊界值(80-120 ng/ml)之71-75歲2773名受試者中，比較大腸鏡轉診與否，10年CRC發生率降45.5%（12.1→6.6/千人年）。",
+     "sim": 0.237
+    },
+    {
+     "pmid": "42762153",
+     "date": "2026-09-21",
+     "title_zh": "使用糞便與血液檢測進行非侵入性大腸直腸癌篩檢：證據、可行性與公平性考量",
+     "score": 3,
+     "one_liner": "本綜述比較FIT、分子糞便檢測（mt-sDNA/RNA-FIT）與血液檢測於CRC篩檢之敏感度、特異度與可行性取捨，未提供具體數據。",
+     "sim": 0.192
+    },
+    {
+     "pmid": "42555038",
+     "date": "2026-08-06",
+     "title_zh": "組織化糞便免疫化學檢測（FIT）篩檢計畫實施後之大腸直腸癌死亡率",
+     "score": 5,
+     "one_liner": "在西班牙巴斯克地區約220萬人口（2004-2024）中，比較FIT篩檢實施前後CRC死亡率，50-69歲族群死亡率下降50.1%（39.7→19.8/10萬）。",
+     "sim": 0.191
+    }
+   ],
+   "title_zh": "讓FIT適得其用：優化篩檢、有症狀病人及缺鐵性貧血患者的大腸鏡轉診",
+   "abstract_zh": "大腸直腸癌（CRC）仍是英國第四常見的惡性腫瘤，也是全球癌症相關死亡的第二大原因，而存活率高度取決於診斷時的分期。糞便免疫化學檢測（FIT）為大腸直腸癌篩檢及風險分層提供非侵入性、可定量的替代檢測方式，使大腸鏡能更有效地用於目標族群。本敘述性綜述檢視FIT應用於人口篩檢、有症狀病人及缺鐵性貧血患者的國際證據。研究檢視了國家級計畫、隨機試驗及統合分析的資料，以評估診斷準確度、資源影響及持續發展中的臨床應用。以FIT為基礎的篩檢計畫對CRC具有高敏感度，表現優於愈創木脂法糞便潛血檢測。閾值的選擇對陽性率及大腸鏡需求具有關鍵影響；較低的切點可提高敏感度，但會犧牲特異度。在有症狀族群中，以FIT ≥10 µg Hb/g為界值時，敏感度約為87–89%，陰性預測值超過99%，支持其用於分流與優先順序安排。雖然有證據顯示，FIT也可能有助於在缺鐵性貧血等較高風險族群中辨識低風險次族群，但資料仍然有限。國際間FIT的整合方式因醫療資源、篩檢策略及大腸鏡量能而異：歐洲與亞洲採取每年一次至每兩年一次的組織化篩檢計畫，相較之下，美國則採取機會性、多選項的模式。總結而言，FIT目前已是CRC篩檢與診斷流程的核心，並被視為可接受且具成本效益的檢測。最佳化推行需要審慎選擇閾值、維持持續參與，並整合臨床風險因子。未來研究應超越單一閾值的做法，精進以FIT為基礎的風險模型，並釐清如何將FIT整合至缺鐵性貧血患者等較高風險族群。",
+   "evidence_level": "綜述",
+   "score": 6,
+   "score_reason": "涵蓋FIT篩檢、症狀分流及缺鐵性貧血，對門診轉診與大腸鏡量能管理具實用性。惟屬敘述性綜述，摘要未交代文獻選取與品質評估方法，適合作為議題導讀而非改變流程的單一依據。",
+   "relevance": "高度相關",
+   "relevance_why": "直接涉及台灣大腸直腸外科常見的FIT陽性轉診、症狀評估及缺鐵性貧血檢查決策。",
+   "novelty": "再確認已知",
+   "one_liner": "在篩檢及症狀族群（人數未載）中，比較FIT與gFOBT；症狀者FIT敏感度約87–89%。",
+   "action": "目前不需改變做法；缺鐵性貧血者勿僅憑陰性FIT取消應有的大腸鏡評估。",
+   "pico": {
+    "P": "接受人口篩檢者、有症狀病人及缺鐵性貧血患者；納入研究數與總人數未載。",
+    "I": "FIT及不同陽性閾值，應用於CRC篩檢、風險分層與大腸鏡轉診。",
+    "C": "愈創木脂法糞便潛血檢測、不同FIT閾值及不同篩檢模式；並非單一對照研究。",
+    "O": "未指定單一主要結果；檢視診斷準確度、陽性率、大腸鏡需求、資源影響及臨床應用。"
+   },
+   "effects": [],
+   "key_numbers": [
+    "有症狀族群的分流閾值：FIT ≥10 µg Hb/g",
+    "上述閾值下，CRC敏感度約87–89%",
+    "陰性預測值>99%；未提供陰性組實際癌症例數"
+   ],
+   "cautions": [
+    "陰性預測值受盛行率影響，不能直接外推至缺鐵性貧血族群。",
+    "敏感度不等於降低死亡率；摘要未量化漏診與延誤診斷風險。",
+    "敘述性綜述；未列樣本數、信賴區間及兩組絕對比較數據。"
+   ],
+   "unassessable": [
+    "文獻搜尋策略、納入排除標準及是否完整涵蓋相關研究",
+    "納入研究的偏差風險與整體證據確定性",
+    "納入試驗的分配隱蔽、盲法、ITT分析與失訪情形",
+    "各診斷研究的參考標準、驗證偏差及追蹤完整性",
+    "綜述是否有預先登錄或研究計畫書",
+    "作者利益衝突與資金來源",
+    "成本效益分析的方法、假設及對台灣的適用性"
+   ],
+   "context_verdict": "延伸前作",
+   "context": "相較於先前非侵入性篩檢綜述，本篇將FIT的討論延伸至有症狀病人的分流及缺鐵性貧血等高風險族群。先前高齡族群閾值研究與巴斯克篩檢計畫研究著重CRC發生率或死亡率；本篇補充診斷流程與量能配置觀點，但未提供可直接比較的長期成效數據。",
+   "summary_provider": "openai",
+   "summary_model": "gpt-6.1-sol",
+   "summary_usage": {
+    "input_tokens": 3218,
+    "input_tokens_details": {
+     "cache_write_tokens": 3215,
+     "cache_write_tokens_details": {
+      "ttl_12h_tokens": 0,
+      "ttl_30m_tokens": 3215
+     },
+     "cached_tokens": 0
+    },
+    "output_tokens": 1916,
+    "output_tokens_details": {
+     "reasoning_tokens": 375
+    },
+    "total_tokens": 5134
+   },
+   "added_at": "2026-12-04T05:24:17+08:00"
+  },
+  {
+   "pmid": "43123318",
+   "title": "Postbiotics and microbiota-derived metabolites as future anti-inflammatory drugs: from plant molecules to microbial effectors",
+   "journal": "Arch Microbiol",
+   "journal_full": "Archives of microbiology",
+   "issn": "1432-072X",
+   "issn_linking": "0302-8933",
+   "impact_factor": null,
+   "if_year": "2026",
+   "year": "2026",
+   "month": "Dec",
+   "doi": "10.3390/nu12082189",
+   "ptype": "Review",
+   "ptype_list": [
+    "Review"
+   ],
+   "authors": "Chaitanya M, Dhiman K, Patel M, Rani P, Kirbag S, Sengupta P",
+   "abstract": "Chronic inflammation accounts for a large share of the global disease burden, yet corticosteroids, conventional immunosuppressants and biologics all carry infection risk, immunogenicity or loss of response. Live probiotics are contraindicated in the immunocompromised, critically ill and preterm patients in whom probiotic-attributable bacteraemia has been documented. Postbiotics - preparations of inanimate microorganisms and/or their components - may retain much of the molecular machinery involved in host signalling while removing the viable organism, although the degree of retained activity depends on the preparation and the inactivation method. This review makes the pharmacological case for developing postbiotics as anti-inflammatory drugs rather than nutraceuticals. It adopts an explicit and pragmatic extension of scope: purified microbiota-derived metabolites, which do not strictly meet the 2021 ISAPP consensus definition when administered without microbial biomass or cell components, are treated throughout as a separate, clearly labelled category of postbiotic-like effectors rather than as postbiotics. Three arguments are advanced. First, no advantage of viability has been demonstrated: a meta-analysis of 43 experimental inflammatory bowel disease studies detected no difference between heat-killed and live probiotics, but it tested for difference rather than equivalence, pre-specified no non-inferiority margin, and leaves confidence intervals compatible with modest differences; equivalence therefore remains unproven. Second, the class engages defined molecular targets - Toll-like receptor 2, NF-κB, the NLRP3 inflammasome, the aryl hydrocarbon receptor, Nrf2, free fatty acid receptor 2 and histone deacetylases - several of which already support small-molecule programmes. Third, many of the most tractable effectors are microbial biotransformation products of plant secondary metabolites, including urolithins, equol, indoles and deconjugated ginsenosides. Sixty-three tabulated entries drawn from 52 primary studies are graded for direction of effect and for level of mechanistic confirmation, and the randomised evidence is appraised including its null trials. Safety data are short-term and do not cover immunocompromised populations or multi-year dosing. Two gaps are decisive: exposure data reconciling in vitro mechanisms with achievable human concentrations, and the pharmacological discipline of defined dose units, characterised preparations and fit-for-purpose trial designs.",
+   "watched": [],
+   "related": [],
+   "title_zh": "後生元與腸道微生物衍生代謝物作為未來抗發炎藥物：從植物分子到微生物效應物",
+   "abstract_zh": "慢性發炎占全球疾病負擔的很大一部分，然而，皮質類固醇、傳統免疫抑制劑及生物製劑均存在感染風險、免疫原性或治療反應喪失等問題。活菌益生菌禁用於免疫功能低下、重症及早產病人，這些族群已有可歸因於益生菌的菌血症紀錄。後生元——由不具生命活性的微生物及／或其組成成分製成的製劑——可能在移除活微生物的同時，保留大部分參與宿主訊息傳遞的分子機制，但活性保留程度取決於製劑及滅活方法。本綜述從藥理學角度，論述應將後生元開發為抗發炎藥物，而非營養保健品。本文明確且務實地擴展討論範圍：純化的微生物群衍生代謝物，若給予時不含微生物生物質或細胞組成成分，嚴格而言不符合2021年國際益生菌與益生質科學協會（ISAPP）的共識定義，因此全文將其視為獨立且明確標示的「類後生元效應物」，而非後生元。本文提出三項論點。第一，目前尚未證實維持活菌狀態具有優勢：一項納入43篇實驗性發炎性腸道疾病研究的統合分析，未偵測到熱殺菌與活菌益生菌之間的差異；但該分析檢驗的是差異而非等效性，未預先設定非劣性界值，且其信賴區間仍容許存在幅度不大的差異，因此等效性仍未獲證實。第二，此類物質作用於明確的分子標的，包括Toll樣受體2、NF-κB、NLRP3發炎小體、芳香烴受體、Nrf2、游離脂肪酸受體2及組蛋白去乙醯酶，其中數個標的已有小分子藥物開發計畫。第三，許多最具開發可行性的效應物，是植物次級代謝物經微生物生物轉化後的產物，包括尿石素類、雌馬酚、吲哚類及去共軛人參皂苷。本文將來自52篇原始研究的63項條目製成表格，依作用方向及機制確認程度分級，並評讀隨機試驗證據，包括其中的陰性試驗。安全性資料僅涵蓋短期，未涵蓋免疫功能低下族群或多年給藥。兩項關鍵缺口為：能將體外機制與人體可達濃度相互銜接的暴露資料，以及明確劑量單位、充分表徵製劑與切合研究目的之試驗設計等藥理學規範。",
+   "evidence_level": "綜述",
+   "score": 4,
+   "score_reason": "摘要明確區分未見差異與等效，也揭露人體暴露及安全性缺口，論述相對審慎。但未提供可用於臨床決策的絕對效益，對大腸直腸外科即時實務價值有限。",
+   "relevance": "低度相關",
+   "relevance_why": "主要探討抗發炎藥物開發與分子機制，未提供大腸直腸手術或IBD病人的直接可用療效證據。",
+   "novelty": "仍屬早期",
+   "one_liner": "綜述引述43篇實驗性IBD研究：熱殺菌與活菌效果未見差異，但未證實等效。",
+   "action": "目前不需改變做法；勿據此對免疫低下或重症病人常規使用後生元，相關安全性資料不足。",
+   "pico": {
+    "P": "涵蓋抗發炎機制與療效研究；整理52篇原始研究、63項條目，人體受試者總數未提供",
+    "I": "後生元，以及另列為獨立類別的純化微生物群衍生類後生元效應物",
+    "C": "各研究比較對象不一；引述的43篇實驗性IBD研究統合分析比較熱殺菌與活菌益生菌，其他對照細節未提供",
+    "O": "整理抗發炎作用方向、機制確認程度、隨機試驗證據及安全性；未交代統一的主要與次要臨床結局"
+   },
+   "effects": [],
+   "key_numbers": [
+    "43篇實驗性IBD研究：未見差異，但未證實等效",
+    "52篇原始研究、63項條目，非病人人數",
+    "未提供人體絕對事件率，無法估算ARR或NNT"
+   ],
+   "cautions": [
+    "未見差異不代表等效；引述統合分析未設非劣性界值",
+    "摘要未列效應量或信賴區間數值，無法量化效益",
+    "體外機制未接上人體暴露；短期安全性不能外推高風險族群"
+   ],
+   "unassessable": [
+    "文獻搜尋策略、納入排除標準、是否進行系統性搜尋及完整偏誤風險評估",
+    "所引隨機試驗的隨機分派方法、分派隱匿、盲法、ITT分析與失訪率",
+    "所引試驗的註冊、預先指定結局與選擇性報告風險",
+    "各製劑的實際劑量、滅活方法、成分標準化及人體藥物動力學",
+    "各臨床試驗的病人人數、疾病嚴重度、療效絕對值與追蹤時間",
+    "免疫功能低下族群及多年使用的安全性",
+    "經費來源、利益衝突及成本效益"
+   ],
+   "context_verdict": "無相關前作",
+   "context": "無相關前作",
+   "summary_provider": "openai",
+   "summary_model": "gpt-6.1-sol",
+   "summary_usage": {
+    "input_tokens": 2977,
+    "input_tokens_details": {
+     "cache_write_tokens": 2974,
+     "cache_write_tokens_details": {
+      "ttl_12h_tokens": 0,
+      "ttl_30m_tokens": 2974
+     },
+     "cached_tokens": 0
+    },
+    "output_tokens": 1858,
+    "output_tokens_details": {
+     "reasoning_tokens": 270
+    },
+    "total_tokens": 4835
+   },
+   "added_at": "2026-12-04T05:24:17+08:00"
+  },
+  {
+   "pmid": "43127126",
+   "title": "The Glycolysis-NETosis Feedback Loop: A Metabolic-Immune Axis in Inflammatory Bowel Disease",
+   "journal": "Inflammation",
+   "journal_full": "Inflammation",
+   "issn": "1573-2576",
+   "issn_linking": "0360-3997",
+   "impact_factor": null,
+   "if_year": "2026",
+   "year": "2026",
+   "month": "Sep",
+   "doi": "10.1097/MOG.0000000000000847",
+   "ptype": "Review",
+   "ptype_list": [
+    "Review"
+   ],
+   "authors": "Zhou S, Wu X, Yang Y",
+   "abstract": "Inflammatory bowel disease (IBD), encompassing Crohn's disease and ulcerative colitis, is a chronic relapsing inflammatory condition of the gastrointestinal tract with rising global incidence. Neutrophils, as first-line responders to intestinal inflammation, release neutrophil extracellular traps (NETs) that trap pathogens but also perpetuate tissue damage. Emerging evidence reveals that NETosis is intimately linked to metabolic reprogramming, with glycolysis serving as a central regulator. This review comprehensively examines the bidirectional crosstalk between glycolysis and NET formation in IBD. We discuss how glycolytic flux provides ATP, NAD + , and metabolic intermediates that support the energetic and biosynthetic demands of NETosis, including the roles of key glycolytic enzymes such as hexokinase 2, PFKFB3, and PKM2. Conversely, NET components and the inflammatory microenvironment are hypothesized to enhance glycolytic reprogramming in neutrophils and adjacent intestinal cells through HIF-1alpha activation and NF-kappaB signaling, potentially establishing positive feedback loops. The clinical implications of this metabolic-immune axis are considered, including potential biomarkers, ongoing clinical trials targeting glycolysis and NETosis, and emerging therapeutic strategies. We propose that the glycolysis-NETosis feedback loop represents a critical pathogenic axis in IBD and an actionable target for therapeutic intervention, offering new avenues for patient stratification and precision medicine approaches.",
+   "watched": [],
+   "related": [
+    {
+     "pmid": "42827773",
+     "date": "2026-10-05",
+     "title_zh": "大腸直腸癌中的嗜中性球胞外誘捕網：腫瘤防禦與疾病進展的矛盾交會點",
+     "score": 2,
+     "one_liner": "本文綜述NETs在CRC發炎致癌、腫瘤生長、轉移及治療抗藥性中情境依賴的矛盾角色，無原創臨床數據。",
+     "sim": 0.172
+    },
+    {
+     "pmid": "42827773",
+     "date": "2026-10-06",
+     "title_zh": "大腸直腸癌中的嗜中性球胞外誘捕網：腫瘤防禦與疾病進展的矛盾交會點",
+     "score": 2,
+     "one_liner": "本綜述整理NETs在CRC發炎致癌、腫瘤進展、轉移及治療抗性中情境依賴的機轉角色，未提供原創臨床數據。",
+     "sim": 0.172
+    },
+    {
+     "pmid": "42836569",
+     "date": "2026-10-07",
+     "title_zh": "克隆氏症中上皮、免疫與微生物群失調的三方交互作用：機轉與轉譯策略",
+     "score": 2,
+     "one_liner": "本綜述整合上皮屏障、免疫活化與腸道微生物群失調在克隆氏症中的正回饋迴路機轉，未提供臨床數據。",
+     "sim": 0.156
+    }
+   ],
+   "title_zh": "糖解作用與 NETosis 的回饋迴路：發炎性腸道疾病中的代謝—免疫軸",
+   "abstract_zh": "發炎性腸道疾病（IBD）涵蓋克隆氏症與潰瘍性結腸炎，是一種慢性、反覆發作的胃腸道發炎疾病，全球發生率持續上升。嗜中性球是腸道發炎的第一線反應細胞，會釋放嗜中性球胞外誘捕網（NETs），雖可捕捉病原體，卻也會使組織損傷持續。新興證據顯示，NETosis（NET 形成過程）與代謝重編程密切相關，其中糖解作用是核心調節因子。本綜述全面探討 IBD 中糖解作用與 NET 形成之間的雙向交互作用。我們討論糖解通量如何提供 ATP、NAD⁺ 及代謝中間產物，以支持 NETosis 的能量與生物合成需求，包括己糖激酶 2、PFKFB3 與 PKM2 等關鍵糖解酵素的作用。反過來，目前假設 NET 成分與發炎微環境可透過 HIF-1α 活化及 NF-κB 訊息傳遞，增強嗜中性球及鄰近腸道細胞的糖解代謝重編程，進而可能建立正回饋迴路。本文亦探討此代謝—免疫軸的臨床意涵，包括潛在生物標記、針對糖解作用與 NETosis 的進行中臨床試驗，以及新興治療策略。我們提出，糖解作用—NETosis 回饋迴路是 IBD 的關鍵致病軸，也是可供治療介入的標的，能為病人分層與精準醫療策略開闢新方向。",
+   "evidence_level": "綜述",
+   "score": 2,
+   "score_reason": "屬機轉導向綜述，摘要未提供可評估療效的原創臨床數據或量化證據。對 IBD 轉譯研究有啟發，但對台灣大腸直腸外科的手術決策與周術期照護實用性有限。",
+   "relevance": "低度相關",
+   "relevance_why": "雖涉及 IBD，但重點為代謝與免疫機轉，未提供外科介入或病人重要結局的比較證據。",
+   "novelty": "仍屬早期",
+   "one_liner": "本篇IBD綜述（人數未提供）未比較療法，探討糖解與NETosis回饋，無臨床效應數字。",
+   "action": "目前不需改變做法；勿據此為IBD病人加用糖解或NETosis標靶治療，摘要未提供臨床療效數據。",
+   "pico": {
+    "P": "IBD，包括克隆氏症與潰瘍性結腸炎；綜述涵蓋的研究數與病人人數未提供",
+    "I": "探討糖解作用與 NETosis 的雙向調控，以及相關生物標記與潛在標靶治療",
+    "C": "無對照組",
+    "O": "未界定主要或次要 outcome；討論代謝—免疫機轉、病人分層與治療潛力，未提供臨床結局數據"
+   },
+   "effects": [],
+   "key_numbers": [
+    "納入研究數與病人人數：摘要未提供",
+    "兩組絕對事件數或發生率：摘要未提供",
+    "臨床療效與安全性效應值：摘要未提供"
+   ],
+   "cautions": [
+    "NETs促進糖解的反向路徑仍為假說，勿視為已證實因果。",
+    "未提供比較組、絕對效益或信賴區間，無法判斷臨床效果。",
+    "提及進行中試驗不等於有效，不能據此改變IBD治療。"
+   ],
+   "unassessable": [
+    "文獻檢索策略、納入排除標準與證據完整性",
+    "所引用研究的設計、樣本數、偏誤風險及人體證據占比",
+    "所述臨床試驗的註冊資訊、階段、收案狀態與結果",
+    "所述試驗的分派隱匿、盲法、ITT 分析及失訪率",
+    "標靶治療的臨床療效、安全性及成本效益",
+    "資金來源與利益衝突"
+   ],
+   "context_verdict": "延伸前作",
+   "context": "相較前述克隆氏症上皮、免疫與微生物群失調綜述，本篇進一步聚焦糖解作用與 NETosis，補充免疫失調可能涉及的代謝回饋機轉。與前述大腸直腸癌 NETs 綜述雖共享 NETs 主題，但疾病情境不同，不能直接互證；這些綜述均未提供可支持改變臨床做法的原創數據。",
+   "summary_provider": "openai",
+   "summary_model": "gpt-6.1-sol",
+   "summary_usage": {
+    "input_tokens": 3113,
+    "input_tokens_details": {
+     "cache_write_tokens": 3110,
+     "cache_write_tokens_details": {
+      "ttl_12h_tokens": 0,
+      "ttl_30m_tokens": 3110
+     },
+     "cached_tokens": 0
+    },
+    "output_tokens": 1520,
+    "output_tokens_details": {
+     "reasoning_tokens": 228
+    },
+    "total_tokens": 4633
+   },
+   "added_at": "2026-12-04T05:24:17+08:00"
+  },
+  {
+   "pmid": "43120441",
+   "title": "Multi-algorithm joint feature selection for 28-day prognosis in critically ill patients with colorectal cancer: lightGBM-based model development and multicenter validation",
+   "journal": "BMC Cancer",
+   "journal_full": "BMC cancer",
+   "issn": "1471-2407",
+   "issn_linking": "1471-2407",
+   "impact_factor": 4.1,
+   "if_year": "2026",
+   "year": "2026",
+   "month": "Sep",
+   "doi": "10.1038/srep24517",
+   "ptype": "Multicenter Study, Validation Study",
+   "ptype_list": [
+    "Multicenter Study",
+    "Validation Study"
+   ],
+   "authors": "Wang W, Li M, Shen T",
+   "abstract": "OBJECTIVE: Colorectal cancer (CRC) is one of the most common malignancies globally and among the elderly population, characterized by a high incidence rate and complex chronic comorbidities. Severe CRC patients experience a high mortality rate after admission to the intensive care unit (ICU). Accurate prognostic prediction is crucial for the optimal allocation of clinical resources and the formulation of personalized treatment decisions. This study aims to develop a machine learning prognostic model based on routine clinical features to systematically evaluate and predict the 28-day all-cause mortality rate in severe elderly CRC patients following ICU admission.\nMETHODS: This retrospective cohort study extracted data of critically ill patients with CRC from the MIMIC-IV database for model training and internal validation, with the eICU-CRD serving as an independent external validation cohort. The primary outcome was 28-day all-cause mortality following ICU admission. During data preprocessing, variables exhibiting multicollinearity were eliminated using Generalized Variance Inflation Factors (GVIF). To prevent data leakage, robust predictors were extracted using a nested ten-fold cross-validation approach combining LASSO, Random Forest, and the Genetic Algorithm. While maintaining the natural, real-world class distribution, 20 machine learning algorithms were systematically evaluated utilizing a stratified five-times repeated ten-fold cross-validation framework and 1000-iteration Bootstrap resampling. Finally, the optimal model was thoroughly dissected using the SHAP and LIME interpretability frameworks and deployed as an interactive web application to assist in clinical decision-making.\nRESULTS: Through the cross-validation of the three feature selection algorithms, 14 core prognostic features were successfully identified, including the Simplified Acute Physiology Score II (sapsii_score), Red Cell Distribution Width (rdw), charlson_comorbidity_index, and lactate, among others. Of the 20 algorithms evaluated, the LightGBM model demonstrated the most outstanding overall performance. In internal testing, its Area Under the Receiver Operating Characteristic Curve (AUC) achieved the highest overall score of 0.8253 (0.7824, 0.8648), with an accuracy of 0.8434, a specificity of 0.9745, and a Brier Score of 0.1106. Additionally, it exhibited significant net clinical benefit in the Decision Curve Analysis (DCA). However, in the independent external validation set (eICU), which was characterized by a small sample size and extreme class imbalance, the model's predictive efficacy was significantly attenuated. The AUC dropped to 0.615 (95% CI: 0.413-0.817), revealing notable negative bias and a tendency toward risk overestimation.\nCONCLUSION: For severe elderly patients with colorectal cancer, the prognostic model constructed based on the LightGBM algorithm demonstrated excellent risk identification accuracy and probability calibration in internal validation. Although the small sample size of the independent external validation cohort posed certain limitations for assessing the model's generalization, this study introduced the dual frameworks of SHAP and LIME to provide visual interpretations of prognostic features. It successfully developed a Streamlit-based interactive Web application ( https://icu-mortality-risk-predictor-for-crc-cancer-patients.streamlit.app/ ). This enables the prognostic tool not only to effectively achieve early patient risk stratification but also to genuinely empower frontline physicians by providing robust, evidence-based support for optimizing personalized intervention plans and making key clinical diagnostic and treatment decisions.",
+   "watched": [],
+   "related": [
+    {
+     "pmid": "42842824",
+     "date": "2026-10-08",
+     "title_zh": "使用常規收集之臨床資料預測大腸直腸癌術前淋巴結轉移：多中心回溯性機器學習模型建立與外部驗證研究",
+     "score": 4,
+     "one_liner": "在2725名CRC病人中，以6項常規臨床資料建立RF模型預測術前LNM，外部驗證AUROC 0.776，優於cT單獨預測（0.707，p<.001）。",
+     "sim": 0.23
+    },
+    {
+     "pmid": "42842824",
+     "date": "2026-10-09",
+     "title_zh": "使用常規收集之臨床資料進行大腸直腸癌術前淋巴結轉移預測：多中心回溯性機器學習模型開發與外部驗證研究",
+     "score": 4,
+     "one_liner": "在2725名CRC病人（內部1074、外部驗證1651）中，六預測因子RF模型預測LNM，外部AUROC 0.776優於cT單獨0.707（p<.001）。",
+     "sim": 0.23
+    },
+    {
+     "pmid": "43065064",
+     "date": "2026-11-22",
+     "title_zh": "預測早發性直腸癌病人術後早期不良結局的機器學習模型：雙中心回溯性世代研究",
+     "score": 4,
+     "one_liner": "750名早發直腸癌病人中，堆疊較單一模型更能預測術後不良結局，外部AUC為0.83。",
+     "sim": 0.227
+    }
+   ],
+   "title_zh": "多演算法聯合特徵選取預測重症大腸直腸癌病人的28天預後：以LightGBM為基礎的模型開發與多中心驗證",
+   "abstract_zh": "目的：大腸直腸癌（CRC）是全球及高齡族群最常見的惡性腫瘤之一，其特徵為高發生率及複雜的慢性共病。重症CRC病人入住加護病房（ICU）後的死亡率很高。準確的預後預測對於最佳化臨床資源分配及制定個人化治療決策至關重要。本研究旨在利用常規臨床特徵建立機器學習預後模型，系統性評估並預測高齡重症CRC病人入住ICU後的28天全因死亡率。\n方法：本回溯性世代研究自MIMIC-IV資料庫擷取重症CRC病人資料，用於模型訓練與內部驗證，並以eICU-CRD作為獨立外部驗證世代。主要結果為入住ICU後28天全因死亡。在資料前處理階段，使用廣義變異數膨脹因子（GVIF）排除具有多重共線性的變項。為避免資料洩漏，採用結合LASSO、隨機森林及基因演算法的巢狀十折交叉驗證方法，擷取穩健的預測因子。在維持真實世界自然類別分布的情況下，使用分層、重複五次的十折交叉驗證架構，以及1000次Bootstrap重抽樣，系統性評估20種機器學習演算法。最後，利用SHAP與LIME可解釋性架構深入解析最佳模型，並將其部署為互動式網頁應用程式，以協助臨床決策。\n結果：透過三種特徵選取演算法的交叉驗證，成功辨識出14項核心預後特徵，包括簡化急性生理評分II（sapsii_score）、紅血球分布寬度（rdw）、Charlson共病指數（charlson_comorbidity_index）及乳酸等。在接受評估的20種演算法中，LightGBM模型展現最佳整體表現。在內部測試中，其接收者操作特徵曲線下面積（AUC）達到最高整體分數0.8253（0.7824，0.8648），準確率為0.8434、特異度為0.9745，Brier分數為0.1106。此外，決策曲線分析（DCA）顯示其具有顯著的臨床淨效益。然而，在樣本數小且類別極度不平衡的獨立外部驗證集（eICU）中，模型的預測效能明顯減弱。AUC降至0.615（95% CI：0.413–0.817），呈現明顯的負向偏差及風險高估傾向。\n結論：對於高齡重症CRC病人，以LightGBM演算法建立的預後模型，在內部驗證中展現優異的風險辨識準確度與機率校準表現。雖然獨立外部驗證世代的樣本數較小，使模型泛化能力的評估受到一定限制，本研究仍引入SHAP與LIME雙重架構，提供預後特徵的視覺化解釋，並成功開發以Streamlit為基礎的互動式網頁應用程式（https://icu-mortality-risk-predictor-for-crc-cancer-patients.streamlit.app/）。這使此預後工具不僅能有效達成早期病人風險分層，也能真正賦能第一線醫師，為最佳化個人化介入計畫及制定關鍵臨床診療決策，提供穩健的實證支持。",
+   "evidence_level": "回溯性研究",
+   "score": 3,
+   "score_reason": "採獨立資料庫外部驗證是優點，但外部AUC僅0.615且信賴區間跨越0.5，摘要亦未提供樣本數與死亡事件數。對台灣CRC重症照護有參考價值，但不足以支持床邊決策，閱讀優先度低。",
+   "relevance": "中度相關",
+   "relevance_why": "涉及CRC病人入住ICU後的死亡風險，但並非針對術後族群，且尚無可靠外部效能支持臨床應用。",
+   "novelty": "仍屬早期",
+   "one_liner": "在高齡重症CRC病人（人數未報）中，比較20種演算法，最佳模型LightGBM外部AUC僅0.615。",
+   "action": "目前不需改變做法；對高齡CRC住ICU病人，勿以此網頁模型決定治療強度，外部驗證尚不足。",
+   "pico": {
+    "P": "MIMIC-IV與eICU-CRD中的重症CRC病人；研究目的與結論聚焦高齡者，但摘要未報年齡門檻、總人數及各資料集人數。",
+    "I": "以常規臨床特徵建立的LightGBM模型，使用三種特徵選取演算法辨識14項預測因子。",
+    "C": "其餘19種機器學習演算法；摘要未提供各模型的比較結果，也未報與既有臨床評分的直接比較。",
+    "O": "主要預測結果為入住ICU後28天全因死亡；模型評估包括AUC、準確率、特異度、Brier分數、校準及DCA淨效益。"
+   },
+   "effects": [],
+   "key_numbers": [
+    "內部AUC 0.8253；外部AUC降至0.615",
+    "外部AUC 95% CI 0.413–0.817，涵蓋0.5",
+    "內部準確率84.34%、特異度97.45%；死亡率未報"
+   ],
+   "cautions": [
+    "外部AUC信賴區間跨0.5，且風險高估，泛化能力未確立。",
+    "類別不平衡下，準確率與特異度高不代表能抓出死亡者；未報敏感度。",
+    "未測試模型導引照護能否改善結局，網頁與可解釋性不等於臨床效益。"
+   ],
+   "unassessable": [
+    "總樣本數、各資料集人數、28天死亡事件數及絕對死亡率",
+    "高齡定義、納入排除條件、癌症分期及術後病人比例",
+    "預測起始時點、特徵量測時間窗及是否混入預測時點後資訊",
+    "缺失資料比例、處理方法及完整前處理是否均限制於訓練折內",
+    "超參數調整、最終模型選擇及內部測試集的獨立性",
+    "外部驗證的敏感度、陽性預測值、校準截距與斜率",
+    "DCA的臨床相關閾值範圍及淨效益數值",
+    "結局判定是否盲於預測結果、追蹤完整性及失訪率",
+    "研究註冊、利益衝突、成本分析及台灣族群適用性"
+   ],
+   "context_verdict": "延伸前作",
+   "context": "相較前述750名早發性直腸癌病人的術後早期不良結局預測研究，本篇將機器學習預後預測的應用情境延伸至重症CRC病人的ICU入住後28天死亡。兩者族群與結局不同，不能直接以外部AUC 0.615對0.83判定模型優劣；本篇較突出的訊息是內部表現未能在外部資料重現。",
+   "summary_provider": "openai",
+   "summary_model": "gpt-6.1-sol",
+   "summary_usage": {
+    "input_tokens": 3571,
+    "input_tokens_details": {
+     "cache_write_tokens": 3568,
+     "cache_write_tokens_details": {
+      "ttl_12h_tokens": 0,
+      "ttl_30m_tokens": 3568
+     },
+     "cached_tokens": 0
+    },
+    "output_tokens": 2225,
+    "output_tokens_details": {
+     "reasoning_tokens": 236
+    },
+    "total_tokens": 5796
+   },
+   "added_at": "2026-12-03T01:19:26+08:00"
+  },
+  {
+   "pmid": "43121093",
+   "title": "Non-invasive monitoring in inflammatory bowel disease",
+   "journal": "J Crohns Colitis",
+   "journal_full": "Journal of Crohn's & colitis",
+   "issn": "1876-4479",
+   "issn_linking": "1873-9946",
+   "impact_factor": 10.3,
+   "if_year": "2026",
+   "year": "2026",
+   "month": "Dec",
+   "doi": "10.1053/j.gastro.2026.06.006",
+   "ptype": "Review",
+   "ptype_list": [
+    "Review"
+   ],
+   "authors": "Bezzio C, Faggiani I, Bhatnagar G, Greer C, Migliorisi G, Bonifacio C",
+   "abstract": "Non-invasive monitoring has become central to contemporary inflammatory bowel disease (IBD) care, reflecting the chronic, relapsing nature of Crohn's disease and ulcerative colitis and the need for sustained disease control. As management shifts towards a more patient-centered approach, reducing monitoring burden while maintaining tight inflammatory control and preventing cumulative bowel damage is a key priority. In clinical practice, non-invasive monitoring relies on an integrated framework combining cross-sectional imaging, particularly intestinal ultrasound (IUS) and magnetic resonance enterography (MRE), with biomarkers such as fecal calprotectin and C-reactive protein. Although therapeutic decisions remain largely anchored to endoscopy, this paradigm is evolving. While Crohn's disease is well established as a transmural condition, emerging evidence suggests that ulcerative colitis may also extend beyond the mucosa. Inflammation in IBD cannot be fully characterized by luminal assessment alone, as it may involve deeper bowel layers and complications not captured by endoscopy. Cross-sectional imaging provides a more comprehensive evaluation of disease activity and complications while enabling repeated, less invasive assessment. IUS and MRE should be considered complementary tools, with their selection guided by clinical context and availability. This review summarizes the evidence supporting IUS and MRE for non-invasive monitoring in IBD, focusing on routine assessment, early treatment response, complications, and postoperative recurrence. Particular emphasis is placed on IUS as a point-of-care modality. We also discuss integration into clinical pathways and emerging developments such as radiomics and artificial intelligence, which may further support personalized monitoring strategies.",
+   "watched": [],
+   "related": [
+    {
+     "pmid": "42855209",
+     "date": "2026-10-11",
+     "title_zh": "發炎性腸道疾病之影像學新進展",
+     "score": 3,
+     "one_liner": "本文為綜述，概述MRE在IBD（尤其克隆氏症）診斷與病程追蹤中，從病灶偵測演進至表型與預後評估的角色。",
+     "sim": 0.284
+    },
+    {
+     "pmid": "42509009",
+     "date": "2026-07-29",
+     "title_zh": "磁振腸造影（MRE）與腸道超音波（IUS）於克隆氏症治療反應評估之診斷準確性比較（MANTRA）：多中心、非隨機、多組別、前瞻性世代比較研究計畫書",
+     "score": 2,
+     "one_liner": "在155名克隆氏症病患中，計畫比較MRE與IUS對治療反應分類之準確性，目前僅為研究計畫書，尚無結果數據。",
+     "sim": 0.279
+    },
+    {
+     "pmid": "42811677",
+     "date": "2026-10-01",
+     "title_zh": "腸道超音波於發炎性腸道疾病之應用：擴展急診即時超音波（POCUS）之角色",
+     "score": 2,
+     "one_liner": "本文綜述介紹將腸道超音波導入兒科急診，用以評估疑似IBD發作及狹窄、膿瘍等併發症，無新原始數據。",
+     "sim": 0.249
+    }
+   ],
+   "title_zh": "發炎性腸道疾病的非侵入性監測",
+   "abstract_zh": "非侵入性監測已成為當代發炎性腸道疾病（IBD）照護的核心，反映出克隆氏症與潰瘍性結腸炎具有慢性、反覆發作的特性，以及持續控制疾病的需求。隨著疾病管理轉向更以病人為中心的模式，在維持嚴密發炎控制及預防累積性腸道損傷的同時，減輕監測負擔已成為重要優先事項。臨床實務上的非侵入性監測，仰賴整合式架構，結合橫斷面影像檢查，尤其是腸道超音波（IUS）與磁振腸造影（MRE），以及糞便鈣衛蛋白與C反應蛋白等生物標記。雖然治療決策仍主要以內視鏡檢查為依據，但此模式正在演變。克隆氏症是全層性疾病已獲充分確立，而新興證據顯示，潰瘍性結腸炎也可能不僅侷限於黏膜。單靠腸腔內評估無法完整描述IBD的發炎情形，因為發炎可能涉及更深層的腸壁，以及內視鏡無法掌握的併發症。橫斷面影像檢查可更全面地評估疾病活動度與併發症，同時能夠進行重複且侵入性較低的評估。IUS與MRE應被視為互補工具，選擇時應依據臨床情境與可近性。本綜述整理支持IUS與MRE用於IBD非侵入性監測的證據，重點包括常規評估、早期治療反應、併發症及術後復發，並特別著重於IUS作為即時照護檢查工具的角色。我們也討論如何將這些工具整合至臨床照護路徑，以及影像組學與人工智慧等新興發展；這些進展可能進一步支持個人化監測策略。",
+   "evidence_level": "綜述",
+   "score": 4,
+   "score_reason": "主題涵蓋IBD併發症與術後復發，對大腸直腸外科有實用性，值得作為監測策略的背景閱讀。但摘要未提供文獻搜尋方法或量化效益，無法據此判定能否減少內視鏡或改善病人結局。",
+   "relevance": "高度相關",
+   "relevance_why": "涉及克隆氏症術後復發、腸壁病變與併發症監測，直接連結外科追蹤及跨科決策。",
+   "novelty": "再確認已知",
+   "one_liner": "在IBD族群（人數未提供）中，綜述IUS與MRE的互補監測角色，未提供量化比較結果。",
+   "action": "目前不需改變做法；IBD術後病人勿僅憑此綜述，以IUS或MRE取代內視鏡監測。",
+   "pico": {
+    "P": "克隆氏症及潰瘍性結腸炎病人，包含術後追蹤情境；摘要未提供人數",
+    "I": "以IUS、MRE結合糞便鈣衛蛋白及C反應蛋白進行非侵入性監測",
+    "C": "無單一對照組；討論內視鏡作為治療決策依據及各監測工具的互補角色",
+    "O": "討論常規疾病活動度評估、早期治療反應、併發症及術後復發；未指定主要或次要結果"
+   },
+   "effects": [],
+   "key_numbers": [
+    "納入研究數與病人總數：摘要未提供。",
+    "診斷準確度、絕對效益及信賴區間：摘要未提供。",
+    "陰性結果與組間差異：摘要未報告，不能判定等效。"
+   ],
+   "cautions": [
+    "影像與生物標記反應不等於減少手術或長期腸損傷。",
+    "潰瘍性結腸炎深層病變仍屬新興證據，勿逕改治療。",
+    "未報比較組絕對數據與信賴區間，無法量化效益。"
+   ],
+   "unassessable": [
+    "文獻搜尋策略、納入排除標準與證據完整性",
+    "納入研究的設計、樣本數、偏誤風險與證據確定性",
+    "個別原始試驗的分派隱匿、盲法、ITT分析及失訪率",
+    "綜述計畫註冊、資金來源與利益衝突",
+    "IUS操作者訓練、檢查標準化與跨操作者一致性",
+    "術後監測時點、判定閾值及取代內視鏡的安全性",
+    "成本效益與台灣醫療環境的可行性"
+   ],
+   "context_verdict": "延伸前作",
+   "context": "相較於先前聚焦MRE影像進展及兒科急診IUS的綜述，本篇將IUS、MRE與生物標記整合至IBD長期監測，並涵蓋術後復發。它也延伸MANTRA研究計畫書所關注的治療反應評估議題，但摘要未提供新的比較數據，不能視為該計畫的結果或驗證。",
+   "summary_provider": "openai",
+   "summary_model": "gpt-6.1-sol",
+   "summary_usage": {
+    "input_tokens": 3131,
+    "input_tokens_details": {
+     "cache_write_tokens": 3128,
+     "cache_write_tokens_details": {
+      "ttl_12h_tokens": 0,
+      "ttl_30m_tokens": 3128
+     },
+     "cached_tokens": 0
+    },
+    "output_tokens": 1627,
+    "output_tokens_details": {
+     "reasoning_tokens": 205
+    },
+    "total_tokens": 4758
+   },
+   "added_at": "2026-12-03T01:19:26+08:00"
+  },
+  {
+   "pmid": "43121092",
+   "title": "Early effective interventions in inflammatory bowel disease",
+   "journal": "J Crohns Colitis",
+   "journal_full": "Journal of Crohn's & colitis",
+   "issn": "1876-4479",
+   "issn_linking": "1873-9946",
+   "impact_factor": 10.3,
+   "if_year": "2026",
+   "year": "2026",
+   "month": "Dec",
+   "doi": "10.1016/j.cgh.2026.06.033",
+   "ptype": "Review",
+   "ptype_list": [
+    "Review"
+   ],
+   "authors": "Estevinho M, Sousa P, Gros B, Solitano V, Rezazadeh Ardabili A, Mujagić Z",
+   "abstract": "Despite significant advances in new treatments for inflammatory bowel diseases (IBD) and greater understanding of how to optimize care for patients living with Crohn's disease and ulcerative colitis, clinical outcomes remain suboptimal for many. Even in patients in whom inflammatory activity can be reduced or controlled, persistence of symptoms can result in major effects on quality of life. To address these areas of unmet need, there has been an increasing emphasis on early intervention to achieve both early and durable disease control for patients. While efforts have traditionally centered on targeting inflammation, there has also been a growing appreciation of the importance of a holistic approach in IBD care. Several important and new insights have been gained from recent landmark studies of early intervention. In this review, we summarize the current evidence-base and key knowledge-gaps, around early use of medical, surgical, dietary, lifestyle, and psychological interventions in IBD.",
+   "watched": [],
+   "related": [
+    {
+     "pmid": "42453321",
+     "date": "2026-07-16",
+     "title_zh": "醫師處方資訊對發炎性腸道疾病（IBD）患者生活品質與疾病復發之影響：隨機對照試驗",
+     "score": 3,
+     "one_liner": "在160名IBD患者中，比較醫師處方衛教資訊與常規口頭說明，4個月復發率15% vs 42.5%（HR 2.1, 95% CI 1.6-2.8）。",
+     "sim": 0.163
+    },
+    {
+     "pmid": "42453321",
+     "date": "2026-07-17",
+     "title_zh": "醫師處方資訊對發炎性腸道疾病（IBD）患者生活品質與疾病復發之影響：隨機對照試驗",
+     "score": 3,
+     "one_liner": "在160名IBD患者中，比較醫師處方衛教資訊與常規口頭說明，4個月復發率15% vs 42.5%（HR 2.1, 95% CI 1.6-2.8）。",
+     "sim": 0.163
+    },
+    {
+     "pmid": "43046681",
+     "date": "2026-11-19",
+     "title_zh": "全面評估發炎性腸道疾病對生活品質的多面向影響：IBD-PODCAST研究的啟示",
+     "score": 5,
+     "one_liner": "在2185名IBD患者中，比較CD與UC，生活品質受損率分別為41.3%與39.4%。",
+     "sim": 0.155
+    }
+   ],
+   "title_zh": "發炎性腸道疾病的早期有效介入",
+   "abstract_zh": "儘管發炎性腸道疾病（IBD）的新療法已有顯著進展，且對於如何最佳化克隆氏症與潰瘍性結腸炎患者的照護有了更深入的了解，許多患者的臨床結果仍未達理想。即使患者的發炎活性得以降低或控制，持續存在的症狀仍可能對生活品質造成重大影響。為回應這些尚未滿足的需求，早期介入日益受到重視，目的是讓患者及早達成並維持持久的疾病控制。過去的努力主要聚焦於控制發炎，但近年也愈來愈重視IBD照護中全人照護取向的重要性。近期有關早期介入的指標性研究，帶來了數項重要且嶄新的見解。在本篇綜述中，我們整理了IBD早期採用藥物、手術、飲食、生活型態及心理介入的現有證據基礎，以及關鍵的知識缺口。",
+   "evidence_level": "綜述",
+   "score": 5,
+   "score_reason": "涵蓋早期手術與跨專業介入，值得作為IBD照護的閱讀導覽；但摘要未提供個別研究設計、量化療效或證據評讀方法，無法據此調整治療時機。",
+   "relevance": "中度相關",
+   "relevance_why": "涉及IBD早期手術與全人照護，但摘要未交代手術適應症、術式或外科結局。",
+   "novelty": "再確認已知",
+   "one_liner": "在IBD患者（人數未載）的綜述中，整理早期多面向介入；未提供直接比較或量化療效。",
+   "action": "目前不需改變做法；對考慮早期手術的IBD患者，先讀全文確認適應症與比較證據。",
+   "pico": {
+    "P": "克隆氏症與潰瘍性結腸炎患者；研究數與總人數未提供",
+    "I": "早期藥物、手術、飲食、生活型態及心理介入",
+    "C": "摘要未交代各納入研究的比較對象",
+    "O": "討論早期及持久的疾病控制、持續症狀與生活品質；未指定主要或次要結局"
+   },
+   "effects": [],
+   "key_numbers": [
+    "納入研究數、患者總人數：摘要未提供",
+    "疾病控制與生活品質：未提供絕對療效數值",
+    "陰性結果、併發症率與追蹤時間：摘要未提供"
+   ],
+   "cautions": [
+    "發炎受控不等於症狀或生活品質改善，勿混為同一療效",
+    "未提供比較組、絕對效益或信賴區間，無法估計效果大小",
+    "涵蓋多種介入，不能據此認定所有IBD患者皆宜提早手術"
+   ],
+   "unassessable": [
+    "文獻搜尋策略、納入排除標準及文獻選取完整性",
+    "納入研究的設計、偏誤風險與整體證據確定性",
+    "納入試驗的隨機分派隱蔽、盲法、ITT分析、失訪率與試驗註冊",
+    "早期介入的定義、疾病分型與適用患者",
+    "各介入的比較療效、不良事件與長期追蹤結果",
+    "作者利益衝突、研究資助與成本效益"
+   ],
+   "context_verdict": "延伸前作",
+   "context": "先前的IBD-PODCAST研究描述IBD患者的生活品質負擔，本篇則將討論延伸至早期藥物、手術及非藥物介入的證據與缺口。與先前衛教資訊RCT同樣涉及非藥物照護，但摘要未交代是否納入該試驗，也未提供可比較的療效數據，不能視為再確認其復發率結果。",
+   "summary_provider": "openai",
+   "summary_model": "gpt-6.1-sol",
+   "summary_usage": {
+    "input_tokens": 2988,
+    "input_tokens_details": {
+     "cache_write_tokens": 2985,
+     "cache_write_tokens_details": {
+      "ttl_12h_tokens": 0,
+      "ttl_30m_tokens": 2985
+     },
+     "cached_tokens": 0
+    },
+    "output_tokens": 1264,
+    "output_tokens_details": {
+     "reasoning_tokens": 218
+    },
+    "total_tokens": 4252
+   },
+   "added_at": "2026-12-03T01:19:26+08:00"
+  },
+  {
+   "pmid": "43121091",
+   "title": "Molecular and risk stratification in inflammatory bowel diseases: from biomarkers to precision medicine",
+   "journal": "J Crohns Colitis",
+   "journal_full": "Journal of Crohn's & colitis",
+   "issn": "1876-4479",
+   "issn_linking": "1873-9946",
+   "impact_factor": 10.3,
+   "if_year": "2026",
+   "year": "2026",
+   "month": "Dec",
+   "doi": "10.1136/bmj.k4245",
+   "ptype": "Review",
+   "ptype_list": [
+    "Review"
+   ],
+   "authors": "Fousekis F, Neurath M, Atreya R",
+   "abstract": "Inflammatory bowel diseases (IBD), comprising Crohn's disease and ulcerative colitis, are characterized by clinical and biological heterogeneity, resulting in substantial variability in disease progression and response to therapy. Current treatment strategies rely largely on clinical features and trial-and-error therapeutic approaches, which may delay effective disease control and expose patients to unnecessary treatments. Risk stratification has therefore emerged as a central concept in IBD management, aiming to identify patients at risk for aggressive disease, complications, or poor therapeutic response, guiding individualized treatment selection. This narrative review summarizes current and emerging approaches to molecular and risk stratification in IBD. We discuss established biomarkers used in clinical practice, including C-reactive protein, fecal calprotectin, serologic immune markers, pharmacokinetic parameters, and genetic variants associated with disease prognosis and therapeutic response, as well as emerging microbiome-based markers. Advances in molecular profiling-including genomics, epigenetics, transcriptomics, proteomics, metabolomics, and functional microbiome data-have identified distinct molecular signatures and immune endotypes underlying IBD heterogeneity. Moreover, artificial intelligence and machine-learning approaches are increasingly being used to integrate clinical and molecular data, improving prediction of disease course and treatment outcomes. Although most molecular and multi-omics stratification tools remain investigational and require prospective validation and standardization, accumulating evidence highlights their potential for clinical application. Their translation into practice may enable precision medicine in IBD, improving treatment selection, long-term outcomes, and quality of life of IBD patients.",
+   "watched": [],
+   "related": [
+    {
+     "pmid": "42441552",
+     "date": "2026-07-15",
+     "title_zh": "發炎性腸道疾病新興生物標記範疇性回顧：邁向精準醫學之診斷與治療管理",
+     "score": 2,
+     "one_liner": "回顧27篇2021-2025年研究，整理IBD新興生物標記（體學、AI、生物感測器）之診斷與預後潛力，未提供臨床可用之量化效能數據。",
+     "sim": 0.286
+    },
+    {
+     "pmid": "42450092",
+     "date": "2026-07-16",
+     "title_zh": "發炎性腸道疾病相關腫瘤（CAC）之機器學習應用：邁向精準醫學之證據與未來方向，敘事性文獻回顧",
+     "score": 2,
+     "one_liner": "本文為敘事性回顧，總結AI/ML在IBD相關CAC偵測與風險預測之早期研究現況，未提供量化效能數據或臨床試驗結果。",
+     "sim": 0.239
+    },
+    {
+     "pmid": "42450092",
+     "date": "2026-07-17",
+     "title_zh": "發炎性腸道疾病相關腫瘤（CAC）之機器學習應用：邁向精準醫學之證據與未來方向，敘事性文獻回顧",
+     "score": 2,
+     "one_liner": "本文為敘事性回顧，總結AI/ML在IBD相關CAC偵測與風險預測之早期研究現況，未提供量化效能數據或臨床試驗結果。",
+     "sim": 0.239
+    }
+   ],
+   "title_zh": "發炎性腸道疾病的分子分層與風險分層：從生物標記到精準醫學",
+   "abstract_zh": "發炎性腸道疾病（IBD）包括克隆氏症與潰瘍性結腸炎，其特徵為臨床與生物學上的異質性，導致疾病進展與治療反應存在顯著差異。目前的治療策略主要依賴臨床特徵與試誤式治療方法，可能延誤有效的疾病控制，並使病人接受不必要的治療。因此，風險分層已成為IBD管理的核心概念，旨在辨識有侵襲性病程、併發症或治療反應不佳風險的病人，以引導個別化治療選擇。本敘事性回顧總結目前與新興的IBD分子分層及風險分層方法。我們討論臨床實務中使用的既有生物標記，包括C反應蛋白、糞便鈣衛蛋白、血清免疫標記、藥物動力學參數，以及與疾病預後和治療反應相關的遺傳變異，並介紹新興的微生物相標記。分子特徵分析的進展，包括基因體學、表觀遺傳學、轉錄體學、蛋白質體學、代謝體學與功能性微生物相資料，已辨識出構成IBD異質性基礎的不同分子特徵與免疫內型。此外，人工智慧與機器學習方法正日益被用於整合臨床及分子資料，以改善疾病病程與治療結果的預測。雖然多數分子與多體學分層工具仍處於研究階段，且需要前瞻性驗證與標準化，但持續累積的證據凸顯其臨床應用潛力。將這些工具轉譯至臨床實務，可能促成IBD精準醫學的實現，改善IBD病人的治療選擇、長期結果與生活品質。",
+   "evidence_level": "綜述",
+   "score": 2,
+   "score_reason": "敘事性回顧可作為IBD風險分層的概念導讀，但摘要未提供量化效能或臨床效益資料，無法判斷工具可信度。對台灣大腸直腸外科的即時治療與手術決策幫助有限。",
+   "relevance": "中度相關",
+   "relevance_why": "IBD病程與併發症風險分層涉及外科照護，但本文未提供手術決策或術後結果的直接證據。",
+   "novelty": "仍屬早期",
+   "one_liner": "在IBD文獻（未報人數）中，綜述既有與新興分層工具，未量化預測效能或臨床效益。",
+   "action": "目前不需改變做法；對IBD病人，勿僅依研究中的多體學或AI分層結果調整治療或手術時機。",
+   "pico": {
+    "P": "克隆氏症與潰瘍性結腸炎相關文獻；摘要未報納入研究篇數或病人總數",
+    "I": "既有生物標記、分子與多體學分析，以及整合臨床和分子資料的AI／機器學習分層方法",
+    "C": "無對照組",
+    "O": "討論疾病進展、侵襲性病程、併發症與治療反應的風險預測；未設定可辨識的主要與次要量化終點"
+   },
+   "effects": [],
+   "key_numbers": [
+    "未報納入研究篇數或病人總數。",
+    "未報預測效能、信賴區間或外部驗證數據。",
+    "未報兩組絕對事件率，無法估算ARR或NNT。"
+   ],
+   "cautions": [
+    "預測能力不等於改善臨床結果，勿直接推論能減少手術或併發症。",
+    "摘要無量化效能與信賴區間，無法判斷預測準確度。",
+    "多數分子與多體學工具仍待前瞻驗證及標準化，不能直接常規採用。"
+   ],
+   "unassessable": [
+    "文獻搜尋策略、納入排除標準與研究選取完整性",
+    "納入研究的偏誤風險與證據品質評估",
+    "各分層工具的樣本數、效能、校準度與外部驗證情形",
+    "工具用於台灣IBD族群的適用性",
+    "依分層結果調整治療是否改善臨床結果",
+    "成本效益、試驗註冊與利益衝突"
+   ],
+   "context_verdict": "再確認",
+   "context": "與先前的「發炎性腸道疾病新興生物標記範疇性回顧」主題直接相關，兩者皆強調體學與AI生物標記的潛力，但未在摘要提供可供臨床決策的量化效能。本篇再確認多數分子與多體學工具仍待驗證，尚非足以改變實務的新證據。",
+   "summary_provider": "openai",
+   "summary_model": "gpt-6.1-sol",
+   "summary_usage": {
+    "input_tokens": 3168,
+    "input_tokens_details": {
+     "cache_write_tokens": 3165,
+     "cache_write_tokens_details": {
+      "ttl_12h_tokens": 0,
+      "ttl_30m_tokens": 3165
+     },
+     "cached_tokens": 0
+    },
+    "output_tokens": 1556,
+    "output_tokens_details": {
+     "reasoning_tokens": 208
+    },
+    "total_tokens": 4724
+   },
+   "added_at": "2026-12-03T01:19:26+08:00"
+  },
+  {
+   "pmid": "43121090",
+   "title": "The next frontier is delivery: making modern inflammatory bowel disease care dependable",
+   "journal": "J Crohns Colitis",
+   "journal_full": "Journal of Crohn's & colitis",
+   "issn": "1876-4479",
+   "issn_linking": "1873-9946",
+   "impact_factor": 10.3,
+   "if_year": "2026",
+   "year": "2026",
+   "month": "Dec",
+   "doi": "10.1097/MIB.0b013e31829b2a37",
+   "ptype": "Review",
+   "ptype_list": [
+    "Review"
+   ],
+   "authors": "Lees C",
+   "abstract": "Inflammatory bowel disease (IBD) care has advanced more rapidly over the past 2 decades than the systems required to deliver it. Multiple effective drug classes, objective monitoring tools and evidence-based therapeutic strategies have transformed what is possible. The next challenge is implementation: closing the large and unevenly distributed gap between care known to improve outcomes and care delivered reliably, early, equitably and at scale. In well-resourced centers, the dominant problem is delivering treat-to-target care to large and growing populations whose needs vary over time. Elsewhere, services remain below a minimum viable level of staffing, diagnostics and therapeutic access. Both problems are compounded by rising prevalence and by the accumulated burden of patients diagnosed in earlier therapeutic eras. This review argues that dependable IBD care requires 4 linked capabilities: a minimum viable multidisciplinary service; early effective therapy; population-level observability; and proactive systems that turn signals into prioritized action. Digital technologies and artificial intelligence can help, but only when they reduce work, direct scarce expertise toward patients whose invisibility is unsafe, and operate within services capable of responding.",
+   "watched": [],
+   "related": [
+    {
+     "pmid": "43072987",
+     "date": "2026-11-24",
+     "title_zh": "人工智慧時代重新構想發炎性腸道疾病：未來十年的探索、照護、教育與永續性",
+     "score": 2,
+     "one_liner": "IBD之AI觀點綜述，無病人樣本或對照，勾勒未來10年5大領域，未量化臨床效益。",
+     "sim": 0.155
+    },
+    {
+     "pmid": "43072987",
+     "date": "2026-11-25",
+     "title_zh": "人工智慧時代重新構想發炎性腸道疾病：未來十年的探索、照護、教育與永續性",
+     "score": 2,
+     "one_liner": "IBD之AI觀點綜述，無病人樣本或對照，勾勒未來10年5大領域，未量化臨床效益。",
+     "sim": 0.155
+    }
+   ],
+   "title_zh": "下一個前沿是照護落實：讓現代發炎性腸道疾病照護穩定可靠",
+   "abstract_zh": "過去20年間，發炎性腸道疾病（IBD）照護的進展，遠快於提供這些照護所需系統的發展。多種有效藥物類別、客觀監測工具及實證治療策略，已改變照護所能達成的成果。下一個挑戰是落實：縮小已知能改善結果的照護，與能夠可靠、及早、公平且大規模提供的照護之間，那個龐大且分布不均的落差。在資源充足的中心，主要問題是如何為人數龐大且持續增加、需求又隨時間改變的病人群體，提供達標治療（treat-to-target）照護。在其他地區，服務在人力、診斷及治療可近性方面，仍低於最低可運作水準。盛行率上升，以及在較早治療年代即確診病人所累積的照護負擔，使這兩類問題更加嚴重。本綜述主張，可靠的IBD照護需要4項相互連結的能力：最低可運作的多專科服務、早期有效治療、群體層級的可觀測性，以及將訊號轉化為依優先順序採取行動的主動式系統。數位科技與人工智慧可以提供協助，但前提是它們能減少工作負擔、將稀缺的專業資源導向那些因未被照護系統掌握而有安全風險的病人，且在具備回應能力的服務體系內運作。",
+   "evidence_level": "綜述",
+   "score": 4,
+   "score_reason": "提供具臨床管理價值的IBD照護架構，但摘要未呈現實證搜尋方法或量化成效，不能據此判定策略有效。對台灣醫學中心規劃跨科照護與追蹤流程有參考性，對外科治療決策則較間接。",
+   "relevance": "中度相關",
+   "relevance_why": "涉及IBD多專科照護與高風險病人追蹤，但未直接評估手術時機、術式或術後結果。",
+   "novelty": "仍屬早期",
+   "one_liner": "在IBD照護綜述（無病人樣本）中，未作介入比較，提出4項可靠照護能力，未量化臨床影響。",
+   "action": "目前不需改變做法；若負責IBD團隊流程，可讀全文檢視追蹤警訊到跨科處置的落差。",
+   "pico": {
+    "P": "IBD病人及其照護體系；非原始病人研究，摘要未提供樣本數",
+    "I": "作者提出的4項照護能力：最低可運作多專科服務、早期有效治療、群體層級可觀測性、主動式優先處置系統",
+    "C": "無對照組",
+    "O": "探討照護可靠性、及時性、公平性與規模化；未設定或量化主要及次要臨床結果"
+   },
+   "effects": [],
+   "key_numbers": [
+    "回顧過去20年照護進展，未提供量化效益",
+    "提出4項相互連結的照護能力",
+    "未報病人數、兩組絕對結果或陰性結果"
+   ],
+   "cautions": [
+    "屬照護架構論述，不能視為改善臨床結果的因果證據",
+    "未提供對照組、絕對效益或信賴區間，無法估計效果",
+    "AI效益以減輕負擔及團隊能回應為前提，不能直接推廣"
+   ],
+   "unassessable": [
+    "文獻搜尋策略、納入標準與綜述完整性",
+    "所引用研究的偏誤風險與證據確定性",
+    "各項照護能力對住院、手術及生活品質的實際效果",
+    "台灣所需人力、成本、資訊整合與執行可行性",
+    "數位及AI系統的準確度、安全性與前瞻性驗證",
+    "利益衝突與經費來源"
+   ],
+   "context_verdict": "延伸前作",
+   "context": "前列兩筆同名綜述著重AI時代IBD未來十年的探索、照護、教育與永續性，本篇則將焦點收斂至照護如何可靠落實，並提出4項相互連結的能力。它補充了科技必須嵌入具備回應能力的服務體系這一執行面，但與前作一樣，未量化臨床效益。",
+   "summary_provider": "openai",
+   "summary_model": "gpt-6.1-sol",
+   "summary_usage": {
+    "input_tokens": 2902,
+    "input_tokens_details": {
+     "cache_write_tokens": 2899,
+     "cache_write_tokens_details": {
+      "ttl_12h_tokens": 0,
+      "ttl_30m_tokens": 2899
+     },
+     "cached_tokens": 0
+    },
+    "output_tokens": 1349,
+    "output_tokens_details": {
+     "reasoning_tokens": 136
+    },
+    "total_tokens": 4251
+   },
+   "added_at": "2026-12-03T01:19:26+08:00"
+  },
+  {
+   "pmid": "43121089",
+   "title": "Advanced combination treatment and selected emerging therapeutic strategies in inflammatory bowel disease",
+   "journal": "J Crohns Colitis",
+   "journal_full": "Journal of Crohn's & colitis",
+   "issn": "1876-4479",
+   "issn_linking": "1873-9946",
+   "impact_factor": 10.3,
+   "if_year": "2026",
+   "year": "2026",
+   "month": "Dec",
+   "doi": "10.1016/S2468-1253(24)00034-7",
+   "ptype": "Review",
+   "ptype_list": [
+    "Review"
+   ],
+   "authors": "Parigi T, Jairath V, Peyrin-Biroulet L, Danese S",
+   "abstract": "Despite the rapidly expanding therapeutic landscape of inflammatory bowel disease (IBD), a substantial proportion of patients with Crohn's disease and ulcerative colitis fail to achieve durable disease remission. This highlights the need for novel strategies that more effectively address immune redundancy, tissue compartmentalization, stromal activation, and treatment refractoriness. In this review, we discuss selected emerging approaches that introduce new therapeutic concepts rather than new agents within established classes. Advanced combination treatment, including dual biologic or biologic-small molecule strategies and newer co-antibody or bispecific constructs, aims to target complementary inflammatory pathways simultaneously. While accumulating data suggest efficacy benefits in populations where they are most needed, such as patients with refractory disease, the optimal selection of agents, timing, duration, and safety monitoring remain unresolved. Non-pharmacological add-ons, including partial enteral nutrition, apheresis, and appendicectomy, pursue the same goal without additional immunosuppression. Among novel medications, obefazimod, an oral enhancer of microRNA-124, and TL1A inhibitors, which act upstream in mucosal immunity and may have antifibrotic potential, have both reported positive phase 3 results in ulcerative colitis. Phosphodiesterase-4 inhibitors remain at an earlier stage, with tissue-targeted compounds aiming to overcome dose-limiting tolerability. Finally, cellular therapies, especially CD19-directed chimeric antigen receptor T cells, introduce the possibility of immune reprogramming and treatment-free remission, although their use in IBD remains highly experimental. Overall, these advances provide reasons for optimism, but their positioning will depend on whether they can deliver deeper, safer, and more durable disease control in the patients who remain insufficiently served by current therapies.",
+   "watched": [],
+   "related": [
+    {
+     "pmid": "42756163",
+     "date": "2026-09-19",
+     "title_zh": "新興CAR-Treg與調節性T細胞療法用於發炎性腸道疾病：新治療時代的系統性回顧",
+     "score": 2,
+     "one_liner": "系統性回顧11篇CAR-Treg／CAR-T於IBD的前臨床及早期轉譯研究，發現人體證據極有限、追蹤期短，尚無明確療效數據。",
+     "sim": 0.168
+    },
+    {
+     "pmid": "42756163",
+     "date": "2026-09-20",
+     "title_zh": "新興CAR-Treg與調節性T細胞療法用於發炎性腸道疾病：邁向治療新時代的系統性回顧",
+     "score": 2,
+     "one_liner": "系統性回顧11篇CAR-Treg/CAR-T治療IBD之前臨床與轉譯研究，發現人體證據稀少、追蹤短，療效與安全性未明。",
+     "sim": 0.168
+    },
+    {
+     "pmid": "43062771",
+     "date": "2026-11-21",
+     "title_zh": "幹細胞及其衍生物於發炎性腸道疾病：機轉、來源與治療展望",
+     "score": 4,
+     "one_liner": "本文綜述IBD幹細胞與衍生物治療，未提供病人人數、直接比較或臨床效益數值。",
+     "sim": 0.151
+    }
+   ],
+   "title_zh": "發炎性腸道疾病的進階合併治療與精選新興治療策略",
+   "abstract_zh": "儘管發炎性腸道疾病（IBD）的治療選擇正迅速增加，仍有相當比例的克隆氏症與潰瘍性結腸炎患者無法達到持久的疾病緩解。這凸顯了新策略的必要性，以更有效地處理免疫機制的冗餘性、組織區室化、基質活化及治療難治性。在本篇綜述中，我們討論若干引入新治療概念的新興方法，而非既有藥物類別中的新藥。進階合併治療包括雙生物製劑、生物製劑合併小分子藥物策略，以及較新的共同抗體或雙特異性構築體，旨在同時針對互補的發炎路徑。雖然逐漸累積的資料顯示，在最需要這些治療的族群，例如難治性疾病患者中，可能具有療效上的益處，但最佳藥物選擇、介入時機、治療期間及安全性監測方式仍未確立。非藥物輔助措施，包括部分腸道營養、血液成分分離術及闌尾切除術，則在不增加免疫抑制的情況下追求相同目標。在新型藥物中，口服microRNA-124增強劑obefazimod，以及作用於黏膜免疫上游且可能具有抗纖維化潛力的TL1A抑制劑，兩者均已報告潰瘍性結腸炎第3期試驗的正向結果。磷酸二酯酶-4抑制劑仍處於較早期階段，其中組織標靶化合物旨在克服限制劑量的耐受性問題。最後，細胞治療，尤其是靶向CD19的嵌合抗原受體T細胞，帶來免疫重塑及無需持續治療即可維持緩解的可能性，然而其在IBD的應用仍高度屬於實驗性質。整體而言，這些進展提供了樂觀的理由，但其治療定位將取決於能否為現有療法仍無法充分滿足需求的患者，帶來更深層、更安全且更持久的疾病控制。",
+   "evidence_level": "綜述",
+   "score": 4,
+   "score_reason": "適合作為難治性IBD新療法的概念導覽，但摘要未提供研究篩選方法、量化療效或安全性資料。對外科團隊掌握轉介與跨科討論方向有用，尚不足以支持改變手術或用藥決策。",
+   "relevance": "中度相關",
+   "relevance_why": "涉及難治性IBD的內外科共同決策與闌尾切除術，但主軸仍是藥物及實驗性治療。",
+   "novelty": "仍屬早期",
+   "one_liner": "在IBD患者（人數未提供）中，綜述合併與新興療法；無直接對照或量化療效。",
+   "action": "目前不需改變做法；難治性IBD仍應跨科評估，本摘要不足以支持新增合併療法或闌尾切除。",
+   "pico": {
+    "P": "克隆氏症與潰瘍性結腸炎患者，特別是難治性IBD；總人數未提供",
+    "I": "雙生物製劑、生物製劑合併小分子、共同抗體或雙特異性構築體、非藥物輔助措施、新型藥物及細胞治療",
+    "C": "無對照組；本篇為綜述，摘要未提供各策略的直接比較",
+    "O": "討論疾病緩解、持久疾病控制、安全性及無需持續治療的緩解；未指定主要與次要結果"
+   },
+   "effects": [],
+   "key_numbers": [
+    "obefazimod：報告第3期正向結果，未列絕對緩解率",
+    "TL1A抑制劑：報告第3期正向結果，未列效果量",
+    "摘要未提供樣本數、絕對不良事件率或陰性結果"
+   ],
+   "cautions": [
+    "綜述未提供系統性選文方法，無法判斷證據是否完整。",
+    "第3期正向結果未附絕對效益、信賴區間或安全性數據。",
+    "抗纖維化與免治療緩解仍屬潛力，不能推論可避免手術。"
+   ],
+   "unassessable": [
+    "文獻搜尋策略、納入排除標準與證據品質評估",
+    "所引試驗的隨機分派、分派隱蔽、盲法、ITT分析及失訪率",
+    "所引試驗的註冊與預設結果",
+    "各治療的樣本數、對照療法、效益量及追蹤期間",
+    "合併治療的長期感染、惡性腫瘤及其他安全性風險",
+    "對手術率、腸切除範圍、術後復發及生活品質的影響",
+    "利益衝突、資金來源、成本與台灣可近性"
+   ],
+   "context_verdict": "延伸前作",
+   "context": "前兩篇聚焦CAR-Treg／調節性T細胞治療，本篇將視野擴及合併治療、非藥物措施及新型藥物。細胞治療部分同樣強調IBD應用仍高度實驗性，但本篇特別提到靶向CD19的CAR-T，不能與CAR-Treg視為相同策略；摘要也未提供足以確認人體療效的新數據。",
+   "summary_provider": "openai",
+   "summary_model": "gpt-6.1-sol",
+   "summary_usage": {
+    "input_tokens": 3074,
+    "input_tokens_details": {
+     "cache_write_tokens": 3071,
+     "cache_write_tokens_details": {
+      "ttl_12h_tokens": 0,
+      "ttl_30m_tokens": 3071
+     },
+     "cached_tokens": 0
+    },
+    "output_tokens": 1621,
+    "output_tokens_details": {
+     "reasoning_tokens": 133
+    },
+    "total_tokens": 4695
+   },
+   "added_at": "2026-12-03T01:19:26+08:00"
+  },
+  {
+   "pmid": "43121088",
+   "title": "Metaforming the next frontier in clinical trial design in inflammatory bowel disease",
+   "journal": "J Crohns Colitis",
+   "journal_full": "Journal of Crohn's & colitis",
+   "issn": "1876-4479",
+   "issn_linking": "1873-9946",
+   "impact_factor": 10.3,
+   "if_year": "2026",
+   "year": "2026",
+   "month": "Dec",
+   "doi": "10.3389/fphar.2024.1291675",
+   "ptype": "Review",
+   "ptype_list": [
+    "Review"
+   ],
+   "authors": "Sedano R, Jairath V",
+   "abstract": "The expansion of therapeutic options in inflammatory bowel disease (IBD) has not been accompanied by a parallel evolution in the clinical trial paradigms used to evaluate them. Conventional randomized controlled trials remain fundamental to regulatory approval, yet they are increasingly constrained by inefficiency, limited generalizability, rising placebo rates, endpoint variability, and incomplete alignment with disease biology and patient priorities. These limitations have become more pronounced as the therapeutic landscape has evolved to include multiple biologics and small molecules with overlapping or partially distinct mechanisms of action. In this setting, the central challenge is no longer simply to determine whether a therapy is superior to placebo, but rather to identify which therapies are most appropriate for specific patients, at particular stages of disease, and according to clinically meaningful and biologically relevant outcomes. Increasingly, the evolution of clinical trial design in IBD reflects a broader shift toward more integrated, adaptive, and continuously learning approaches to evidence generation. Pragmatic and master-protocol designs, Bayesian methods, biomarker-driven enrichment strategies, decentralized and digitally enabled infrastructure, artificial intelligence, digital twins, and real-world evidence are beginning to reshape how therapies are evaluated and how evidence is generated. This review examines the limitations of conventional trial paradigms, links emerging methods to concrete IBD examples, and considers practical reforms, including more representative eligibility criteria, rational control strategies, standardized corticosteroid and washout approaches, and phase-appropriate regulatory alignment, that may improve trial efficiency, generalizability, and clinical relevance.",
+   "watched": [],
+   "related": [
+    {
+     "pmid": "43048138",
+     "date": "2026-11-19",
+     "title_zh": "轉移性大腸直腸癌的免疫調節與標靶治療",
+     "score": 5,
+     "one_liner": "本綜述整理mCRC標靶與免疫治療（人數未報），無直接組間比較或量化療效。",
+     "sim": 0.16
+    },
+    {
+     "pmid": "43048138",
+     "date": "2026-11-20",
+     "title_zh": "轉移性大腸直腸癌的免疫調節與標靶治療",
+     "score": 5,
+     "one_liner": "本綜述整理mCRC標靶與免疫治療（人數未報），無直接組間比較或量化療效。",
+     "sim": 0.16
+    },
+    {
+     "pmid": "42772941",
+     "date": "2026-09-24",
+     "title_zh": "優化發炎性腸道疾病（IBD）臨床試驗設計選擇",
+     "score": 3,
+     "one_liner": "本文為敘事性回顧，介紹IBD臨床試驗四種設計策略（治療貫穿、再隨機化、主方案、貝氏法），未提供任何原始臨床數據。",
+     "sim": 0.158
+    }
+   ],
+   "title_zh": "重塑發炎性腸道疾病臨床試驗設計的新前沿",
+   "abstract_zh": "發炎性腸道疾病（IBD）的治療選項不斷擴增，但用於評估這些療法的臨床試驗典範並未同步演進。傳統隨機對照試驗仍是取得監管核准的基礎，然而，效率不彰、可推廣性有限、安慰劑反應率上升、終點變異，以及未能充分契合疾病生物學與病人優先考量等問題，正日益限制這類試驗。隨著治療領域發展出多種作用機轉重疊或部分不同的生物製劑與小分子藥物，這些限制變得更加明顯。在此情境下，核心挑戰已不再只是判定某項療法是否優於安慰劑，而是根據具有臨床意義及生物學相關性的結果，辨識哪些療法最適合特定病人在特定疾病階段使用。IBD 臨床試驗設計的演進，日益反映出證據產生方式正朝向更整合、更具適應性且持續學習的模式轉變。務實型試驗與主方案設計、貝氏方法、生物標記導向的富集策略、去中心化與數位科技支援的基礎設施、人工智慧、數位分身，以及真實世界證據，正開始重塑療法評估與證據產生的方式。本綜述檢視傳統試驗典範的限制，將新興方法與具體 IBD 實例連結，並探討可能改善試驗效率、可推廣性與臨床相關性的實務改革，包括更具代表性的納入資格條件、合理的對照策略、標準化的類固醇使用與洗除期作法，以及依試驗階段適切銜接監管要求。",
+   "evidence_level": "綜述",
+   "score": 4,
+   "score_reason": "提供理解 IBD 新興試驗設計的架構，但摘要未提供文獻搜尋方法或量化比較，無法判斷方法改革是否確實改善研究成果。對參與 IBD 試驗者較值得讀全文，對日常大腸直腸外科決策的直接效益有限。",
+   "relevance": "中度相關",
+   "relevance_why": "涉及 IBD 證據的適用性與試驗規劃，但並未直接評估手術、圍手術期照護或治療選擇。",
+   "novelty": "仍屬早期",
+   "one_liner": "本綜述整理IBD試驗設計改革，未報人數、直接比較或量化效益。",
+   "action": "目前不需改變做法；照護IBD病人時，勿將新試驗設計的潛力視為療效證據。",
+   "pico": {
+    "P": "IBD 臨床試驗及其研究族群；摘要未提供納入文獻篇數或病人人數。",
+    "I": "務實型與主方案設計、貝氏方法、生物標記富集、去中心化與數位工具、人工智慧、數位分身及真實世界證據。",
+    "C": "無對照組；以傳統隨機對照試驗典範作概念性對照。",
+    "O": "討論試驗效率、可推廣性與臨床相關性；未指定主要或次要結果，亦未提供量化成效。"
+   },
+   "effects": [],
+   "key_numbers": [
+    "納入文獻篇數與病人人數：摘要均未提供。",
+    "試驗效率或可推廣性的絕對改善幅度：未提供。",
+    "組間效應值、信賴區間與p值：均未提供。"
+   ],
+   "cautions": [
+    "方法學潛力不等於改善病人結局，不能直接推導治療建議。",
+    "未提供量化對照或效應值，無法判斷改革效益大小。",
+    "摘要未交代文獻選取方法，無法排除選擇性引用。"
+   ],
+   "unassessable": [
+    "文獻搜尋策略、納入排除標準及是否採系統性方法",
+    "所引用研究的偏差風險與整體證據確定性",
+    "所引用試驗的分派隱蔽、盲法、ITT 分析與失訪率",
+    "所引用試驗的註冊與預先指定分析",
+    "作者利益衝突與資金來源",
+    "新興設計的實作成本、資料治理及台灣適用性"
+   ],
+   "context_verdict": "延伸前作",
+   "context": "相較先前〈優化發炎性腸道疾病（IBD）臨床試驗設計選擇〉介紹治療貫穿、再隨機化、主方案與貝氏法，本篇將討論延伸至生物標記富集、數位分身、人工智慧與真實世界證據。亦補充納入條件、對照策略、類固醇與洗除期等實務改革，但摘要仍未提供量化比較，不能據此認定新設計優於傳統試驗。",
+   "summary_provider": "openai",
+   "summary_model": "gpt-6.1-sol",
+   "summary_usage": {
+    "input_tokens": 3045,
+    "input_tokens_details": {
+     "cache_write_tokens": 3042,
+     "cache_write_tokens_details": {
+      "ttl_12h_tokens": 0,
+      "ttl_30m_tokens": 3042
+     },
+     "cached_tokens": 0
+    },
+    "output_tokens": 1481,
+    "output_tokens_details": {
+     "reasoning_tokens": 168
+    },
+    "total_tokens": 4526
+   },
+   "added_at": "2026-12-03T01:19:26+08:00"
+  },
+  {
+   "pmid": "43121086",
+   "title": "Target-driven management in inflammatory bowel disease: how deep should disease control go?",
+   "journal": "J Crohns Colitis",
+   "journal_full": "Journal of Crohn's & colitis",
+   "issn": "1876-4479",
+   "issn_linking": "1873-9946",
+   "impact_factor": 10.3,
+   "if_year": "2026",
+   "year": "2026",
+   "month": "Dec",
+   "doi": "10.1002/ueg2.12686",
+   "ptype": "Review",
+   "ptype_list": [
+    "Review"
+   ],
+   "authors": "Dulai P, Hanauer S, Peyrin-Biroulet L",
+   "abstract": "Treat-to-target (T2T) has become the grounding principle of inflammatory bowel disease (IBD) management. Over the past decade the field has moved from symptom-based clinical care to a layered hierarchy of targets: symptomatic remission, biomarker normalization, therapeutic drug monitoring, endoscopic healing, and, increasingly, histologic and transmural remission. Each of these endpoints represents an increasing depth of disease control, uniquely associated with disease outcomes; however, these targets have evolved faster than either the evidence supporting them or the infrastructure required to act on them. We review the evidence underpinning each successive target and, critically, the more limited evidence that treating to a deeper target, rather than merely observing it, alters the natural history of disease. We argue that the priority for the next decade is disease control that can be feasibly measured, individualized to patient risk and goals, reliably maintained, and validated through trials of target-driven strategies rather than of targets in isolation.",
+   "watched": [],
+   "related": [],
+   "title_zh": "發炎性腸道疾病的目標導向管理：疾病控制應深入到何種程度？",
+   "abstract_zh": "達標治療（treat-to-target，T2T）已成為發炎性腸道疾病（IBD）管理的根本原則。過去十年間，此領域已從以症狀為依據的臨床照護，轉向分層的目標體系：症狀緩解、生物標記正常化、治療藥物監測、內視鏡癒合，以及日益受到重視的組織學與全層緩解。這些終點各自代表逐步加深的疾病控制程度，並各自與疾病結局具有特定關聯；然而，這些目標的發展速度，已超越支持它們的證據，以及落實這些目標所需基礎建設的進展。我們回顧支持各個逐層深入目標的證據，並且重要地檢視更為有限的證據：以更深層目標進行治療，而非僅觀察是否達成該目標，是否能改變疾病的自然病程。我們主張，未來十年的優先方向，是追求能夠實際測量、依病人風險與目標個別化、可靠維持，並透過目標導向策略試驗，而非僅針對個別目標的試驗加以驗證的疾病控制。",
+   "evidence_level": "綜述",
+   "score": 6,
+   "score_reason": "適合快速釐清「深層緩解與預後相關」不等於「加強治療追求深層緩解可改善預後」。但摘要未提供文獻篩選方法或量化效果，對外科決策主要提供觀念框架。",
+   "relevance": "中度相關",
+   "relevance_why": "有助於IBD內外科共同決策與治療目標溝通，但未直接評估手術時機、術式或術後結局。",
+   "novelty": "再確認已知",
+   "one_liner": "本IBD綜述（未報人數）比較不同深度的治療目標，指出主動追求更深緩解能否改變病程，證據仍有限。",
+   "action": "目前不需改變做法；與IBD病人討論深層緩解目標時，請整合個人風險與意願，勿將預後關聯視為治療效益。",
+   "pico": {
+    "P": "發炎性腸道疾病（IBD）病人；綜述摘要未提供納入研究或病人人數。",
+    "I": "以更深層疾病控制為導向的治療策略，包括內視鏡癒合、組織學與全層緩解。",
+    "C": "概念上對照較淺層治療目標或僅觀察深層緩解；摘要未提供直接比較組資料。",
+    "O": "不同治療目標與疾病結局的關聯，以及主動追求更深層目標能否改變疾病自然病程；未指定主要或次要終點。"
+   },
+   "effects": [],
+   "key_numbers": [
+    "納入研究數與總病人人數：摘要未提供。",
+    "各層治療目標的絕對獲益與傷害：未提供。",
+    "組間差異、信賴區間及陰性結果數據：未提供。"
+   ],
+   "cautions": [
+    "達成深層緩解與預後相關，不等於加強治療追求它能改善病程。",
+    "摘要未交代檢索與選文方法，無法排除證據選擇偏誤。",
+    "未提供絕對效果、信賴區間或傷害數據，無法衡量淨效益。"
+   ],
+   "unassessable": [
+    "文獻檢索範圍、納入排除標準與證據品質評估方法",
+    "各層目標所依據研究的設計、樣本數與追蹤時間",
+    "所引用策略試驗的隨機分派、分派隱匿、盲法、ITT與失訪情形",
+    "所引用試驗的註冊情形",
+    "治療升級的不良事件、成本與執行可行性",
+    "作者利益衝突與資金來源"
+   ],
+   "context_verdict": "無相關前作",
+   "context": "無相關前作",
+   "summary_provider": "openai",
+   "summary_model": "gpt-6.1-sol",
+   "summary_usage": {
+    "input_tokens": 2686,
+    "input_tokens_details": {
+     "cache_write_tokens": 2683,
+     "cache_write_tokens_details": {
+      "ttl_12h_tokens": 0,
+      "ttl_30m_tokens": 2683
+     },
+     "cached_tokens": 0
+    },
+    "output_tokens": 1415,
+    "output_tokens_details": {
+     "reasoning_tokens": 285
+    },
+    "total_tokens": 4101
+   },
+   "added_at": "2026-12-03T01:19:26+08:00"
+  },
+  {
+   "pmid": "43121637",
+   "title": "Research progress on the mechanistic role of TAF15 in multisystem inflammatory diseases and tumors",
+   "journal": "Front Immunol",
+   "journal_full": "Frontiers in immunology",
+   "issn": "1664-3224",
+   "issn_linking": "1664-3224",
+   "impact_factor": 7.0,
+   "if_year": "2026",
+   "year": "2026",
+   "month": "",
+   "doi": "10.1186/s40364-026-00962-8",
+   "ptype": "Review",
+   "ptype_list": [
+    "Review"
+   ],
+   "authors": "Wang T, Liu J, Lu D, Yi Y, Mei J, Wu L",
+   "abstract": "TATA-binding protein-associated factor 15 (TAF15), a key member of the FET family, is an RNA-binding protein extensively involved in RNA transcription, splicing, and transport. In recent years, a growing number of studies have shown that aberrant TAF15 expression is closely associated with the initiation and progression of various diseases, particularly exerting critical regulatory effects in inflammatory diseases and tumor progression. In inflammatory diseases, TAF15 not only contributes to the pathology of metabolic dysfunction-associated steatohepatitis (MASH, formerly known as NASH) but also plays a significant role in multiple systemic inflammatory conditions, including pulpitis, knee osteoarthritis, sepsis-associated lung injury, and diabetic foot ulcers. This suggests its potential to drive disease progression by modulating inflammatory responses. In cancer, TAF15 displays even broader involvement. In digestive system tumors, it is closely linked to the pathogenesis of hepatocellular carcinoma, intrahepatic cholangiocarcinoma, gastric cancer, esophageal cancer, pancreatic cancer, and colorectal cancer. In respiratory system tumors, it participates in the malignant progression of lung cancer and nasopharyngeal carcinoma. Moreover, TAF15 is implicated in the development and progression of female-specific tumors (breast cancer, cervical cancer, and ovarian cancer), skin tumors (melanoma and cutaneous squamous cell carcinoma), and nervous system tumors (brain glioma). In summary, through complex molecular mechanisms, TAF15 exerts pro-inflammatory or pro-oncogenic effects in multisystem inflammatory diseases and tumors. While it shows potential as a candidate biomarker and therapeutic target, further in-depth investigation of its regulatory networks and extensive clinical validation are imperative before clinical translation.",
+   "watched": [],
+   "related": [
+    {
+     "pmid": "42495611",
+     "date": "2026-07-25",
+     "title_zh": "RNA結合蛋白RBM47在健康與疾病中的角色：分子機制、前臨床證據與轉譯挑戰",
+     "score": 1,
+     "one_liner": "本綜述整理RBM47在乳癌、CRC、腎癌等多種癌症及IBD等疾病中的分子機制，所有證據皆為前臨床階段，無臨床試驗。",
+     "sim": 0.158
+    },
+    {
+     "pmid": "42495611",
+     "date": "2026-07-26",
+     "title_zh": "RNA結合蛋白RBM47於健康與疾病中的角色：分子機制、前臨床證據與轉譯挑戰",
+     "score": 1,
+     "one_liner": "本綜述整理RBM47在多種癌症（含CRC）及疾病中的分子機制，指出其功能依癌種呈雙重效應，全數據皆為前臨床階段。",
+     "sim": 0.158
+    }
+   ],
+   "title_zh": "TAF15在多系統發炎性疾病與腫瘤中機轉角色的研究進展",
+   "abstract_zh": "TATA結合蛋白相關因子15（TAF15）是FET家族的重要成員，為一種廣泛參與RNA轉錄、剪接與運輸的RNA結合蛋白。近年來，愈來愈多研究顯示，TAF15異常表現與多種疾病的發生及進展密切相關，尤其在發炎性疾病與腫瘤進展中具有重要的調控作用。在發炎性疾病方面，TAF15不僅參與代謝功能障礙相關脂肪性肝炎（MASH，舊稱NASH）的病理過程，也在牙髓炎、膝骨關節炎、敗血症相關肺損傷及糖尿病足潰瘍等涉及多系統的發炎性病況中扮演重要角色。這顯示TAF15可能透過調節發炎反應而推動疾病進展。在癌症方面，TAF15的參與範圍更加廣泛。在消化系統腫瘤中，TAF15與肝細胞癌、肝內膽管癌、胃癌、食道癌、胰臟癌及大腸直腸癌的致病機轉密切相關。在呼吸系統腫瘤中，TAF15參與肺癌與鼻咽癌的惡性進展。此外，TAF15也涉及女性特有腫瘤（乳癌、子宮頸癌及卵巢癌）、皮膚腫瘤（黑色素瘤及皮膚鱗狀細胞癌），以及神經系統腫瘤（腦膠質瘤）的發生與進展。總而言之，TAF15透過複雜的分子機轉，在多系統發炎性疾病與腫瘤中發揮促發炎或促癌作用。儘管TAF15具有作為候選生物標記與治療標靶的潛力，但在轉譯至臨床之前，仍必須深入研究其調控網絡，並進行廣泛的臨床驗證。",
+   "evidence_level": "綜述",
+   "score": 1,
+   "score_reason": "摘要為跨疾病的機轉綜述，未提供研究篩選方法、臨床樣本數或效應量，無法判定臨床效益。對台灣大腸直腸外科日常決策幫助有限，僅適合有TAF15轉譯研究需求者優先讀全文。",
+   "relevance": "低度相關",
+   "relevance_why": "雖涵蓋CRC，但重點為分子機轉，未提供外科介入、預後分層或治療選擇的臨床驗證。",
+   "novelty": "仍屬早期",
+   "one_liner": "在含CRC的疾病文獻中（樣本數未述），整理TAF15機轉，未提供組間比較或臨床效益數據。",
+   "action": "目前不需改變做法；對CRC病人勿僅據此新增TAF15檢測或調整治療，摘要未提供臨床驗證數據。",
+   "pico": {
+    "P": "涵蓋多系統發炎性疾病及腫瘤（含CRC）的研究文獻；納入篇數與病人人數未述。",
+    "I": "TAF15異常表現及其RNA調控相關分子機轉。",
+    "C": "摘要未描述對照組或比較架構。",
+    "O": "整理TAF15與發炎及腫瘤發生、進展的機轉關聯，以及作為生物標記與治療標靶的潛力；未指定主要或次要臨床結局。"
+   },
+   "effects": [],
+   "key_numbers": [
+    "納入研究篇數與臨床樣本數：摘要未提供",
+    "兩組絕對事件數或發生率：摘要未提供",
+    "效應量、信賴區間及陰性結果：摘要未提供"
+   ],
+   "cautions": [
+    "機轉關聯不等於臨床因果，不能據此認定抑制TAF15可改善預後。",
+    "橫跨多種疾病的促癌論述，不能直接套用於CRC治療決策。",
+    "未報樣本數、比較組或效應量，無法量化臨床效益與不確定性。"
+   ],
+   "unassessable": [
+    "文獻檢索策略、納入排除標準及研究篩選流程",
+    "納入研究的設計、樣本數及人體與非人體證據比例",
+    "原始研究的偏誤風險與證據一致性",
+    "若納入介入試驗，其隨機化、分派隱蔽、盲法、ITT與失訪率",
+    "綜述或相關試驗的註冊狀態",
+    "利益衝突與資金來源",
+    "TAF15作為CRC生物標記的準確性、獨立預後價值及外部驗證",
+    "TAF15標靶介入的臨床療效、安全性與成本效益"
+   ],
+   "context_verdict": "無相關前作",
+   "context": "無相關前作",
+   "summary_provider": "openai",
+   "summary_model": "gpt-6.1-sol",
+   "summary_usage": {
+    "input_tokens": 3055,
+    "input_tokens_details": {
+     "cache_write_tokens": 3052,
+     "cache_write_tokens_details": {
+      "ttl_12h_tokens": 0,
+      "ttl_30m_tokens": 3052
+     },
+     "cached_tokens": 0
+    },
+    "output_tokens": 1461,
+    "output_tokens_details": {
+     "reasoning_tokens": 126
+    },
+    "total_tokens": 4516
+   },
+   "added_at": "2026-12-03T01:19:26+08:00"
+  },
+  {
+   "pmid": "43122249",
+   "title": "Extracellular Vesicle Heterogeneity in Colorectal Cancer: From Biological Diversity to Therapeutic Translation and Precision Intervention",
+   "journal": "Int J Biol Sci",
+   "journal_full": "International journal of biological sciences",
+   "issn": "1449-2288",
+   "issn_linking": "1449-2288",
+   "impact_factor": null,
+   "if_year": "2026",
+   "year": "2027",
+   "month": "",
+   "doi": "10.7150/ijbs.140085",
+   "ptype": "Review",
+   "ptype_list": [
+    "Review"
+   ],
+   "authors": "Sun Y, Zhang X, Chen F, Luo B, Yang J, Wang Z",
+   "abstract": "Colorectal cancer (CRC) remains a major global health burden, with persistent challenges in disease monitoring, therapeutic resistance, and durable treatment efficacy. Extracellular vesicles (EVs) are key mediators of intercellular communication and have emerged as promising biomarkers, therapeutic delivery platforms, and intervention targets in CRC. However, EVs are highly heterogeneous in biogenesis, cargo composition, cellular origin, biological source, surface properties, and functional state, leading to context-dependent effects on tumor progression, microenvironment remodeling, immune regulation, metastasis, and therapy response. In this review, we integrate EV heterogeneity with CRC biology, biomarker-guided stratification, and therapeutic translation. We first discuss how distinct EV populations shape CRC-associated signaling, tumor-stromal crosstalk, immune remodeling, metastatic dissemination, and treatment resistance. We then summarize emerging analytical strategies, including single-vesicle profiling, multi-omics integration, and AI-assisted biomarker discovery, that may help resolve EV heterogeneity and identify clinically informative EV subpopulations. Finally, we focus on EV-based therapeutic engineering, including therapeutic cargo delivery, vaccine platforms, immune microenvironment reprogramming, targeting of EV biogenesis, secretion and uptake, biomimetic platform development, standardization, and scalable manufacturing. By linking EV-mediated molecular signaling, cellular phenotype remodeling, biomarker discovery, drug response, and therapeutic engineering, this review proposes a mechanism-informed translational framework for exploiting EV heterogeneity in CRC. Rather than viewing EV heterogeneity solely as a barrier to clinical translation, we highlight its potential as a resource for identifying EV-mediated therapeutic vulnerabilities, improving patient stratification, and guiding the development of EV-based precision intervention strategies.",
+   "watched": [],
+   "related": [
+    {
+     "pmid": "42909261",
+     "date": "2026-10-24",
+     "title_zh": "工程化細胞外囊泡用於發炎性腸道疾病與結腸炎相關大腸直腸癌：從治療創新到臨床轉譯",
+     "score": 2,
+     "one_liner": "本文綜述工程化EV於IBD與CAC的治療策略，未報人數、直接比較或臨床效益數值。",
+     "sim": 0.294
+    },
+    {
+     "pmid": "42909261",
+     "date": "2026-10-25",
+     "title_zh": "工程化細胞外囊泡用於發炎性腸道疾病與結腸炎相關大腸直腸癌：從治療創新到臨床轉譯",
+     "score": 2,
+     "one_liner": "本文綜述工程化EV於IBD與CAC的治療策略，未報人數、直接比較或臨床效益數值。",
+     "sim": 0.294
+    },
+    {
+     "pmid": "42712961",
+     "date": "2026-09-10",
+     "title_zh": "益生菌衍生胞外囊泡作為發炎性腸道疾病潛在奈米免疫治療平台：臨床醫師觀點",
+     "score": 2,
+     "one_liner": "本文綜述益生菌衍生胞外囊泡於IBD中調節腸屏障與免疫的機轉及治療潛力，屬機制性文獻回顧，無原創數據。",
+     "sim": 0.258
+    }
+   ],
+   "title_zh": "大腸直腸癌的細胞外囊泡異質性：從生物多樣性到治療轉譯與精準介入",
+   "abstract_zh": "大腸直腸癌（CRC）仍是全球重大的健康負擔，在疾病監測、治療抗藥性及持久療效方面持續面臨挑戰。細胞外囊泡（EVs）是細胞間溝通的重要媒介，並已成為CRC中具有潛力的生物標記、治療遞送平台及介入標的。然而，EVs在生物生成、承載物組成、細胞起源、生物來源、表面特性及功能狀態方面具有高度異質性，因此對腫瘤進展、微環境重塑、免疫調節、轉移及治療反應的影響會隨具體情境而異。在本篇綜述中，我們整合EV異質性與CRC生物學、生物標記引導的分層及治療轉譯。我們首先討論不同EV族群如何形塑CRC相關訊息傳遞、腫瘤與基質間的交互溝通、免疫重塑、轉移擴散及治療抗藥性。接著，我們彙整新興的分析策略，包括單囊泡特徵分析、多體學整合及AI輔助生物標記探索；這些策略可能有助於解析EV異質性，並辨識具有臨床資訊價值的EV亞群。最後，我們聚焦於以EV為基礎的治療工程，包括治療性承載物遞送、疫苗平台、免疫微環境重編程、針對EV生物生成、分泌與攝取的標靶介入、仿生平台開發、標準化及可規模化製造。透過串聯EV介導的分子訊息傳遞、細胞表型重塑、生物標記探索、藥物反應及治療工程，本綜述提出一套以機制為依據的轉譯架構，以運用CRC中的EV異質性。我們不僅將EV異質性視為臨床轉譯的障礙，也強調其作為一種資源的潛力，可用於辨識EV介導的治療脆弱點、改善病人分層，並引導以EV為基礎的精準介入策略開發。",
+   "evidence_level": "綜述",
+   "score": 2,
+   "score_reason": "摘要提出完整的機制與轉譯架構，但未提供文獻搜尋方法、臨床驗證數據或療效比較，無法據此判定臨床效益。對台灣大腸直腸外科日常決策的直接實用性低，較適合EV轉譯研究者閱讀全文。",
+   "relevance": "低度相關",
+   "relevance_why": "主題雖為CRC，但重點在EV機制、分析技術與工程平台，未提供可直接影響手術或術後照護的證據。",
+   "novelty": "仍屬早期",
+   "one_liner": "CRC之EV綜述，非病人組間比較；未報人數或效益數字，主張以異質性引導精準介入。",
+   "action": "目前不需改變做法；勿據此替CRC病人加做EV檢測或採用EV治療，摘要未提供臨床效益證據。",
+   "pico": {
+    "P": "CRC相關EV研究；摘要未提供納入研究數或病人人數。",
+    "I": "EV亞群分析、生物標記分層、EV治療工程及針對EV生成、分泌與攝取的介入策略。",
+    "C": "無對照組",
+    "O": "未設定可辨識的主要或次要臨床終點；討論腫瘤進展、免疫與微環境重塑、轉移、抗藥性及治療轉譯。"
+   },
+   "effects": [],
+   "key_numbers": [
+    "納入研究數與病人人數：摘要未報告。",
+    "診斷準確度與兩組絕對療效：摘要未報告。",
+    "存活、復發及不良事件數值：摘要未報告。"
+   ],
+   "cautions": [
+    "機制與工程可行性不等於改善存活或降低復發。",
+    "未報臨床比較或絕對效益，無法量化病人獲益。",
+    "EV效應依亞群與情境而異，不宜概括為一致療效。"
+   ],
+   "unassessable": [
+    "文獻搜尋策略、納入排除條件及資料庫涵蓋範圍",
+    "納入研究的設計、數量、樣本數及偏誤風險",
+    "人體研究與細胞或動物研究各占多少證據",
+    "EV分離、鑑定與單囊泡分析的可重現性",
+    "生物標記的外部驗證、診斷準確度及臨床增益",
+    "EV治療的人體安全性、長期療效及製造品質",
+    "利益衝突、資助來源、成本及台灣臨床可近性"
+   ],
+   "context_verdict": "延伸前作",
+   "context": "先前兩筆同題綜述聚焦工程化EV在IBD與結腸炎相關大腸直腸癌的治療轉譯；本篇將焦點擴展至CRC的EV異質性，串聯生物標記分層、抗藥性與治療工程。相較於益生菌來源EV的IBD綜述，本篇涵蓋更廣的EV來源與癌症相關功能，但依提供的摘要，仍未補上可支持臨床採用的療效數據。",
+   "summary_provider": "openai",
+   "summary_model": "gpt-6.1-sol",
+   "summary_usage": {
+    "input_tokens": 3166,
+    "input_tokens_details": {
+     "cache_write_tokens": 3163,
+     "cache_write_tokens_details": {
+      "ttl_12h_tokens": 0,
+      "ttl_30m_tokens": 3163
+     },
+     "cached_tokens": 0
+    },
+    "output_tokens": 1562,
+    "output_tokens_details": {
+     "reasoning_tokens": 111
+    },
+    "total_tokens": 4728
+   },
+   "added_at": "2026-12-03T01:19:26+08:00"
+  },
+  {
+   "pmid": "43122039",
+   "title": "Microbiota-Associated Metabolites in Tumor Immunity: Shared Regulatory Modules, Context-Dependent Outcomes, and Therapeutic Translation",
+   "journal": "Int J Biol Sci",
+   "journal_full": "International journal of biological sciences",
+   "issn": "1449-2288",
+   "issn_linking": "1449-2288",
+   "impact_factor": null,
+   "if_year": "2026",
+   "year": "2027",
+   "month": "",
+   "doi": "10.7150/ijbs.137918",
+   "ptype": "Review",
+   "ptype_list": [
+    "Review"
+   ],
+   "authors": "Xu Z, Jiang S, Li J, Zhang H, Kang X, Song Z",
+   "abstract": "Microbiota-associated metabolites across selected cancer contexts are likely to derive from biosynthetically distinct groups, ranging from metabolites directly synthesized by microorganisms, host metabolites modified by microbial enzymes, and microbiota-dependent host co-metabolites to primarily host- or tumor-derived mediators whose abundance or signaling is indirectly influenced by the microbiota. Microbiota-associated metabolites include, but are not limited to, short-chain fatty acids (SCFAs), microbial tryptophan (Trp)-derived metabolites, secondary bile acids (BAs), and trimethylamine N-oxide (TMAO), whereas kynurenine (Kyn), lactate, and prostaglandin E2 (PGE2) are classified separately as mainly host- or tumor-derived mediators within microbiota-linked metabolic networks. These molecules converge at shared molecular interfaces, including farnesoid X receptor (FXR), aryl hydrocarbon receptor (AhR), histone deacetylases (HDACs), and mechanistic target of rapamycin (mTOR)/general control nonderepressible 2 (GCN2)-associated signaling. Nevertheless, the functional outcomes of these recurrent molecular nodes vary across tissue, cellular, dose, and treatment contexts. Whether a metabolite supports antitumor immunity, immune suppression, or tumor-cell adaptation depends on anatomical exposure, cellular access, transporter and receptor expression, ligand sensitivity, intracellular metabolic fate, local immune composition, and treatment context. Butyrate inhibits colorectal cancer (CRC) growth but is associated with regulatory T-cell (Treg) expansion in metabolic dysfunction-associated steatotic liver disease-associated hepatocellular carcinoma (MASLD-HCC), whereas deoxycholic acid (DCA) exerts distinct effects in CRC and gastric cancer. Herein, this review puts together an operational context-filter framework whereby each signal is resolved as a metabolite-access route-sensor-cell state-metabolic fate combination that addresses how recurrent molecular modules generate divergent immune or tumor-cell outcomes across anatomical, cellular, dose, and treatment contexts. It has the potential to guide the development of context-resolved biomarkers, metabolite-targeted interventions, and combinations with immune checkpoint inhibitors (ICIs). However, clinical translation remains limited by pharmacokinetic uncertainty, interpatient variability, insufficient causal validation, and inadequate tissue- and cell-specific delivery.",
+   "watched": [],
+   "related": [
+    {
+     "pmid": "42358979",
+     "date": "2026-06-26",
+     "title_zh": "腸道微生物群代謝物在發炎性腸道疾病中的作用：機轉洞見的最新進展",
+     "score": 2,
+     "one_liner": "本綜述整合腸道微生物代謝物（SCFAs、膽酸、色胺酸衍生物）如何透過免疫調節網絡參與IBD致病機制，屬機轉性文獻回顧，無臨床數據。",
+     "sim": 0.208
+    },
+    {
+     "pmid": "42495627",
+     "date": "2026-07-25",
+     "title_zh": "腸道菌群衍生代謝物在胃腸道癌症中的作用：透過色胺酸-芳香烴受體（AhR）軸之免疫調節機制與轉譯觀點",
+     "score": 2,
+     "one_liner": "本文綜述腸道菌群代謝物（SCFAs、膽酸、色胺酸-AhR軸）在胃腸道癌症中的免疫調節機轉，屬概念性整理，無臨床數據。",
+     "sim": 0.205
+    },
+    {
+     "pmid": "42495627",
+     "date": "2026-07-26",
+     "title_zh": "腸道微生物群衍生代謝物在胃腸道癌症中的作用：透過色胺酸-AhR軸的免疫調節機轉與轉譯醫學展望",
+     "score": 2,
+     "one_liner": "本文綜述腸道微生物代謝物（SCFAs、膽酸、色胺酸-AhR軸）在胃腸道癌症中的免疫調節機轉，屬機轉性文獻整理，無臨床數據。",
+     "sim": 0.205
+    }
+   ],
+   "title_zh": "腫瘤免疫中的微生物群相關代謝物：共同調控模組、情境依賴性結果與治療轉譯",
+   "abstract_zh": "在所選癌症情境中，微生物群相關代謝物可能來自生物合成途徑各異的類別，涵蓋由微生物直接合成的代謝物、經微生物酵素修飾的宿主代謝物、依賴微生物群的宿主共同代謝物，以及主要源自宿主或腫瘤、但其含量或訊號傳導間接受微生物群影響的介質。微生物群相關代謝物包括但不限於短鏈脂肪酸（SCFAs）、微生物色胺酸（Trp）衍生代謝物、次級膽酸（BAs）及氧化三甲胺（TMAO）；犬尿胺酸（Kyn）、乳酸及前列腺素 E2（PGE2）則另行歸類為微生物群相關代謝網絡中，主要源自宿主或腫瘤的介質。這些分子匯聚於共同的分子介面，包括法尼醇 X 受體（FXR）、芳香烴受體（AhR）、組蛋白去乙醯酶（HDACs），以及雷帕黴素機制標的蛋白（mTOR）／一般調控非抑制蛋白激酶 2（GCN2）相關訊號傳導。然而，這些反覆出現的分子節點，其功能結果會隨組織、細胞、劑量及治療情境而異。一種代謝物究竟支持抗腫瘤免疫、免疫抑制，或腫瘤細胞適應，取決於解剖部位的暴露情形、進入細胞的可及性、轉運蛋白與受體表現、配體敏感性、細胞內代謝去向、局部免疫組成及治療情境。丁酸會抑制大腸直腸癌（CRC）生長，但在代謝功能障礙相關脂肪性肝病相關肝細胞癌（MASLD-HCC）中，則與調節型 T 細胞（Treg）擴增相關；去氧膽酸（DCA）在 CRC 與胃癌中也會產生不同作用。本綜述整合提出一個可操作的情境篩選框架，將每項訊號拆解為「代謝物－進入途徑－感測器－細胞狀態－代謝去向」的組合，藉此探討反覆出現的分子模組，如何在不同解剖、細胞、劑量及治療情境下，產生分歧的免疫或腫瘤細胞結果。此框架有潛力引導情境明確的生物標記、以代謝物為標的的介入，以及與免疫檢查點抑制劑（ICIs）合併策略的開發。然而，其臨床轉譯仍受限於藥物動力學的不確定性、病人間變異、因果驗證不足，以及組織與細胞專一性遞送不足。",
+   "evidence_level": "綜述",
+   "score": 2,
+   "score_reason": "屬機轉與概念框架綜述，摘要未提供可評估臨床效益的比較數據，亦無法判定文獻整合的完整性。適合投入腫瘤免疫或微生物轉譯研究者閱讀，對台灣大腸直腸外科日常決策的直接效用低。",
+   "relevance": "低度相關",
+   "relevance_why": "雖涵蓋 CRC，重點仍是代謝物與腫瘤免疫機轉，未提供手術、圍手術期照護或臨床治療比較結果。",
+   "novelty": "仍屬早期",
+   "one_liner": "本綜述（未報人數）比較不同癌症情境的代謝物作用，指出免疫效應因情境而異，未提供臨床效應量。",
+   "action": "目前不需改變做法；勿據此替 CRC 病人新增代謝物補充或調整免疫治療，因缺乏臨床效益數據。",
+   "pico": {
+    "P": "所選癌症情境，包含 CRC、胃癌及 MASLD-HCC；未報病人總數或納入研究篇數。",
+    "I": "微生物群相關代謝物及其分子調控網絡，包括 SCFAs、Trp 衍生物、次級膽酸及 TMAO。",
+    "C": "無單一臨床對照組；概念性比較不同癌症、組織、細胞、劑量及治療情境。",
+    "O": "未指定主要或次要臨床 outcome；討論抗腫瘤免疫、免疫抑制、腫瘤細胞適應及治療轉譯限制。"
+   },
+   "effects": [],
+   "key_numbers": [
+    "病人總數與納入研究篇數：摘要均未報告",
+    "兩組絕對事件數或發生率：未提供",
+    "臨床效應量、信賴區間與 p 值：未提供"
+   ],
+   "cautions": [
+    "機轉與免疫變化不能直接等同復發或存活獲益。",
+    "代謝物效應依組織與劑量而異，勿將 CRC 結果外推其他癌症。",
+    "未提供對照組絕對數據及信賴區間，無法量化臨床效益。"
+   ],
+   "unassessable": [
+    "文獻搜尋策略、納入排除條件及搜尋完整性",
+    "納入研究的設計、樣本數與偏誤風險",
+    "個別機轉主張來自細胞、動物或人體研究的比例",
+    "所引用臨床試驗的隨機化、分派隱蔽、盲法、ITT、失訪率與註冊情形",
+    "人體有效劑量、藥物動力學、安全性及長期臨床結果",
+    "資金來源與利益衝突"
+   ],
+   "context_verdict": "延伸前作",
+   "context": "相較前述胃腸道癌症代謝物與 Trp–AhR 軸綜述，本篇將焦點擴大至跨癌症的共同調控模組，並提出以進入途徑、感測器、細胞狀態與代謝去向拆解作用差異的框架。兩者皆屬機轉性整理；本篇補充情境依賴性的解釋，但未補上足以支持臨床介入的效益數據。",
+   "summary_provider": "openai",
+   "summary_model": "gpt-6.1-sol",
+   "summary_usage": {
+    "input_tokens": 3381,
+    "input_tokens_details": {
+     "cache_write_tokens": 3378,
+     "cache_write_tokens_details": {
+      "ttl_12h_tokens": 0,
+      "ttl_30m_tokens": 3378
+     },
+     "cached_tokens": 0
+    },
+    "output_tokens": 1870,
+    "output_tokens_details": {
+     "reasoning_tokens": 167
+    },
+    "total_tokens": 5251
+   },
+   "added_at": "2026-12-03T01:19:26+08:00"
+  }
+ ]
+}
