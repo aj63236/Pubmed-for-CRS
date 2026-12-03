@@ -1,0 +1,283 @@
+{
+ "batch_id": null,
+ "date": "2026-12-04",
+ "submitted_at": "2026-12-04T05:24:17+08:00",
+ "provider": "openai",
+ "model": "gpt-6.1-sol",
+ "papers": [
+  {
+   "pmid": "43127081",
+   "title": "Application of generative artificial intelligence in clinical teaching of colorectal surgery: an exploratory cluster-randomized controlled study",
+   "journal": "Int J Colorectal Dis",
+   "journal_full": "International journal of colorectal disease",
+   "issn": "1432-1262",
+   "issn_linking": "0179-1958",
+   "impact_factor": 2.9,
+   "if_year": "2026",
+   "year": "2026",
+   "month": "Sep",
+   "doi": "10.3389/frai.2026.1815315",
+   "ptype": "Randomized Controlled Trial",
+   "ptype_list": [
+    "Randomized Controlled Trial"
+   ],
+   "authors": "Liu Z, Wang M, Xu H, Hu S",
+   "abstract": "PURPOSE: To evaluate a faculty-supervised, ChatGPT-supported blended teaching model during a 4-week colorectal surgery internship.\nMETHODS: Thirty interns in four pre-existing internship groups participated between June and September 2025. An online draw assigned two groups (15 students) to conventional teaching and two (15 students) to ChatGPT-supported blended teaching. The primary educational outcome was the overall course score: 50% final theoretical examination and 50% practical examination. The practical score comprised 20% laparoscopic procedural assessment, 40% suturing, and 40% case analysis. The main analysis compared the 30 students by allocated teaching arm. A cluster-level analysis was performed as a sensitivity analysis.\nRESULTS: Mean overall scores were 76.77 (SD 3.80) in the control arm and 86.85 (SD 2.78) in the ChatGPT-supported arm. The student-level mean difference was 10.08 points (95% CI 7.58 to 12.58; P < 0.001). Holm-adjusted P values for the seven secondary outcomes ranged from < 0.001 to 0.003. In the cluster-level sensitivity analysis, the mean difference was 10.13 points (95% CI -0.19 to 20.45; exact P = 0.333).\nCONCLUSION: The ChatGPT-supported arm had higher short-term educational scores in the student-level analysis. Because allocation occurred in only four internship groups, the precision of this analysis may be overstated and the findings remain exploratory.",
+   "watched": [],
+   "related": []
+  },
+  {
+   "pmid": "43127520",
+   "title": "Methyltransferase-like 3: structure, biological function and role in tumor immune escape and treatment",
+   "journal": "J Transl Med",
+   "journal_full": "Journal of translational medicine",
+   "issn": "1479-5876",
+   "issn_linking": "1479-5876",
+   "impact_factor": 9.7,
+   "if_year": "2026",
+   "year": "2026",
+   "month": "Sep",
+   "doi": "10.1016/j.phrs.2025.107666",
+   "ptype": "Review",
+   "ptype_list": [
+    "Review"
+   ],
+   "authors": "Liu G, Zhu Y, Zhang J, Wu J, Liao M, Zhao J",
+   "abstract": "Tumor immune escape (TIE) is a critical factor in tumorigenesis. As the most prevalent RNA modification in eukaryotes, N6-methyladenosine (m6A) is dynamically regulated and participates in the remodeling the tumor immune microenvironment. Methyltransferase-like 3 (METTL3), the core catalytic subunit of the m6A methyltransferase complex, exerts pivotal regulatory functions in this process. Accumulating evidence indicates that METTL3 modulates gene expression at the post-transcriptional level, contributing to TIE and significantly influencing the efficacy of tumor immunotherapy. In malignancies such as acute myelogenous leukemia, pancreatic cancer, and colorectal cancer, METTL3 drives both intrinsic metabolic reprogramming in tumor cells and functional phenotypic remodeling of tumor-infiltrating immune cells, thereby reshaping anti-tumor immune responses through dual pathways. However, the complete molecular network underlying METTL3-mediated TIE remains to be systematically elucidated. This review summarizes the molecular structure, biological functions, regulatory mechanisms of expression, and molecular regulatory networks of METTL3. It comprehensively elaborates on its mechanisms of action in TIE, focusing on tumor cell metabolic reprogramming and immune cell functional regulation, and analyzes its clinical expression profiles and therapeutic relevance. Furthermore, we discuss key unresolved scientific questions in this field, aiming to facilitate an in-depth understanding of the specific mechanisms of METTL3 in tumorigenesis and to promote its clinical translational applications. In conclusion, as a critical molecular hub bridging intrinsic tumor cell properties and microenvironmental immune responses, METTL3 represents a highly promising anti-tumor therapeutic target. Nevertheless, translating precise targeting strategies into tangible clinical benefits depends on further refined dissection of the regulatory network within the TIE and the development of highly specific targeted agents.",
+   "watched": [],
+   "related": [
+    {
+     "pmid": "42352951",
+     "date": "2026-06-26",
+     "title_zh": "大腸直腸癌中的N7-甲基鳥苷（m7G）修飾：分子機轉與臨床意涵",
+     "score": 2,
+     "one_liner": "本文綜述m7G RNA修飾（METTL1/WDR4、eIF4E等）在大腸直腸癌致病、進展、預後與治療中的分子機轉，屬純機轉整理無臨床數據。",
+     "sim": 0.197
+    },
+    {
+     "pmid": "42656730",
+     "date": "2026-08-28",
+     "title_zh": "大腸直腸癌中 m6A 修飾與代謝重編程的交互作用：從免疫微環境到臨床應用",
+     "score": 2,
+     "one_liner": "本文為綜述，整理 m6A 修飾如何透過代謝重編程調控 CRC 腫瘤微環境與免疫抑制，無臨床數據。",
+     "sim": 0.189
+    },
+    {
+     "pmid": "42656730",
+     "date": "2026-08-29",
+     "title_zh": "大腸直腸癌中m6A修飾與代謝重編程的相互作用：從免疫微環境到臨床應用",
+     "score": 2,
+     "one_liner": "本文綜述m6A修飾如何透過調控代謝重編程與腫瘤微環境促進CRC進展，屬機轉性整理，無量化臨床數據。",
+     "sim": 0.189
+    }
+   ]
+  },
+  {
+   "pmid": "43129512",
+   "title": "Gut microbiota-derived indole metabolites shape immune responses in inflammatory diseases",
+   "journal": "Front Immunol",
+   "journal_full": "Frontiers in immunology",
+   "issn": "1664-3224",
+   "issn_linking": "1664-3224",
+   "impact_factor": 7.0,
+   "if_year": "2026",
+   "year": "2026",
+   "month": "",
+   "doi": "10.3389/fimmu.2026.2002459",
+   "ptype": "Review",
+   "ptype_list": [
+    "Review"
+   ],
+   "authors": "Jing Y, Zhao J, Cao J, Qiu M, Pei L, Liu H",
+   "abstract": "Gut microbiota-derived indole metabolites are endogenous signaling molecules that shape host immunity and inflammatory responses. Altered indole metabolism has been associated with inflammatory bowel disease, rheumatoid arthritis, neuroinflammatory disorders, and pulmonary inflammation, as well as with metabolic and neurodegenerative conditions. Their effects are context dependent: indole-3-propionic acid, indole-3-lactic acid, and indole-3-carboxaldehyde generally support immune tolerance, epithelial barrier integrity, antioxidant defenses, and neuroprotection in preclinical models, whereas indole-3-acetic acid can aggravate local lung injury during bacterial pneumonia while limiting pathogen dissemination. This review summarizes the microbial biosynthesis and physiological functions of indole metabolites and examines receptor- and redox-responsive pathways involving the aryl hydrocarbon receptor, pregnane X receptor, and nuclear factor erythroid 2-related factor 2. We also assess clinical association studies, candidate biomarker applications, and dietary, microbial, and pharmacological interventions. Most therapeutic evidence remains preclinical; therefore, prospective cohorts and controlled human trials are needed to establish causality, dosing, efficacy, and long-term safety.",
+   "watched": [],
+   "related": [
+    {
+     "pmid": "42681875",
+     "date": "2026-09-03",
+     "title_zh": "腸道菌群衍生色胺酸代謝物透過調控AhR訊號傳導以修復發炎性腸道疾病之上皮屏障完整性",
+     "score": 1,
+     "one_liner": "本綜述整理腸道菌群色胺酸代謝物透過AhR訊號路徑修復IBD上皮屏障之機轉，尚無人體介入性試驗數據。",
+     "sim": 0.314
+    },
+    {
+     "pmid": "42735913",
+     "date": "2026-09-16",
+     "title_zh": "大腸直腸癌中的色胺酸代謝：從機轉洞見到新型治療策略",
+     "score": 2,
+     "one_liner": "本綜述整理色胺酸代謝三路徑（犬尿胺酸、血清素、吲哚）在CRC致病機轉中的角色，尚無臨床試驗數據。",
+     "sim": 0.231
+    },
+    {
+     "pmid": "42735913",
+     "date": "2026-09-17",
+     "title_zh": "大腸直腸癌中的色胺酸代謝：從機轉洞見到新穎治療策略",
+     "score": 2,
+     "one_liner": "本綜述整理色胺酸代謝三路徑（犬尿氨酸、血清素、菌群indole）於CRC致病及治療潛力，屬機轉性文獻整理，無臨床試驗數據。",
+     "sim": 0.231
+    }
+   ]
+  },
+  {
+   "pmid": "43127150",
+   "title": "Robotic natural orifice specimen extraction (NOSE) for colorectal cancer: patient selection, operative techniques, safety concerns, and implementation barriers",
+   "journal": "J Robot Surg",
+   "journal_full": "Journal of robotic surgery",
+   "issn": "1863-2491",
+   "issn_linking": "1863-2483",
+   "impact_factor": 4.2,
+   "if_year": "2026",
+   "year": "2026",
+   "month": "Dec",
+   "doi": "10.1016/j.sopen.2022.08.001",
+   "ptype": "Review",
+   "ptype_list": [
+    "Review"
+   ],
+   "authors": "Wang Y, Fu T, Wang X, Zhang Y, Xu X, Liu X",
+   "abstract": "Robotic natural orifice specimen extraction (NOSE) removes colorectal cancer specimens through the rectum or vagina without an abdominal extraction incision while preserving standard oncologic principles. This is a narrative review of patient selection, operative technique, perioperative and oncologic safety, and implementation barriers, drawing on retrospective cohorts, randomized trials, and meta-analyses of both robotic and laparoscopic NOSE. In carefully selected patients, same-platform robotic comparisons and pooled analyses associate robotic NOSE with fewer wound-related complications, less pain, and faster gastrointestinal recovery, without a detectable increase in short-term complications; however, cross-platform studies cannot isolate the effect of the extraction route, and transanal and transvaginal extraction carry different risks. Long-term oncologic and functional data are sparse, and the available survival estimates have wide confidence intervals; they show no short-term signal of inferiority but do not establish equivalence. Broader adoption requires adequately powered multicenter randomized trials, structured training, and formal cost-effectiveness evaluation.",
+   "watched": [],
+   "related": [
+    {
+     "pmid": "42972089",
+     "date": "2026-11-04",
+     "title_zh": "大腸直腸癌經肛門自然孔道取標本後的肛門直腸功能：系統性回顧與統合分析",
+     "score": 6,
+     "one_liner": "在1362名大腸直腸癌病人中，比較經肛門NOSE與TASE，Wexner平均差0.17分，未達顯著。",
+     "sim": 0.287
+    },
+    {
+     "pmid": "42972089",
+     "date": "2026-11-05",
+     "title_zh": "大腸直腸癌經肛門自然孔道取標本後的肛門直腸功能：系統性回顧與統合分析",
+     "score": 6,
+     "one_liner": "在1362名大腸直腸癌病人中，比較經肛門NOSE與TASE，Wexner平均差0.17分，未達顯著。",
+     "sim": 0.287
+    },
+    {
+     "pmid": "42888568",
+     "date": "2026-10-18",
+     "title_zh": "大腸直腸癌經自然孔道取標本手術與傳統小切口輔助取標本之結果比較：單中心回溯性研究",
+     "score": 5,
+     "one_liner": "126名大腸直腸癌病人中，NOSES對比小切口取標本，首日疼痛較低（3.2 vs 4.5分）。",
+     "sim": 0.245
+    }
+   ]
+  },
+  {
+   "pmid": "43123171",
+   "title": "FIT for purpose: Optimising colonoscopy referrals in screening, symptomatic patients and iron-deficiency anaemia",
+   "journal": "Sci Prog",
+   "journal_full": "Science progress",
+   "issn": "2047-7163",
+   "issn_linking": "0036-8504",
+   "impact_factor": 2.6,
+   "if_year": "2026",
+   "year": "2026",
+   "month": "",
+   "doi": "10.1177/00368504261502052",
+   "ptype": "Review",
+   "ptype_list": [
+    "Review"
+   ],
+   "authors": "Lim M, Bhandari D, Bhandari P, Longcroft-Wheaton G",
+   "abstract": "Colorectal cancer (CRC) remains the fourth most common malignancy in the UK, and the second leading cause of cancer related death worldwide with survival strongly dependent on stage at diagnosis. The faecal immunochemical test (FIT) offers a non-invasive, quantitative alternative for colorectal cancer screening and risk stratification, allowing colonoscopy to be targeted more effectively. This narrative review examined the international evidence on FIT use in population-based screening, symptomatic patients, and iron-deficiency anaemia. Data from national programmes, randomised trials, and meta-analyses were examined to evaluate diagnostic accuracy, resource implications, and evolving clinical applications. FIT-based screening programmes demonstrate high sensitivity for CRC, outperforming guaiac-based faecal occult blood testing. Threshold selection critically influences positivity rates and colonoscopy demand, with lower cut-offs improving sensitivity at the expense of specificity. In symptomatic populations, FIT ≥ 10 µg Hb/g achieves sensitivity of approximately 87-89% and negative predictive value exceeding 99%, supporting its role in triage and prioritisation. While there is evidence to suggest FIT may also help identify low risk subgroups within higher-risk populations such as iron-deficiency anaemia, the data remains limited. Internationally, FIT integration varies according to healthcare resources, screening strategies and colonoscopy capacity: annual to biennial organised programmes in Europe and Asia contrast with opportunistic, multi-option models in the United States. In conclusion, FIT is now central to CRC screening and diagnostic pathways and is seen as an acceptable and cost-effective test. Optimal implementation requires careful threshold selection, sustained participation, and integration with clinical risk factors. Future research should move beyond a single threshold approach, refining FIT based risk models and defining how FIT can be integrated into higher-risk populations such as patients with iron-deficiency anaemia.",
+   "watched": [],
+   "related": [
+    {
+     "pmid": "42470136",
+     "date": "2026-07-20",
+     "title_zh": "在FIT陽性閾值提供大腸鏡檢查之效果：高齡族群之迴歸不連續分析",
+     "score": 6,
+     "one_liner": "在FIT邊界值(80-120 ng/ml)之71-75歲2773名受試者中，比較大腸鏡轉診與否，10年CRC發生率降45.5%（12.1→6.6/千人年）。",
+     "sim": 0.237
+    },
+    {
+     "pmid": "42762153",
+     "date": "2026-09-21",
+     "title_zh": "使用糞便與血液檢測進行非侵入性大腸直腸癌篩檢：證據、可行性與公平性考量",
+     "score": 3,
+     "one_liner": "本綜述比較FIT、分子糞便檢測（mt-sDNA/RNA-FIT）與血液檢測於CRC篩檢之敏感度、特異度與可行性取捨，未提供具體數據。",
+     "sim": 0.192
+    },
+    {
+     "pmid": "42555038",
+     "date": "2026-08-06",
+     "title_zh": "組織化糞便免疫化學檢測（FIT）篩檢計畫實施後之大腸直腸癌死亡率",
+     "score": 5,
+     "one_liner": "在西班牙巴斯克地區約220萬人口（2004-2024）中，比較FIT篩檢實施前後CRC死亡率，50-69歲族群死亡率下降50.1%（39.7→19.8/10萬）。",
+     "sim": 0.191
+    }
+   ]
+  },
+  {
+   "pmid": "43123318",
+   "title": "Postbiotics and microbiota-derived metabolites as future anti-inflammatory drugs: from plant molecules to microbial effectors",
+   "journal": "Arch Microbiol",
+   "journal_full": "Archives of microbiology",
+   "issn": "1432-072X",
+   "issn_linking": "0302-8933",
+   "impact_factor": null,
+   "if_year": "2026",
+   "year": "2026",
+   "month": "Dec",
+   "doi": "10.3390/nu12082189",
+   "ptype": "Review",
+   "ptype_list": [
+    "Review"
+   ],
+   "authors": "Chaitanya M, Dhiman K, Patel M, Rani P, Kirbag S, Sengupta P",
+   "abstract": "Chronic inflammation accounts for a large share of the global disease burden, yet corticosteroids, conventional immunosuppressants and biologics all carry infection risk, immunogenicity or loss of response. Live probiotics are contraindicated in the immunocompromised, critically ill and preterm patients in whom probiotic-attributable bacteraemia has been documented. Postbiotics - preparations of inanimate microorganisms and/or their components - may retain much of the molecular machinery involved in host signalling while removing the viable organism, although the degree of retained activity depends on the preparation and the inactivation method. This review makes the pharmacological case for developing postbiotics as anti-inflammatory drugs rather than nutraceuticals. It adopts an explicit and pragmatic extension of scope: purified microbiota-derived metabolites, which do not strictly meet the 2021 ISAPP consensus definition when administered without microbial biomass or cell components, are treated throughout as a separate, clearly labelled category of postbiotic-like effectors rather than as postbiotics. Three arguments are advanced. First, no advantage of viability has been demonstrated: a meta-analysis of 43 experimental inflammatory bowel disease studies detected no difference between heat-killed and live probiotics, but it tested for difference rather than equivalence, pre-specified no non-inferiority margin, and leaves confidence intervals compatible with modest differences; equivalence therefore remains unproven. Second, the class engages defined molecular targets - Toll-like receptor 2, NF-κB, the NLRP3 inflammasome, the aryl hydrocarbon receptor, Nrf2, free fatty acid receptor 2 and histone deacetylases - several of which already support small-molecule programmes. Third, many of the most tractable effectors are microbial biotransformation products of plant secondary metabolites, including urolithins, equol, indoles and deconjugated ginsenosides. Sixty-three tabulated entries drawn from 52 primary studies are graded for direction of effect and for level of mechanistic confirmation, and the randomised evidence is appraised including its null trials. Safety data are short-term and do not cover immunocompromised populations or multi-year dosing. Two gaps are decisive: exposure data reconciling in vitro mechanisms with achievable human concentrations, and the pharmacological discipline of defined dose units, characterised preparations and fit-for-purpose trial designs.",
+   "watched": [],
+   "related": []
+  },
+  {
+   "pmid": "43127126",
+   "title": "The Glycolysis-NETosis Feedback Loop: A Metabolic-Immune Axis in Inflammatory Bowel Disease",
+   "journal": "Inflammation",
+   "journal_full": "Inflammation",
+   "issn": "1573-2576",
+   "issn_linking": "0360-3997",
+   "impact_factor": null,
+   "if_year": "2026",
+   "year": "2026",
+   "month": "Sep",
+   "doi": "10.1097/MOG.0000000000000847",
+   "ptype": "Review",
+   "ptype_list": [
+    "Review"
+   ],
+   "authors": "Zhou S, Wu X, Yang Y",
+   "abstract": "Inflammatory bowel disease (IBD), encompassing Crohn's disease and ulcerative colitis, is a chronic relapsing inflammatory condition of the gastrointestinal tract with rising global incidence. Neutrophils, as first-line responders to intestinal inflammation, release neutrophil extracellular traps (NETs) that trap pathogens but also perpetuate tissue damage. Emerging evidence reveals that NETosis is intimately linked to metabolic reprogramming, with glycolysis serving as a central regulator. This review comprehensively examines the bidirectional crosstalk between glycolysis and NET formation in IBD. We discuss how glycolytic flux provides ATP, NAD + , and metabolic intermediates that support the energetic and biosynthetic demands of NETosis, including the roles of key glycolytic enzymes such as hexokinase 2, PFKFB3, and PKM2. Conversely, NET components and the inflammatory microenvironment are hypothesized to enhance glycolytic reprogramming in neutrophils and adjacent intestinal cells through HIF-1alpha activation and NF-kappaB signaling, potentially establishing positive feedback loops. The clinical implications of this metabolic-immune axis are considered, including potential biomarkers, ongoing clinical trials targeting glycolysis and NETosis, and emerging therapeutic strategies. We propose that the glycolysis-NETosis feedback loop represents a critical pathogenic axis in IBD and an actionable target for therapeutic intervention, offering new avenues for patient stratification and precision medicine approaches.",
+   "watched": [],
+   "related": [
+    {
+     "pmid": "42827773",
+     "date": "2026-10-05",
+     "title_zh": "大腸直腸癌中的嗜中性球胞外誘捕網：腫瘤防禦與疾病進展的矛盾交會點",
+     "score": 2,
+     "one_liner": "本文綜述NETs在CRC發炎致癌、腫瘤生長、轉移及治療抗藥性中情境依賴的矛盾角色，無原創臨床數據。",
+     "sim": 0.172
+    },
+    {
+     "pmid": "42827773",
+     "date": "2026-10-06",
+     "title_zh": "大腸直腸癌中的嗜中性球胞外誘捕網：腫瘤防禦與疾病進展的矛盾交會點",
+     "score": 2,
+     "one_liner": "本綜述整理NETs在CRC發炎致癌、腫瘤進展、轉移及治療抗性中情境依賴的機轉角色，未提供原創臨床數據。",
+     "sim": 0.172
+    },
+    {
+     "pmid": "42836569",
+     "date": "2026-10-07",
+     "title_zh": "克隆氏症中上皮、免疫與微生物群失調的三方交互作用：機轉與轉譯策略",
+     "score": 2,
+     "one_liner": "本綜述整合上皮屏障、免疫活化與腸道微生物群失調在克隆氏症中的正回饋迴路機轉，未提供臨床數據。",
+     "sim": 0.156
+    }
+   ]
+  }
+ ],
+ "submission_id": "94580ce8999642a9a1baeb44b2166cce",
+ "state": "preparing"
+}
