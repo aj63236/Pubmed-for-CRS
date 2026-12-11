@@ -1,0 +1,222 @@
+{
+ "batch_id": null,
+ "date": "2026-12-11",
+ "submitted_at": "2026-12-11T19:27:19+08:00",
+ "provider": "openai",
+ "model": "gpt-6.1-sol",
+ "papers": [
+  {
+   "pmid": "43164779",
+   "title": "Saline-Immersion Versus Traction-Assisted Endoscopic Submucosal Dissection as Initial Strategies for Large Non-Pedunculated Colorectal Polyps: A Retrospective Multicentre Target Trial Emulation",
+   "journal": "United European Gastroenterol J",
+   "journal_full": "United European gastroenterology journal",
+   "issn": "2050-6414",
+   "issn_linking": "2050-6406",
+   "impact_factor": 6.4,
+   "if_year": "2026",
+   "year": "2026",
+   "month": "Dec",
+   "doi": "10.1055/a-2723-1869",
+   "ptype": "Multicenter Study, Comparative Study",
+   "ptype_list": [
+    "Multicenter Study",
+    "Comparative Study"
+   ],
+   "authors": "Calabrese G, Maresca R, Bonacci L, Mandarino F, Rovedatti L, Spychalski M",
+   "abstract": "INTRODUCTION: Saline-immersion/irrigation technique-assisted ESD (SITE-ESD) and traction-assisted ESD (T-ESD) are increasingly used for large non-pedunculated colorectal polyps (LNPCPs), but direct comparative evidence remains limited. We compared dissection speed and clinical outcomes between SITE-ESD and T-ESD using a multicentre target trial emulation.\nMETHODS: We conducted a multicentre retrospective target trial emulation including consecutive colorectal LNPCPs treated by ESD between January 2023 and February 2026 at expert centres with established experience in both techniques. Patients were classified according to the initial strategy at time zero. The primary outcome was dissection speed, analysed as the weighted average treatment effect using inverse probability of treatment weighting with truncated weights. Secondary efficacy and safety outcomes were assessed in the intention-to-treat (ITT) population and non-switcher sensitivity (NS) analysis.\nRESULTS: Among 1230 screened patients, 300 were included: 202 assigned to SITE-ESD and 98 to T-ESD. After weighting, the covariate balance was adequate. In the weighted ITT analysis, dissection speed did not differ significantly between SITE-ESD and T-ESD (21.50 vs. 20.24 mm2/min; mean difference +1.26 mm2/min, 95% CI -1.53 to 4.06; p = 0.376). R0 resection and oncological curative resection were also comparable. Intraprocedural bleeding was less frequent with SITE-ESD (1.9% vs. 6.5%; p = 0.047), whereas switching was more frequent after an initial SITE-ESD strategy (33.7% vs. 5.1%; p < 0.001). NS findings were broadly consistent.\nCONCLUSIONS: In this multicentre target trial emulation, initial SITE-ESD and T-ESD achieved comparable dissection speed and efficacy for LNPCPs. SITE-ESD may reduce clinically relevant intraprocedural bleeding but more frequently requires step-up traction, supporting its role as a flexible initial platform.",
+   "watched": [],
+   "related": [
+    {
+     "pmid": "42642167",
+     "date": "2026-08-27",
+     "title_zh": "大型無蒂型大腸直腸息肉之內視鏡治療：黏膜切除、黏膜下切除、熱刀與冷刀技術",
+     "score": 5,
+     "one_liner": "本綜述整理大型無蒂大腸息肉的內視鏡切除技術（EMR/ESD/熱刀/冷刀），強調正確評估可減少不必要外科轉介。",
+     "sim": 0.166
+    },
+    {
+     "pmid": "42609137",
+     "date": "2026-08-19",
+     "title_zh": "內視鏡黏膜下剝離術（ESD）治療發炎性腸道疾病（IBD）相關大腸直腸腫瘤之療效、安全性與預後：亞洲與西方族群比較之系統性回顧與統合分析",
+     "score": 5,
+     "one_liner": "在565名IBD相關大腸直腸腫瘤病患（732病灶、20篇研究）中，統合分析ESD治療結果，發現治癒性切除率83.9%、13.3%需追加手術。",
+     "sim": 0.159
+    },
+    {
+     "pmid": "42609137",
+     "date": "2026-08-20",
+     "title_zh": "內視鏡黏膜下剝離術（ESD）治療發炎性腸道疾病相關大腸直腸腫瘤之療效、安全性與預後：亞洲與西方結果比較之系統性回顧與統合分析",
+     "score": 5,
+     "one_liner": "在565名IBD患者、732處病灶接受ESD的統合分析中，根治性切除率83.9%，追加手術需求13.3%，局部復發5.3%，亞洲與西方無差異。",
+     "sim": 0.159
+    }
+   ]
+  },
+  {
+   "pmid": "43158968",
+   "title": "Major Postoperative Morbidity After Short-Course Versus Long-Course Radiotherapy-Based Total Neoadjuvant Therapy for Locally Advanced Rectal Cancer: A Retrospective Propensity Score-Weighted Cohort Study",
+   "journal": "J Gastrointest Cancer",
+   "journal_full": "Journal of gastrointestinal cancer",
+   "issn": "1941-6636",
+   "issn_linking": "",
+   "impact_factor": 2.2,
+   "if_year": "2026",
+   "year": "2026",
+   "month": "Dec",
+   "doi": "10.1371/journal.pmed.0040296",
+   "ptype": "Comparative Study",
+   "ptype_list": [
+    "Comparative Study"
+   ],
+   "authors": "Aguilar-Romero J, Vela-Sarmiento I, Lino-Silva L, Aguilar-Romero E, Melchor-Ruan J, Aguilar-Frasco J",
+   "abstract": "PURPOSE: To compare major postoperative morbidity after short-course radiotherapy (SCRT)-based versus long-course chemoradiotherapy (LCRT)-based total neoadjuvant therapy (TNT) for locally advanced rectal cancer.\nMETHODS: We performed a retrospective cohort study at a national tertiary cancer center between 2020 and 2025. The primary endpoint was Clavien-Dindo grade ≥III morbidity within 30 days after surgery. Stabilized inverse probability of treatment weighting (IPTW) used prespecified pretreatment characteristics, including categorical tumor location and baseline comorbidity.\nRESULTS: The final cohort comprised 191 patients: 134 received SCRT-based TNT and 57 received LCRT-based TNT. Major morbidity occurred in 27/134 (20.1%) and 6/57 (10.5%), respectively. After IPTW, weighted risks were 20.4% and 11.0% (risk difference 9.4 percentage points, bootstrap 95% CI -2.9 to 20.2; risk ratio 1.86, bootstrap 95% CI 0.86-6.31; OR 2.08, robust 95% CI 0.80-5.38; p=0.133).\nCONCLUSIONS: No statistically significant association between TNT strategy and 30-day major postoperative morbidity was detected after adjustment for measured pretreatment characteristics. Estimates remained imprecise and do not establish equivalence or exclude clinically relevant differences between strategies.",
+   "watched": [],
+   "related": [
+    {
+     "pmid": "42955209",
+     "date": "2026-10-30",
+     "title_zh": "短程放射治療單獨使用或合併鞏固化療，相較於傳統長程同步化放療治療局部進展期直腸癌的療效與安全性：隨機對照試驗統合分析",
+     "score": 7,
+     "one_liner": "在3061名LARC病人的統合分析中，SCRT-TNT較標準LCCRT提高pCR（RR1.56）。",
+     "sim": 0.281
+    },
+    {
+     "pmid": "42955209",
+     "date": "2026-10-31",
+     "title_zh": "短程放射治療單獨使用或合併鞏固化療，相較於傳統長程同步化放療治療局部進展期直腸癌的療效與安全性：隨機對照試驗統合分析",
+     "score": 7,
+     "one_liner": "在3061名LARC病人的統合分析中，SCRT-TNT較標準LCCRT提高pCR（RR1.56）。",
+     "sim": 0.281
+    },
+    {
+     "pmid": "42506362",
+     "date": "2026-07-28",
+     "title_zh": "全直腸新輔助治療（TNT）與長療程放化療（LCRT）於局部進行性直腸癌之比較：真實世界腫瘤反應與臨床結局",
+     "score": 3,
+     "one_liner": "在110名LARC病人中，比較TNT與LCRT，pCR（18.5% vs 9.7%）與cCR（15.6% vs 6.4%）均無統計顯著差異（p=0.301、0.151）。",
+     "sim": 0.267
+    }
+   ]
+  },
+  {
+   "pmid": "43155361",
+   "title": "Integrating proteomics and metabolomics for diagnostic classification along the colitis-colorectal cancer continuum",
+   "journal": "Mol Biomed",
+   "journal_full": "Molecular biomedicine",
+   "issn": "2662-8651",
+   "issn_linking": "2662-8651",
+   "impact_factor": 13.0,
+   "if_year": "2026",
+   "year": "2026",
+   "month": "Dec",
+   "doi": "10.1021/ac051632c",
+   "ptype": "Journal Article",
+   "ptype_list": [],
+   "authors": "Zhou B, Lu L, Li S, Liu J, Pan J, Sun Q",
+   "abstract": "Accurate differentiation of colorectal cancer (CRC) from healthy controls (HC) and ulcerative colitis (UC) patients remains challenging. To develop and validate a model for early CRC detection and for distinguishing UC from CRC, we carried out a cross-sectional study (2023-2025) included 544 participants: 71 HC, 65 UC, and 71 CRC (discovery cohort), with two validation cohorts comprising 30 HC, 34 UC, and 37 CRC (validation cohort 1), and 85 HC, 74 UC, and 77 CRC (validation cohort 2). Serum samples underwent high-throughput proteomics and metabolomics to identify graded changes during HC-UC-CRC progression. Analysis revealed progressively upregulated proteins, including colony-stimulating factor 1 (CSF1), and downregulated lipid-transport proteins such as apolipoprotein A-IV (APOA4) and apolipoprotein C-III (APOC3). Metabolomic data showed reduced lipid metabolism products, particularly lysophosphatidic acids (LysoPA). The differential proteins and metabolites exhibited integrative associations and co-contributions to the development of CRC. The biomarker model achieved high accuracy (AUC = 0.992 for HC vs. CRC, AUC = 0.937 for UC vs. CRC, AUC = 0.860 for HC vs. UC) in the discovery cohort and was validated in independent cohorts. This study provides a serum signature of the HC-UC-CRC inflammatory-metabolic continuum and constructs a promising tool for CRC detection and differential diagnosis along this continuum.",
+   "watched": [],
+   "related": [
+    {
+     "pmid": "42365416",
+     "date": "2026-06-28",
+     "title_zh": "整合血漿代謝組學與蛋白質組學分析揭示大腸直腸癌濕熱瘀毒證的生物學特徵",
+     "score": 2,
+     "one_liner": "在40名CRC濕熱瘀毒證、40名CRC非此證及40名健康人中，整合蛋白質/代謝組學建立診斷模型，準確率93.33%、敏感度80%、特異度100%。",
+     "sim": 0.196
+    }
+   ]
+  },
+  {
+   "pmid": "43159085",
+   "title": "Symptoms and Presentation of Early- and Late-Onset Colorectal Cancer Using AI-Based Data Extraction",
+   "journal": "JAMA Netw Open",
+   "journal_full": "JAMA network open",
+   "issn": "2574-3805",
+   "issn_linking": "2574-3805",
+   "impact_factor": 11.7,
+   "if_year": "2026",
+   "year": "2026",
+   "month": "Dec",
+   "doi": "10.1016/j.cgh.2023.11.040",
+   "ptype": "Journal Article",
+   "ptype_list": [],
+   "authors": "Correa Cautino S, Osterlund E, Yousef M, Martin-Cullell B, Payapwattanawong S, Agrawal N",
+   "abstract": "IMPORTANCE: Colorectal cancer (CRC) incidence is rising among younger adults, yet mode of presentation and symptom profiles across age groups remain incompletely characterized despite their importance for early detection and outcomes. Large language models (LLMs) may automate medical record review and enable large-scale data analysis.\nOBJECTIVE: To characterize mode of presentation and symptoms at CRC diagnosis across age groups; temporal trends over 35 years; and screening detection before and after the 2021 US Preventive Services Task Force (USPSTF) guideline update, which lowered the screening age to 45 years.\nDESIGN, SETTING, AND PARTICIPANTS: This retrospective cohort study examined health records of patients diagnosed with CRC between January 1, 1990, and April 18, 2025, at a single US cancer center.\nEXPOSURE: Age at diagnosis categorized as early-onset CRC (EOCRC) (aged <50 years) vs late-onset CRC (LOCRC) (aged ≥50 years), with secondary analyses using stratified age groups.\nMAIN OUTCOMES AND MEASURES: Mode of presentation (symptomatic, emergency, screening, incidental, not documented) and symptoms classified using an LLM validated against manual medical record review.\nRESULTS: Of 41 152 patients included (median [range] age, 57 [6-98] years, 57.2% male), 11 806 patients (28.7%) had EOCRC and 29 346 (71.3%) had LOCRC at diagnosis, and 30 353 (73.8%) had a documented mode of presentation. Classification by LLM required 29.8 hours compared with an estimated 638 hours for manual abstraction. Symptomatic presentation predominated in both groups but was more frequent in EOCRC (odds ratio [OR], 1.36 [95% CI, 1.29-1.44]; P < .001). Early-onset CRC had higher odds of symptomatic or emergency presentation compared with LOCRC (OR, 3.16 [95% CI, 2.86-3.48]; P < .001), largely reflecting less frequent screening detection (OR, 0.24 [95% CI, 0.21-0.27]; P < .001). Emergency and screening presentations had the shortest and longest overall survival across age and stage subgroups. Abdominal or rectal pain (OR, 1.49 [95% CI, 1.41-1.57]; P < .001) and bleeding-related symptoms (OR, 1.25 [95% CI, 1.19-1.32]; P < .001) were more prevalent in EOCRC. Screening detection among patients aged 45 to 49 years increased sharply after the 2021 USPSTF guideline update from 107 of 3029 (3.5%) to 69 of 420 (16.4%) (P < .001), reaching the older population within 4 years (48 of 271 [17.7%] vs 232 of 1385 [16.8%]; P = .66).\nCONCLUSIONS AND RELEVANCE: This cohort study found that CRC predominantly presented through symptoms or emergencies. Patients with EOCRC had distinct symptom profiles, warranting increased awareness. Screening uptake among patients aged 45 to 49 years after the 2021 USPSTF guideline update was associated with a shift in mode of presentation. These findings highlight LLMs' utility for large-scale clinical research.",
+   "watched": [],
+   "related": [
+    {
+     "pmid": "42962162",
+     "date": "2026-10-31",
+     "title_zh": "早發型大腸直腸癌患者症狀與共病的網絡分析：與晚發型大腸直腸癌比較",
+     "score": 5,
+     "one_liner": "在985名大腸直腸癌患者中，比較早發與晚發組，發現早發組症狀共病網絡較複雜，兩組皆以疲倦為核心。",
+     "sim": 0.263
+    },
+    {
+     "pmid": "42962162",
+     "date": "2026-11-01",
+     "title_zh": "早發型大腸直腸癌患者症狀與共病的網絡分析：與晚發型大腸直腸癌比較",
+     "score": 5,
+     "one_liner": "在985名大腸直腸癌患者中，比較早發與晚發組，發現早發組症狀共病網絡較複雜，兩組皆以疲倦為核心。",
+     "sim": 0.263
+    },
+    {
+     "pmid": "42690310",
+     "date": "2026-09-04",
+     "title_zh": "早發型與晚發型大腸直腸癌的臨床病理特徵與預後因子：越南湄公河三角洲之分期分層回溯性手術世代研究",
+     "score": 4,
+     "one_liner": "486名越南I-III期CRC病人中，EOCRC與LOCRC整體存活無差異，術後併發症才是OS獨立因子(HR 8.28)。",
+     "sim": 0.204
+    }
+   ]
+  },
+  {
+   "pmid": "43161861",
+   "title": "Catalytic nanozymes for ulcerative colitis: harnessing immune-redox crosstalk for mucosal healing and disease remission",
+   "journal": "J Nanobiotechnology",
+   "journal_full": "Journal of nanobiotechnology",
+   "issn": "1477-3155",
+   "issn_linking": "1477-3155",
+   "impact_factor": null,
+   "if_year": "2026",
+   "year": "2026",
+   "month": "Sep",
+   "doi": "10.1021/acsnano.3c04378",
+   "ptype": "Review",
+   "ptype_list": [
+    "Review"
+   ],
+   "authors": "Liu D, Li Y, Li Y, Yang L, Khan M, Zhang K",
+   "abstract": "Ulcerative colitis (UC) is a chronic inflammatory bowel disease (IBD) characterized by disruption of the epithelial barrier, immune dysregulation, oxidative stress, and persistent mucosal inflammation. Although current therapies, including biologics and small-molecule agents, have improved disease management, many patients experience inadequate responses, adverse effects, and disease recurrence. Growing evidence indicates that immune dysfunction and redox imbalance form an interconnected pathogenic network that drives disease progression, highlighting the need for therapies that can simultaneously target both processes. Nanozymes, a class of nanomaterials with intrinsic enzyme-mimetic catalytic activity, have emerged as promising therapeutic platforms for catalytic medicine. Through superoxide dismutase (SOD), catalase (CAT), peroxidase, and glutathione peroxidase (GSH-Px)-like activities, nanozymes efficiently eliminate reactive oxygen species (ROS) and reactive nitrogen species (RNS), restore redox homeostasis, and protect intestinal barrier integrity. In addition to their antioxidant functions, specific nanozyme formulations have been shown to modulate macrophage polarization, attenuate inflammatory cytokine production, regulate innate and adaptive immune responses, and promote mucosal healing in preclinical UC models. Recent advances in catalytic optimization, stimuli-responsive systems, biomimetic engineering, and colon-targeted delivery have further enhanced their therapeutic potential. This review summarizes the role of immune-redox crosstalk in UC, discusses nanozyme classifications and mechanisms of action, highlights emerging engineering strategies, and evaluates current preclinical progress and translational challenges in this field. Nanozyme-based catalytic medicine represents a promising preclinical strategy that may contribute to durable remission and restore intestinal homeostasis in experimental models of UC. However, clinical translation requires further validation of long-term efficacy and safety.",
+   "watched": [],
+   "related": [
+    {
+     "pmid": "42322270",
+     "date": "2026-06-21",
+     "title_zh": "負載Sulfasalazine與鈰離子之聚合體囊泡增強RONS清除能力與大腸黏膜修復以改善實驗性大腸炎",
+     "score": 2,
+     "one_liner": "在小鼠急性與慢性大腸炎模型中，測試SSZ/Ce-Some奈米囊泡，發現可清除RONS並改善黏膜發炎與屏障完整性。",
+     "sim": 0.239
+    },
+    {
+     "pmid": "42909261",
+     "date": "2026-10-24",
+     "title_zh": "工程化細胞外囊泡用於發炎性腸道疾病與結腸炎相關大腸直腸癌：從治療創新到臨床轉譯",
+     "score": 2,
+     "one_liner": "本文綜述工程化EV於IBD與CAC的治療策略，未報人數、直接比較或臨床效益數值。",
+     "sim": 0.214
+    },
+    {
+     "pmid": "42909261",
+     "date": "2026-10-25",
+     "title_zh": "工程化細胞外囊泡用於發炎性腸道疾病與結腸炎相關大腸直腸癌：從治療創新到臨床轉譯",
+     "score": 2,
+     "one_liner": "本文綜述工程化EV於IBD與CAC的治療策略，未報人數、直接比較或臨床效益數值。",
+     "sim": 0.214
+    }
+   ]
+  }
+ ],
+ "submission_id": "0859e44c1b93425e9461e4a78e656445",
+ "state": "preparing"
+}
