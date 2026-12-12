@@ -1,0 +1,1000 @@
+{
+ "date": "2026-12-12",
+ "generated_at": "2026-12-12T19:52:09+08:00",
+ "count": 10,
+ "papers": [
+  {
+   "pmid": "43167274",
+   "title": "Multi-ancestry genome-wide and transcriptome-wide association analyses identify new risk loci and genes for inflammatory bowel disease",
+   "journal": "Nat Commun",
+   "journal_full": "Nature communications",
+   "issn": "2041-1723",
+   "issn_linking": "2041-1723",
+   "impact_factor": null,
+   "if_year": "2026",
+   "year": "2026",
+   "month": "Nov",
+   "doi": "10.1074/mcp.M110.005397",
+   "ptype": "Meta-Analysis",
+   "ptype_list": [
+    "Meta-Analysis"
+   ],
+   "authors": "Lyu L, Li Q, Li C, Dawwas G, Chen Y, Tao R",
+   "abstract": "To advance genetic understanding of inflammatory bowel disease (IBD), we conduct multi-ancestry genome-wide association studies (GWAS) meta-analyses of 63,415 cases of Europeans and East Asians, and identified 60 previously unreported susceptibility loci. Integrating multi-ancestry transcriptome-wide association studies (TWAS), cell type-specific TWAS, alternative splicing, and alternative polyadenylation analyses using RNA-sequencing data from normal colon tissues of 707 Europeans and 364 East Asians, we identify 441 candidate risk genes, including 324 not previously implicated by GWAS or TWAS, of which 291 were further supported by colocalization or summary-data-based Mendelian randomization analyses. These genes converge on pathways central to IBD pathogenesis (e.g., immune regulation), with over half showing transcriptional dysregulation supported by single-cell and spatial omics analyses. We further identify 44 druggable genes linked to 221 approved drugs or Phase II/III clinical-stage compounds. Our findings deepen the understanding of IBD genetics and provide insights for future research relevant to precision medicine for IBD.",
+   "watched": [],
+   "related": [
+    {
+     "pmid": "42700258",
+     "date": "2026-09-07",
+     "title_zh": "常見疾病與發炎性腸道疾病之因果關聯：全疾病範圍雙向孟德爾隨機化研究",
+     "score": 2,
+     "one_liner": "利用GSMR分析104種常見疾病與IBD雙向因果關係，發現38-52個疾病相關暴露，並鑑定RGS14、CARD9為共同致病基因。",
+     "sim": 0.207
+    }
+   ],
+   "title_zh": "跨祖源全基因體與全轉錄體關聯分析鑑定發炎性腸道疾病的新風險位點與基因",
+   "abstract_zh": "為增進對發炎性腸道疾病（IBD）遺傳學的理解，我們針對63,415名歐洲與東亞祖源病例進行跨祖源全基因體關聯研究（GWAS）統合分析，鑑定出60個先前未報告的易感性位點。我們利用707名歐洲祖源及364名東亞祖源個體之正常結腸組織RNA定序資料，整合跨祖源全轉錄體關聯研究（TWAS）、細胞類型特異性TWAS、選擇性剪接及選擇性多聚腺苷酸化分析，鑑定出441個候選風險基因，其中324個先前未曾由GWAS或TWAS指出與疾病相關，而其中291個進一步獲得共定位或基於摘要資料的孟德爾隨機化分析支持。這些基因匯聚於IBD致病機轉的核心路徑（例如免疫調控），其中超過半數呈現轉錄失調，並獲得單細胞與空間體學分析支持。我們進一步鑑定出44個可作為藥物標的的基因，與221種已核准藥物或處於第II／III期臨床試驗階段的化合物相關聯。我們的發現深化了對IBD遺傳學的理解，並為未來與IBD精準醫療相關的研究提供見解。",
+   "evidence_level": "統合分析",
+   "score": 3,
+   "score_reason": "跨祖源大樣本與多體學整合具有研究價值，但摘要未提供效應量、信賴區間及對照規模，無法充分判讀關聯強度。對台灣大腸直腸外科的近期診療決策幫助有限，優先供IBD轉譯研究者閱讀。",
+   "relevance": "低度相關",
+   "relevance_why": "研究聚焦IBD遺傳機轉與候選藥物標的，未評估手術、圍手術照護或病人臨床結局。",
+   "novelty": "仍屬早期",
+   "one_liner": "在63,415名歐／東亞IBD病例中，跨祖源GWAS統合分析找出60個新易感位點，未報對照規模。",
+   "action": "目前不需改變做法；勿據此替IBD病人加做基因檢測或改藥，候選標的尚非臨床療效證據。",
+   "pico": {
+    "P": "歐洲與東亞祖源IBD病例63,415名；另使用707名歐洲祖源及364名東亞祖源個體的正常結腸組織RNA定序資料。",
+    "I": "跨祖源GWAS統合分析，整合TWAS、細胞類型特異性TWAS、選擇性剪接與多聚腺苷酸化分析。",
+    "C": "GWAS對照族群、對照人數及各項分析的具體比較設定未於摘要交代。",
+    "O": "IBD易感性位點、候選風險基因及可作為藥物標的的基因；摘要未區分主要與次要結果，未報臨床結局。"
+   },
+   "effects": [],
+   "key_numbers": [
+    "IBD病例63,415名；結腸RNA資料707名歐洲、364名東亞祖源",
+    "新位點60個；候選基因441個，其中324個為新發現",
+    "可作為藥物標的基因44個，連結221種藥物或臨床階段化合物"
+   ],
+   "cautions": [
+    "遺傳關聯與共定位支持不等於已證實致病因果或臨床預測效用。",
+    "藥物標的連結不代表該藥對IBD有效，不能據此改變治療。",
+    "未報對照規模、效應量或信賴區間，難判斷關聯強度與精確度。"
+   ],
+   "unassessable": [
+    "各祖源病例與對照人數、招募方式及IBD診斷標準",
+    "Crohn's disease與潰瘍性結腸炎的組成及分層結果",
+    "納入研究間的樣本重疊、異質性與族群結構校正",
+    "多重檢定門檻、各位點效應量與信賴區間",
+    "獨立樣本驗證及正常結腸組織供者的臨床背景",
+    "共定位及孟德爾隨機化分析的假設檢查與敏感度分析",
+    "台灣族群的可轉用性、臨床預測效能與成本效益",
+    "研究預先註冊、資金來源及利益衝突"
+   ],
+   "context_verdict": "延伸前作",
+   "context": "前作以雙向孟德爾隨機化探索常見疾病與IBD的因果關聯，並指出共同致病候選基因；本篇則以跨祖源GWAS／TWAS擴展IBD風險位點、候選基因與藥物標的圖譜。兩者在IBD遺傳機轉探索上相關，但本篇並非直接驗證前作的疾病間因果關係。摘要未列出個別基因名稱，無法確認是否再現前作的RGS14或CARD9訊號。",
+   "summary_provider": "openai",
+   "summary_model": "gpt-6.1-sol",
+   "summary_usage": {
+    "input_tokens": 2844,
+    "input_tokens_details": {
+     "cache_write_tokens": 2841,
+     "cache_write_tokens_details": {
+      "ttl_12h_tokens": 0,
+      "ttl_30m_tokens": 2841
+     },
+     "cached_tokens": 0
+    },
+    "output_tokens": 1848,
+    "output_tokens_details": {
+     "reasoning_tokens": 433
+    },
+    "total_tokens": 4692
+   },
+   "added_at": "2026-12-12T19:45:59+08:00"
+  },
+  {
+   "pmid": "43167446",
+   "title": "Oncologic impact of anastomotic leakage after curative rectal cancer resection: early vs. late leakage",
+   "journal": "Int J Colorectal Dis",
+   "journal_full": "International journal of colorectal disease",
+   "issn": "1432-1262",
+   "issn_linking": "0179-1958",
+   "impact_factor": 2.9,
+   "if_year": "2026",
+   "year": "2026",
+   "month": "Sep",
+   "doi": "10.1007/s00384-026-05237-0",
+   "ptype": "Comparative Study",
+   "ptype_list": [
+    "Comparative Study"
+   ],
+   "authors": "Kang J, Park I, Kim H, Lee C, Lee J, Kim C",
+   "abstract": "PURPOSE: To evaluate whether anastomotic leakage and its timing affect oncologic outcomes after curative rectal cancer surgery.\nMETHODS: We retrospectively analyzed patients with stage 0-III rectal adenocarcinoma undergoing curative resection with anastomosis during 2012-2020. Leakage was classified as early (EL; ≤ 30 days), late (LL; > 30 days), or no leakage (NL). Disease-free survival (DFS) and overall survival (OS) were evaluated using multivariable time-dependent Cox models with direct EL-LL comparisons. Local recurrence (LR) and distant metastasis (DM) were assessed using competing-risk methods.\nRESULTS: Among 4,338 patients, 140 developed leakages (EL, n = 71; LL, n = 69). Both EL and LL had significantly higher 5-year cumulative incidences of LR and DM than NL. In adjusted models, EL was associated with worse DFS (HR 1.64, 95% CI 1.10-2.43), whereas LL was not (HR 1.29, 95% CI 0.77-2.18). Both EL (HR 1.85, 95% CI 1.16-2.95) and LL (HR 1.99, 95% CI 1.16-3.42) were associated with worse OS. In direct adjusted comparisons using EL as the reference, LL did not differ significantly from EL for DFS (HR 0.79, 95% CI 0.41-1.51) or OS (HR 1.07, 95% CI 0.53-2.18).\nCONCLUSIONS: Anastomotic leakage was associated with adverse long-term oncologic outcomes. EL and LL showed higher cumulative incidences of LR and DM than NL. In time-dependent Cox analyses, both were associated with worse OS, whereas only EL was independently associated with worse DFS. After multivariable adjustment, DFS and OS did not differ significantly between EL and LL.",
+   "watched": [],
+   "related": [
+    {
+     "pmid": "42782000",
+     "date": "2026-09-26",
+     "title_zh": "免疫營養對大腸癌手術後感染併發症及存活之影響：一項隨機臨床試驗的長期追蹤結果",
+     "score": 5,
+     "one_liner": "在161名大腸癌手術病人中，免疫營養對5年DFS(80% vs 86%)及OS(88% vs 90%)皆無顯著影響。",
+     "sim": 0.219
+    },
+    {
+     "pmid": "42606630",
+     "date": "2026-08-18",
+     "title_zh": "機器人直腸癌切除併原位吻合之教科書式結果（Textbook Outcome）：整合功能性與中期結果的複合品質指標",
+     "score": 4,
+     "one_liner": "在115名接受機器人直腸癌切除併原位吻合的病人中，58.2%達成TO，第II-III期病人TO達成者DFS較佳（86.9% vs 61.5%）。",
+     "sim": 0.203
+    },
+    {
+     "pmid": "42678457",
+     "date": "2026-09-02",
+     "title_zh": "康多手術機器人KD-SR-01與達文西Xi在機器人輔助大腸直腸癌切除術中的比較：多中心隨機試驗三年腫瘤學結果",
+     "score": 4,
+     "one_liner": "在100名大腸直腸癌病人（各50人）中，比較KD-SR-01與達文西Xi機器人手術，三年DFS（85.3% vs 85.5%）與OS無顯著差異。",
+     "sim": 0.193
+    }
+   ],
+   "title_zh": "根治性直腸癌切除術後吻合口滲漏的腫瘤學影響：早期與晚期滲漏比較",
+   "abstract_zh": "目的：評估吻合口滲漏及其發生時間是否影響根治性直腸癌手術後的腫瘤學結果。\n方法：回溯分析2012至2020年間，接受根治性切除並建立吻合的第0至III期直腸腺癌病人。滲漏分為早期（EL；≤30天）、晚期（LL；>30天）或無滲漏（NL）。使用多變項時間相依Cox模型評估無病存活（DFS）與整體存活（OS），並直接比較EL與LL。局部復發（LR）與遠端轉移（DM）則使用競爭風險方法評估。\n結果：4,338名病人中，140名發生滲漏（EL為71名；LL為69名）。EL與LL的5年LR及DM累積發生率均顯著高於NL。在校正模型中，EL與較差的DFS相關（HR 1.64，95% CI 1.10–2.43），LL則未達統計顯著（HR 1.29，95% CI 0.77–2.18）。EL（HR 1.85，95% CI 1.16–2.95）及LL（HR 1.99，95% CI 1.16–3.42）皆與較差的OS相關。以EL為參照的直接校正比較顯示，LL與EL的DFS（HR 0.79，95% CI 0.41–1.51）及OS（HR 1.07，95% CI 0.53–2.18）均無統計顯著差異。\n結論：吻合口滲漏與不良長期腫瘤學結果相關。EL與LL的LR及DM累積發生率均高於NL。時間相依Cox分析顯示，兩者皆與較差的OS相關，但僅EL與較差的DFS具有獨立相關性。經多變項校正後，EL與LL的DFS及OS均無統計顯著差異。",
+   "evidence_level": "回溯性研究",
+   "score": 7,
+   "score_reason": "大型世代採時間相依Cox與競爭風險分析，值得閱讀全文確認滲漏時點的處理方式。問題貼近直腸癌術後照護，但滲漏病例僅140名，且摘要未提供絕對腫瘤事件率及校正變項。",
+   "relevance": "高度相關",
+   "relevance_why": "直接涉及直腸癌保留吻合術後常見且重要的併發症，以及其長期腫瘤風險溝通。",
+   "novelty": "再確認已知",
+   "one_liner": "在4338名直腸癌病人中，相較無滲漏，早／晚期滲漏皆與較差OS相關（HR 1.85／1.99）。",
+   "action": "目前不需改變做法；對晚期滲漏病人，勿因DFS未達顯著就認定其腫瘤風險較低。",
+   "pico": {
+    "P": "2012至2020年接受根治性切除並建立吻合的第0至III期直腸腺癌病人，共4,338名。",
+    "I": "術後吻合口滲漏，依發生時間分為早期（≤30天，71名）與晚期（>30天，69名）。",
+    "C": "無滲漏組；另直接比較晚期與早期滲漏。",
+    "O": "DFS、OS，以及以競爭風險方法評估的LR與DM；摘要未明確區分主要及次要結果。"
+   },
+   "effects": [],
+   "key_numbers": [
+    "共4,338人；滲漏140人：早期71、晚期69。",
+    "早／晚期OS HR 1.85／1.99；未報絕對存活率。",
+    "晚對早期：DFS HR 0.79、OS HR 1.07，均未顯著。"
+   ],
+   "cautions": [
+    "回溯性關聯不能證明滲漏造成復發或死亡，仍可能有殘餘混雜。",
+    "早期DFS顯著、晚期不顯著，不代表兩者不同；直接比較未顯著亦不等於等效。",
+    "僅140例滲漏，直接比較信賴區間寬；未報絕對存活及復發率，無法估ARR。"
+   ],
+   "unassessable": [
+    "病人納入與排除細節、研究中心數及選擇偏誤",
+    "滲漏診斷標準、分級、偵測方式及晚期滲漏的追蹤完整性",
+    "多變項模型實際校正變項與時間相依暴露的編碼方式",
+    "新輔助及輔助治療、滲漏處置與治療延遲的影響",
+    "追蹤時間、失訪率及缺失資料處理",
+    "DFS定義、結局判定是否盲化及競爭事件定義",
+    "研究註冊、預先分析計畫及利益衝突"
+   ],
+   "context_verdict": "無相關前作",
+   "context": "無相關前作",
+   "summary_provider": "openai",
+   "summary_model": "gpt-6.1-sol",
+   "summary_usage": {
+    "input_tokens": 3310,
+    "input_tokens_details": {
+     "cache_write_tokens": 3307,
+     "cache_write_tokens_details": {
+      "ttl_12h_tokens": 0,
+      "ttl_30m_tokens": 3307
+     },
+     "cached_tokens": 0
+    },
+    "output_tokens": 1693,
+    "output_tokens_details": {
+     "reasoning_tokens": 333
+    },
+    "total_tokens": 5003
+   },
+   "added_at": "2026-12-12T19:45:59+08:00"
+  },
+  {
+   "pmid": "43167846",
+   "title": "From imaging to multi-omics: decoding the tumor microenvironment in colorectal cancer",
+   "journal": "J Transl Med",
+   "journal_full": "Journal of translational medicine",
+   "issn": "1479-5876",
+   "issn_linking": "1479-5876",
+   "impact_factor": 9.7,
+   "if_year": "2026",
+   "year": "2026",
+   "month": "Sep",
+   "doi": "10.1038/s41591-020-1034-x",
+   "ptype": "Review",
+   "ptype_list": [
+    "Review"
+   ],
+   "authors": "Gong L, Wu X, Zhang W, Lai B, Yuan J, Gu Y",
+   "abstract": "Colorectal cancer (CRC) remains one of the most common and lethal malignancies worldwide, characterized by substantial heterogeneity in response to immunotherapy. Accumulating evidence indicates that the tumor microenvironment (TME) plays a pivotal role in determining both treatment response and clinical outcomes. In recent years, radiomics has emerged as a promising non-invasive approach that extracts quantitative features from routine medical images, enabling whole-tumor characterization of the TME and intratumoral heterogeneity. Concurrently, the advent of pathomics allows high-throughput, quantitative profiling of tumor architecture and immune cell spatial distribution, offering complementary insights into the microscopic heterogeneity of the TME. With advances in genomics and transcriptomics, radiomic and pathomic features can now be integrated with molecular data to unravel CRC heterogeneity and TME properties across multiple scales-from macroscopic phenotypes to underlying molecular mechanisms. This narrative review organizes CRC radiomics evidence around direct TME components, vascular-invasion-related phenotypes, and TME-associated tumor-intrinsic features. It further examines cross-scale integration with genomics, transcriptomics, pathomics, and emerging single-cell, spatial-omics, and multimodal-fusion approaches. Collectively, imaging-driven multi-omics integration provides a scalable cross-scale framework for the non-invasive and quantitative assessment of CRC TME-related features, with potential value for precision risk stratification, although its clinical utility and role in therapeutic decision-making remain to be established through prospective validation.",
+   "watched": [],
+   "related": [
+    {
+     "pmid": "43027336",
+     "date": "2026-11-15",
+     "title_zh": "大腸直腸癌生物標記：持續擴展的版圖",
+     "score": 5,
+     "one_liner": "本綜述（篇數未報）整合CRC既有與新興標記，未量化比較臨床效益，多數新標記仍屬研究階段。",
+     "sim": 0.184
+    },
+    {
+     "pmid": "43027336",
+     "date": "2026-11-16",
+     "title_zh": "大腸直腸癌生物標記：持續擴展的版圖",
+     "score": 5,
+     "one_liner": "本綜述（篇數未報）整合CRC既有與新興標記，未量化比較臨床效益，多數新標記仍屬研究階段。",
+     "sim": 0.184
+    },
+    {
+     "pmid": "43121091",
+     "date": "2026-12-03",
+     "title_zh": "發炎性腸道疾病的分子分層與風險分層：從生物標記到精準醫學",
+     "score": 2,
+     "one_liner": "在IBD文獻（未報人數）中，綜述既有與新興分層工具，未量化預測效能或臨床效益。",
+     "sim": 0.18
+    }
+   ],
+   "title_zh": "從影像到多體學：解碼大腸直腸癌的腫瘤微環境",
+   "abstract_zh": "大腸直腸癌（CRC）仍是全球最常見且致命的惡性腫瘤之一，其對免疫治療的反應具有顯著異質性。累積證據指出，腫瘤微環境（TME）在決定治療反應與臨床結果方面扮演關鍵角色。近年來，影像體學已成為一種具有潛力的非侵入性方法，可從常規醫學影像擷取定量特徵，進而在全腫瘤層級描繪TME與腫瘤內異質性。同時，病理體學的出現，使腫瘤結構與免疫細胞空間分布的高通量定量分析成為可能，為TME的微觀異質性提供互補資訊。隨著基因體學與轉錄體學的進展，如今可將影像體學與病理體學特徵和分子資料整合，從巨觀表型到背後的分子機制，跨多個尺度解析CRC異質性與TME特性。本敘述性綜述依據直接的TME組成、血管侵犯相關表型，以及與TME相關的腫瘤內在特徵，整理CRC影像體學的證據。本文進一步探討與基因體學、轉錄體學、病理體學，以及新興的單細胞、空間體學和多模態融合方法之跨尺度整合。整體而言，影像驅動的多體學整合提供一個可擴展的跨尺度架構，可非侵入性且定量地評估CRC中與TME相關的特徵，對精準風險分層具有潛在價值；然而，其臨床效用及在治療決策中的角色，仍須透過前瞻性驗證確立。",
+   "evidence_level": "綜述",
+   "score": 4,
+   "score_reason": "屬敘述性綜述，摘要未提供納入研究規模、模型效能或臨床效益數據，無法支持改變治療決策。適合投入影像體學或轉譯研究者閱讀，對台灣大腸直腸外科日常決策的即時實用性有限。",
+   "relevance": "中度相關",
+   "relevance_why": "主題直接涉及CRC風險分層與免疫治療反應，但尚未建立可供外科臨床採用的效益。",
+   "novelty": "仍屬早期",
+   "one_liner": "在CRC文獻（人數未報）中，綜述影像與多體學解析腫瘤微環境，無組間比較或量化效益。",
+   "action": "目前不需改變做法；勿據此為CRC病人選擇免疫治療，相關工具的臨床效用仍待前瞻性驗證。",
+   "pico": {
+    "P": "大腸直腸癌相關文獻；納入研究篇數與病人人數未報。",
+    "I": "以影像體學結合病理體學、基因體學、轉錄體學、單細胞與空間體學等方法，解析腫瘤微環境。",
+    "C": "無對照組",
+    "O": "未指定主要或次要outcome；探討腫瘤微環境特徵、腫瘤異質性與精準風險分層的潛在應用，未量化臨床效益。"
+   },
+   "effects": [],
+   "key_numbers": [
+    "納入研究篇數與病人總數：摘要未報。",
+    "預測效能、校準度與外部驗證數據：摘要未報。",
+    "臨床效益與陰性結果：均未提供量化數據。"
+   ],
+   "cautions": [
+    "描繪腫瘤微環境不等於能改善治療選擇或存活。",
+    "敘述性綜述；摘要無法確認文獻涵蓋是否完整。",
+    "未報樣本數、效能值或信賴區間，無法判讀準確度。"
+   ],
+   "unassessable": [
+    "文獻搜尋策略、納入排除標準與研究品質評讀",
+    "納入研究篇數、病人規模、分期與治療背景",
+    "模型訓練與驗證方式、資料洩漏及過度擬合風險",
+    "跨中心外部驗證、影像與病理資料標準化及可重現性",
+    "相較既有臨床與分子標記的增額預測價值",
+    "前瞻性驗證的設計、結果與病人重要結局",
+    "成本效益、台灣臨床可近性與工作流程負擔",
+    "利益衝突與資金來源"
+   ],
+   "context_verdict": "延伸前作",
+   "context": "相較先前兩筆同題的《大腸直腸癌生物標記：持續擴展的版圖》綜述，本篇將焦點收斂至影像體學及其與病理、分子資料的跨尺度整合，延伸生物標記的技術框架。兩者皆未量化臨床效益，本篇也未補上足以支持日常治療決策的驗證證據。",
+   "summary_provider": "openai",
+   "summary_model": "gpt-6.1-sol",
+   "summary_usage": {
+    "input_tokens": 3055,
+    "input_tokens_details": {
+     "cache_write_tokens": 3052,
+     "cache_write_tokens_details": {
+      "ttl_12h_tokens": 0,
+      "ttl_30m_tokens": 3052
+     },
+     "cached_tokens": 0
+    },
+    "output_tokens": 1488,
+    "output_tokens_details": {
+     "reasoning_tokens": 114
+    },
+    "total_tokens": 4543
+   },
+   "added_at": "2026-12-12T19:45:59+08:00"
+  },
+  {
+   "pmid": "43166912",
+   "title": "Development of inflammatory pouch disorders is correlated with inflammatory mesenteric macrophages producing high levels of calprotectin-potential for a prognostic biomarker",
+   "journal": "J Crohns Colitis",
+   "journal_full": "Journal of Crohn's & colitis",
+   "issn": "1876-4479",
+   "issn_linking": "1873-9946",
+   "impact_factor": 10.3,
+   "if_year": "2026",
+   "year": "2026",
+   "month": "Dec",
+   "doi": "10.1093/ecco-jcc/jjag201",
+   "ptype": "Journal Article",
+   "ptype_list": [],
+   "authors": "Haanappel A, Becker M, Bloemendaal F, van der Does de Willebois E, Koelink P, D'Haens G",
+   "abstract": "BACKGROUND: Mesenteric immune alterations are increasingly recognized as contributors to inflammatory bowel disease. In Crohn's disease, the mesentery shows a predominantly pro-inflammatory macrophage phenotype, and mesenteric excision during rectal surgery is associated with improved postoperative healing. The role of mesenteric inflammation in ulcerative colitis (UC) remains unclear, particularly in patients undergoing ileal pouch-anal anastomosis (IPAA). Up to 50% of UC patients undergoing IPAA develop inflammatory disorders of the pouch (IDP), including pouchitis and Crohn's-like disease of the pouch. This study investigated whether mesorectal macrophage phenotypes are associated with IDP development in UC.\nMETHODS: Mesenteric tissue was collected from 25 UC patients undergoing IPAA. Macrophages were identified using flow cytometry (CD45+CD66b-CD14+) and classified into regulatory (CD206+) and pro-inflammatory (CD206-) subsets. The regulatory-to-pro-inflammatory ratio was correlated with development of IDP. Sorted macrophages underwent phenotypic and functional analyses.\nRESULTS: Patients who developed IDP demonstrated a significantly lower regulatory-to-pro-inflammatory macrophage ratio compared with patients without IDP (0.05 vs 0.39; P < .001), indicating a relative predominance of pro-inflammatory macrophages. Lower macrophage ratios were also associated with higher pouch-dysfunction scores. Two distinct macrophage populations were identified: CD11b-CD206+ regulatory/M2-like macrophages and CD11b+CD206- pro-inflammatory/M1-like macrophages. The pro-inflammatory subset showed increased expression of S100A8 and S100A9, encoding calprotectin. Therefore, calprotectin levels were quantified in mesenteric tissue. Mesenteric calprotectin levels inversely correlated with the CD206+/CD206- macrophage ratio (Spearman rho -0.745, P < .05).\nCONCLUSION: These findings suggest that a pro-inflammatory mesenteric macrophage profile is associated with the development of IDP following IPAA in UC patients. Elevated calprotectin expression by pro-inflammatory macrophages identifies calprotectin as a potential biomarker for mesenteric inflammatory activity and perioperative risk stratification.",
+   "watched": [],
+   "related": [
+    {
+     "pmid": "43043534",
+     "date": "2026-11-18",
+     "title_zh": "骨盆放射治療對迴腸肛門儲袋的影響：系統性回顧與統合分析",
+     "score": 6,
+     "one_liner": "101名放療病人中，IPAA術後較術前放療者儲袋炎較多：53.7%對7.7%。",
+     "sim": 0.186
+    },
+    {
+     "pmid": "43043534",
+     "date": "2026-11-19",
+     "title_zh": "骨盆放射治療對迴腸肛門儲袋的影響：系統性回顧與統合分析",
+     "score": 6,
+     "one_liner": "101名放療病人中，IPAA術後較術前放療者儲袋炎較多：53.7%對7.7%。",
+     "sim": 0.186
+    },
+    {
+     "pmid": "42680252",
+     "date": "2026-09-03",
+     "title_zh": "迴腸儲袋疾患之基層照護：診斷、治療與轉診",
+     "score": 4,
+     "one_liner": "本文為綜述，整理IPAA患者儲袋相關發炎性（如儲袋炎，終生發生率達80%）與結構性併發症之基層診斷、治療與轉診原則。",
+     "sim": 0.18
+    }
+   ],
+   "title_zh": "發炎性儲袋疾患的發生與產生高量鈣衛蛋白的發炎性腸繫膜巨噬細胞相關：作為預後生物標記的潛力",
+   "abstract_zh": "背景：腸繫膜免疫變化日益被認為是發炎性腸道疾病的促成因素。在克隆氏症中，腸繫膜呈現以促發炎巨噬細胞為主的表型，而直腸手術時切除腸繫膜與較佳的術後癒合相關。腸繫膜發炎在潰瘍性結腸炎（UC）中的角色仍不清楚，尤其是在接受迴腸儲袋肛門吻合術（IPAA）的病人中。接受 IPAA 的 UC 病人中，高達 50% 會發生發炎性儲袋疾患（IDP），包括儲袋炎及儲袋克隆氏症樣疾病。本研究探討直腸繫膜巨噬細胞表型是否與 UC 病人發生 IDP 相關。\n方法：收集 25 名接受 IPAA 的 UC 病人之腸繫膜組織。以流式細胞儀辨識巨噬細胞（CD45+CD66b-CD14+），並分為調節型（CD206+）與促發炎型（CD206−）亞群。分析調節型與促發炎型巨噬細胞的比值與 IDP 發生之相關性。對分選後的巨噬細胞進行表型與功能分析。\n結果：相較於未發生 IDP 的病人，發生 IDP 的病人其調節型／促發炎型巨噬細胞比值顯著較低（0.05 對 0.39；P < .001），顯示促發炎巨噬細胞相對占優勢。較低的巨噬細胞比值亦與較高的儲袋功能障礙評分相關。研究辨識出兩種不同的巨噬細胞族群：CD11b−CD206+ 調節型／M2 樣巨噬細胞，以及 CD11b+CD206− 促發炎型／M1 樣巨噬細胞。促發炎亞群中，編碼鈣衛蛋白的 S100A8 與 S100A9 表現增加。因此，研究進一步定量腸繫膜組織中的鈣衛蛋白濃度。腸繫膜鈣衛蛋白濃度與 CD206+/CD206− 巨噬細胞比值呈負相關（Spearman rho −0.745，P < .05）。\n結論：這些發現顯示，促發炎的腸繫膜巨噬細胞表型與 UC 病人在 IPAA 後發生 IDP 相關。促發炎巨噬細胞的鈣衛蛋白表現升高，顯示鈣衛蛋白可能作為腸繫膜發炎活性及圍手術期風險分層的潛在生物標記。",
+   "evidence_level": "其他",
+   "score": 4,
+   "score_reason": "25 人的探索性觀察研究提供免疫表型與儲袋發炎的關聯，但摘要未交代收案時序、事件數及預測效能。對 IPAA 研究有啟發，目前不足以改變台灣臨床風險分層。",
+   "relevance": "中度相關",
+   "relevance_why": "直接涉及 UC 病人 IPAA 後的儲袋發炎，但主要是組織免疫分析，尚非可直接使用的臨床檢查。",
+   "novelty": "仍屬早期",
+   "one_liner": "25名UC接受IPAA者中，IDP組較無IDP組巨噬細胞調節／促炎比值低：0.05對0.39。",
+   "action": "目前不需改變做法；勿以此結果替UC接受IPAA者加做組織鈣衛蛋白風險分層，尚缺臨床驗證。",
+   "pico": {
+    "P": "25 名接受 IPAA 的 UC 病人；發生與未發生 IDP 的各組人數未提供。",
+    "I": "腸繫膜／直腸繫膜巨噬細胞表型、調節型／促發炎型比值，以及組織鈣衛蛋白濃度。",
+    "C": "發生 IDP 與未發生 IDP 的病人比較；另分析巨噬細胞比值與其他測量值的相關性。",
+    "O": "IDP 發生；儲袋功能障礙評分、巨噬細胞表型與功能、S100A8／S100A9 表現及組織鈣衛蛋白濃度。摘要未明訂主要與次要終點。"
+   },
+   "effects": [],
+   "key_numbers": [
+    "巨噬細胞比值：IDP組0.05、無IDP組0.39；P<.001",
+    "組織鈣衛蛋白與比值：rho −0.745；P<.05",
+    "共25人；未報各組人數及IDP絕對發生率"
+   ],
+   "cautions": [
+    "相關性不等於因果，亦不足以支持擴大腸繫膜切除。",
+    "僅25人，未報IDP事件數、信賴區間及混雜校正。",
+    "測量的是組織鈣衛蛋白，非糞便檢驗；未報預測閾值或驗證。"
+   ],
+   "unassessable": [
+    "研究為前瞻性或回溯性、收案方式與中心數",
+    "組織採樣相對於 IDP 發生的時序及確切採樣部位",
+    "IDP 的診斷定義、各亞型事件數及各組人數",
+    "追蹤時間、失訪率及缺失資料處理",
+    "臨床結局判定者與實驗室分析者是否盲化",
+    "病程、術前發炎程度、藥物及手術因素的混雜校正",
+    "儲袋功能障礙評分工具與效應量",
+    "多重比較處理、樣本數估算及各分析實際樣本數",
+    "生物標記的區辨力、校準度、閾值及外部驗證",
+    "研究註冊、預先設定分析計畫、資金來源與利益衝突",
+    "檢測成本及臨床可行性"
+   ],
+   "context_verdict": "延伸前作",
+   "context": "相較於先前「迴腸儲袋疾患之基層照護」綜述整理診斷、治療與轉診，本研究補上腸繫膜免疫表型與儲袋發炎相關的探索性資料，但尚未建立可用的預測工具。先前兩筆放療統合分析探討的是放療時序與儲袋結果，並不能驗證本研究的巨噬細胞或鈣衛蛋白發現。",
+   "summary_provider": "openai",
+   "summary_model": "gpt-6.1-sol",
+   "summary_usage": {
+    "input_tokens": 3262,
+    "input_tokens_details": {
+     "cache_write_tokens": 3259,
+     "cache_write_tokens_details": {
+      "ttl_12h_tokens": 0,
+      "ttl_30m_tokens": 3259
+     },
+     "cached_tokens": 0
+    },
+    "output_tokens": 1974,
+    "output_tokens_details": {
+     "reasoning_tokens": 206
+    },
+    "total_tokens": 5236
+   },
+   "added_at": "2026-12-12T19:45:59+08:00"
+  },
+  {
+   "pmid": "43165557",
+   "title": "Activation of KCNQ4 reveals a peripheral inhibitory mechanism for visceral pain",
+   "journal": "Proc Natl Acad Sci U S A",
+   "journal_full": "Proceedings of the National Academy of Sciences of the United States of America",
+   "issn": "1091-6490",
+   "issn_linking": "0027-8424",
+   "impact_factor": 9.5,
+   "if_year": "2026",
+   "year": "2026",
+   "month": "Dec",
+   "doi": "10.1073/pnas.2621107123",
+   "ptype": "Journal Article",
+   "ptype_list": [],
+   "authors": "Wang L, Xu M, Ma D, Gu Z, Dong W, Li X",
+   "abstract": "Visceral pain lacks safe and durable analgesics. Here we identify potassium channel KCNQ4 as a peripheral control node for visceral nociception. Genetic deletion of Kcnq4 significantly amplifies innocuous colorectal mechanosensitivity, a pathophysiologically relevant feature of visceral allodynia, and exacerbates inflammation-associated visceral hypersensitivity relevant to inflammatory bowel disease. Pharmacological activation with K354a, a small-molecule activator we developed with strong functional selectivity for KCNQ4, suppresses afferent excitability, reduces spontaneous colonic contractility, and produces robust analgesia in multiple acute and chronic models of visceral pain. These pharmacological effects are markedly attenuated in Kcnq4-/- mice, establishing target relevance in vivo. Cryogenic electron microscopy and molecular dynamics reveal that K354a engages the fenestration pocket yet uniquely drives pore-C-terminal domain remodeling to stabilize an open-state architecture, whereas a nonproductive pose in KCNQ2 is enforced by subtype-specific pocket geometry. Together, our study provides a KCNQ4-selective chemical probe, defines a structural basis for subtype selectivity, and supports peripheral KCNQ4 activation as a strategy for visceral analgesia.",
+   "watched": [],
+   "related": [],
+   "title_zh": "活化 KCNQ4 揭示內臟疼痛的周邊抑制機制",
+   "abstract_zh": "內臟疼痛目前缺乏安全且持久有效的止痛藥。在此，我們確認鉀離子通道 KCNQ4 是調控內臟傷害性感受的周邊控制節點。遺傳剔除 Kcnq4 會顯著增強結直腸對非傷害性機械刺激的敏感度，而這是內臟異痛中具有病理生理意義的特徵；同時，也會加劇與發炎性腸道疾病相關的發炎伴隨性內臟高敏感。K354a 是我們開發、對 KCNQ4 具有高度功能選擇性的小分子活化劑；以 K354a 進行藥理活化，可抑制傳入神經的興奮性、降低結腸自發性收縮，並在多種急性與慢性內臟疼痛模型中產生強效止痛作用。這些藥理作用在 Kcnq4-/- 小鼠中明顯減弱，確立了此標的在活體內與藥效的關聯。冷凍電子顯微鏡與分子動力學研究顯示，K354a 會結合側窗口袋，且以獨特方式驅動孔道與 C 端結構域重塑，使開啟狀態的構型穩定；相較之下，KCNQ2 的亞型特異性口袋幾何構型，則使其採取無法有效活化通道的結合姿態。整體而言，本研究提供了具 KCNQ4 選擇性的化學探針，界定了亞型選擇性的結構基礎，並支持將周邊 KCNQ4 活化作為內臟止痛的策略。",
+   "evidence_level": "其他",
+   "score": 3,
+   "score_reason": "基因剔除、藥理與結構研究提供相互支持的機轉證據，但摘要未報樣本數及量化效應。對內臟痛藥物開發有啟發，尚無可直接改變台灣大腸直腸外科照護的人體證據。",
+   "relevance": "低度相關",
+   "relevance_why": "屬內臟痛的臨床前機轉與藥物研究，未評估人體療效或外科介入。",
+   "novelty": "仍屬早期",
+   "one_liner": "在臨床前模型（數量未報）中，比較有無Kcnq4時K354a作用，缺失時止痛效果減弱，幅度未報。",
+   "action": "目前不需改變做法；對IBD相關腹痛患者，勿據此採用K354a，摘要僅有臨床前證據。",
+   "pico": {
+    "P": "多種急性與慢性內臟疼痛臨床前模型，包含 Kcnq4-/- 小鼠及發炎相關內臟高敏感模型；各模型樣本數未報。",
+    "I": "以小分子 K354a 活化 KCNQ4；另以 Kcnq4 基因剔除及結構研究探討機轉。",
+    "C": "摘要比較 Kcnq4 缺失與未缺失時的反應，但未明示各實驗的對照組配置、載體或其他藥物對照。",
+    "O": "結直腸機械敏感度、發炎相關內臟高敏感、傳入神經興奮性、結腸自發性收縮及內臟痛反應；另探討藥物結合構型與亞型選擇性，未區分主要與次要結果。"
+   },
+   "effects": [],
+   "key_numbers": [
+    "各模型樣本數未報，無法判斷估計精確度。",
+    "止痛效果未報絕對數值，無法量化改善幅度。",
+    "未提供p值或信賴區間，亦未報人體療效數據。"
+   ],
+   "cautions": [
+    "臨床前止痛與結構證據，不能外推人體療效、安全性或持久性。",
+    "未報樣本數、效應量及信賴區間，無法判斷效果大小與精確度。",
+    "結腸收縮亦受抑制，止痛是否伴隨腸道動力副作用尚不清楚。"
+   ],
+   "unassessable": [
+    "各模型樣本數、樣本數估算及獨立重複次數",
+    "動物分組隨機化、分配隱藏及結果評估盲法",
+    "各實驗對照組配置、基線可比性及動物性別",
+    "動物排除、死亡、資料遺漏及分析納入原則",
+    "K354a 劑量、給藥途徑、藥物暴露及作用持續時間",
+    "疼痛量測方法、完整統計分析與多重比較處理",
+    "安全性、非目標作用及腸道動力影響的臨床意義",
+    "研究預先註冊、資金來源及利益衝突",
+    "人體療效、安全性及與現行止痛治療的比較"
+   ],
+   "context_verdict": "無相關前作",
+   "context": "無相關前作",
+   "summary_provider": "openai",
+   "summary_model": "gpt-6.1-sol",
+   "summary_usage": {
+    "input_tokens": 2745,
+    "input_tokens_details": {
+     "cache_write_tokens": 2742,
+     "cache_write_tokens_details": {
+      "ttl_12h_tokens": 0,
+      "ttl_30m_tokens": 2742
+     },
+     "cached_tokens": 0
+    },
+    "output_tokens": 1778,
+    "output_tokens_details": {
+     "reasoning_tokens": 427
+    },
+    "total_tokens": 4523
+   },
+   "added_at": "2026-12-12T19:45:59+08:00"
+  },
+  {
+   "pmid": "43164983",
+   "title": "Depletion of CCR8+ Treg cells restores dendritic cell function to drive anti-tumor immunity",
+   "journal": "Cancer Immunol Immunother",
+   "journal_full": "Cancer immunology, immunotherapy : CII",
+   "issn": "1432-0851",
+   "issn_linking": "0340-7004",
+   "impact_factor": 5.8,
+   "if_year": "2026",
+   "year": "2026",
+   "month": "Aug",
+   "doi": "10.1615/ForumImmunDisTher.2015014188",
+   "ptype": "Journal Article",
+   "ptype_list": [],
+   "authors": "Hagiwara M, Ueyama A, Morishita K, Nakamura Y, Aoyama S, Saito T",
+   "abstract": "CCR8-targeted regulatory T (Treg) cell depletion is a potent strategy to overcome tumor immunosuppression, yet the cellular mechanisms driving the subsequent immune response have remained unclear. This study demonstrates that anti-CCR8 antibody treatment promotes anti-tumor immunity by specifically relieving mature dendritic cells (DCs) enriched in immunoregulatory molecules (mregDCs) from Treg cell-mediated suppression. Using single-cell RNA sequencing and spatial transcriptomics in a murine colon carcinoma model, we revealed that CCR8+ Treg cell depletion induces rapid upregulation of costimulatory and activation signals in intratumoral mregDCs. The treatment also decreased mregDCs proximity to suppressive Treg cells while promoting closer interactions with both CD4+ and CD8+ effector T cells. This reactivation was also evident in tumor-draining lymph nodes, where tumor antigen-bearing migratory DCs-representing the dLN-migrating counterparts of intratumoral mregDCs-exhibited enhanced maturation, accompanied by robust priming of tumor-specific CD8+ T cells. Therapeutic efficacy was dependent on lymphocyte egress, confirming the critical role of peripheral priming. In addition, multiplex immunohistochemistry in human colorectal cancer revealed a preferential spatial association between CCR8+ Treg cells and LAMP3+ DCs (human DCs exhibiting features associated with the mregDC state), supporting the clinical relevance of this axis. Collectively, these findings indicate that anti-CCR8 therapy restores a critical antigen-presentation axis by liberating mregDCs from Treg cell-mediated suppression, thereby re-initiating the cancer-immunity cycle.",
+   "watched": [],
+   "related": [],
+   "title_zh": "耗竭 CCR8+ Treg 細胞可恢復樹突細胞功能，驅動抗腫瘤免疫",
+   "abstract_zh": "以 CCR8 為標靶耗竭調節型 T（Treg）細胞，是克服腫瘤免疫抑制的有力策略，但驅動後續免疫反應的細胞機制仍不清楚。本研究顯示，抗 CCR8 抗體治療透過特異性解除 Treg 細胞對富含免疫調節分子的成熟樹突細胞（mregDCs）的抑制，促進抗腫瘤免疫。我們在小鼠結腸癌模型中，運用單細胞 RNA 定序與空間轉錄體學，發現耗竭 CCR8+ Treg 細胞會使腫瘤內 mregDCs 的共刺激與活化訊號迅速上調。此治療也降低了 mregDCs 與具抑制作用之 Treg 細胞的空間鄰近程度，同時促進其與 CD4+ 及 CD8+ 效應 T 細胞更緊密的互動。在腫瘤引流淋巴結中也可觀察到這種再活化：攜帶腫瘤抗原的遷移性樹突細胞，也就是腫瘤內 mregDCs 遷移至引流淋巴結的對應細胞，呈現更強的成熟反應，並伴隨強烈的腫瘤特異性 CD8+ T 細胞初始活化。治療效果依賴淋巴球外流，證實周邊初始活化的關鍵作用。此外，人類大腸直腸癌的多重免疫組織化學分析顯示，CCR8+ Treg 細胞與 LAMP3+ 樹突細胞（呈現與 mregDC 狀態相關特徵的人類樹突細胞）之間具有偏好的空間關聯，支持此作用軸的臨床相關性。整體而言，這些發現指出，抗 CCR8 治療藉由解除 Treg 細胞對 mregDCs 的抑制，恢復關鍵的抗原呈現作用軸，進而重新啟動癌症免疫循環。",
+   "evidence_level": "其他",
+   "score": 4,
+   "score_reason": "小鼠功能性實驗結合單細胞、空間分析與人類組織觀察，提供具轉譯潛力的機制證據。但摘要未提供樣本數或定量效應，且無人體治療結果，對台灣大腸直腸外科當下實務的影響有限。",
+   "relevance": "低度相關",
+   "relevance_why": "主體為腫瘤免疫基礎與轉譯研究，未直接評估手術決策、圍手術期照護或病人治療成效。",
+   "novelty": "仍屬早期",
+   "one_liner": "在鼠結腸癌模型（數量未報）中，抗CCR8治療解除mregDC抑制並促進抗腫瘤免疫，未報效應量。",
+   "action": "目前不需改變做法；勿據此為大腸直腸癌病人選用抗CCR8治療，人體療效與安全性尚未確立。",
+   "pico": {
+    "P": "小鼠結腸癌模型，以及人類大腸直腸癌組織；動物數與人體樣本數均未報告。",
+    "I": "抗 CCR8 抗體耗竭 CCR8+ Treg 細胞；以單細胞 RNA 定序、空間轉錄體學及多重免疫組織化學分析相關免疫機制。",
+    "C": "摘要未交代對照組設計。",
+    "O": "摘要未區分主要與次要結果；評估 mregDC 活化、免疫細胞空間互動、引流淋巴結樹突細胞成熟、腫瘤特異性 CD8+ T 細胞初始活化，以及抗腫瘤效果對淋巴球外流的依賴性。"
+   },
+   "effects": [],
+   "key_numbers": [
+    "小鼠數量與抗腫瘤效果的絕對數值未報。",
+    "人類組織樣本數與空間關聯效應量未報。",
+    "摘要未提供p值、信賴區間或陰性結果。"
+   ],
+   "cautions": [
+    "小鼠免疫機制與人類組織空間關聯，不等於人體治療有效。",
+    "未報樣本數、對照組細節及效應量，無法判斷效果大小與精確度。",
+    "未報人體治療安全性，不能由免疫活化推論臨床淨效益。"
+   ],
+   "unassessable": [
+    "動物數量、模型細節、實驗重複次數及樣本數估算",
+    "實驗隨機分組、分派隱蔽及結果評估盲法",
+    "對照組設計、抗體劑量與治療時程",
+    "動物或樣本排除、流失及缺失資料處理",
+    "研究預先註冊、預設結果與統計分析計畫",
+    "人類組織樣本數、取樣方式、癌症分期及治療背景",
+    "腫瘤控制幅度、存活結果、毒性與長期追蹤",
+    "利益衝突與經費來源"
+   ],
+   "context_verdict": "無相關前作",
+   "context": "無相關前作",
+   "summary_provider": "openai",
+   "summary_model": "gpt-6.1-sol",
+   "summary_usage": {
+    "input_tokens": 2843,
+    "input_tokens_details": {
+     "cache_write_tokens": 2840,
+     "cache_write_tokens_details": {
+      "ttl_12h_tokens": 0,
+      "ttl_30m_tokens": 2840
+     },
+     "cached_tokens": 0
+    },
+    "output_tokens": 1723,
+    "output_tokens_details": {
+     "reasoning_tokens": 318
+    },
+    "total_tokens": 4566
+   },
+   "added_at": "2026-12-12T19:45:59+08:00"
+  },
+  {
+   "pmid": "43168111",
+   "title": "Ethanolamine Attenuates DSS-Induced Colitis in Mice and Alters Epithelial Barrier-Associated and Endocannabinoid-Related Responses",
+   "journal": "Mol Nutr Food Res",
+   "journal_full": "Molecular nutrition & food research",
+   "issn": "1613-4133",
+   "issn_linking": "1613-4125",
+   "impact_factor": 4.5,
+   "if_year": "2026",
+   "year": "2026",
+   "month": "Dec",
+   "doi": "10.1002/mnfr.70657",
+   "ptype": "Journal Article",
+   "ptype_list": [],
+   "authors": "Cui, Bravo Iniguez A, Deavila J, Du M, Zhu M",
+   "abstract": "Ethanolamine (EA), a food-derived phospholipid metabolite, has been implicated in intestinal homeostasis; however, its role in inflammatory bowel disease (IBD) remains poorly understood. Here, the effects of EA supplementation were investigated in dextran sulfate sodium (DSS)-induced colitis in C57BL/6 mice and tumor necrosis factor-α (TNF-α)-stimulated Caco-2 cells. Mice received drinking water with or without 250 µM EA through out the study. EA supplementation alleviated colitis severity, as demonstrated by reduced disease activity and attenuated colonic injury, with no mortality observed in EA-supplemented mice. EA increased colonic goblet cell area and claudin-3 protein content (p < 0.05), with trends toward increased zonula occludens-1 (ZO-1) expression and reduced serum lipopolysaccharide levels (p = 0.08 for both), suggesting favorable changes in barrier-associated parameters. EA supplementation increased colonic cannabinoid receptor 2 (CB2) expression and serum 2-arachidonoylglycerol (2-AG) levels while altering the expression of endocannabinoid metabolic genes. EA also increased p65 phosphorylation and proinflammatory cytokine mRNA expression in colonic tissue of DSS-treated mice. In TNF-α-stimulated Caco-2 cells, EA further increased p65 phosphorylation, CB2 protein expression, and Snail protein abundance relative to TNF-α alone. Collectively, EA supplementation alleviated DSS-induced colitis and was associated with changes in barrier-related, inflammatory, and endocannabinoid-related parameters during intestinal inflammation.",
+   "watched": [],
+   "related": [
+    {
+     "pmid": "42729387",
+     "date": "2026-09-14",
+     "title_zh": "整合多體學、網絡藥理學與實驗驗證揭示薑黃烯（Curcumol）對抗DSS誘導潰瘍性大腸炎之保護機制",
+     "score": 2,
+     "one_liner": "在DSS誘導UC小鼠模型中，比較高劑量薑黃烯與對照，發現可經SPP1/CD44/PI3K/Akt訊號改善腸道發炎與屏障損傷。",
+     "sim": 0.218
+    },
+    {
+     "pmid": "42729387",
+     "date": "2026-09-15",
+     "title_zh": "整合多體學、網絡藥理學與實驗驗證揭示薑黃酮（Curcumol）對DSS誘導潰瘍性結腸炎的保護機轉",
+     "score": 2,
+     "one_liner": "在DSS誘導UC小鼠模型中，比較高劑量薑黃酮與5-ASA/未給藥，發現可減輕發炎並調節SPP1/CD44/PI3K/Akt訊號路徑。",
+     "sim": 0.218
+    },
+    {
+     "pmid": "42824149",
+     "date": "2026-10-04",
+     "title_zh": "MiR-29a缺失破壞腸道菌叢-膽酸平衡並削弱石膽酸於結腸炎中的抗發炎作用",
+     "score": 2,
+     "one_liner": "在DSS誘導結腸炎小鼠與Caco-2細胞模型中，發現miR-29a缺失破壞菌叢-膽酸代謝軸，削弱LCA之抗發炎效果。",
+     "sim": 0.211
+    }
+   ],
+   "title_zh": "乙醇胺減輕小鼠DSS誘導結腸炎，並改變上皮屏障相關與內源性大麻素相關反應",
+   "abstract_zh": "乙醇胺（ethanolamine，EA）是一種食物來源的磷脂代謝物，被認為參與腸道恆定；然而，其在發炎性腸道疾病（IBD）中的角色仍不清楚。本研究於葡聚糖硫酸鈉（DSS）誘導的C57BL/6小鼠結腸炎，以及腫瘤壞死因子-α（TNF-α）刺激的Caco-2細胞中，探討補充EA的影響。小鼠在整個研究期間飲用含有或不含250 µM EA的飲水。補充EA可減輕結腸炎嚴重程度，表現為疾病活動度降低及結腸損傷減輕，且補充EA的小鼠未觀察到死亡。EA增加結腸杯狀細胞面積與claudin-3蛋白含量（p < 0.05），並呈現閉鎖小帶蛋白-1（ZO-1）表現增加及血清脂多醣濃度降低的趨勢（兩者皆為p = 0.08），提示屏障相關參數出現有利變化。補充EA增加結腸大麻素受體2（CB2）表現與血清2-花生四烯醯甘油（2-AG）濃度，同時改變內源性大麻素代謝基因的表現。EA亦增加DSS處理小鼠結腸組織中的p65磷酸化與促發炎細胞激素mRNA表現。在TNF-α刺激的Caco-2細胞中，相較於單獨使用TNF-α，EA進一步增加p65磷酸化、CB2蛋白表現及Snail蛋白含量。整體而言，補充EA可減輕DSS誘導的結腸炎，且與腸道發炎期間屏障相關、發炎及內源性大麻素相關參數的變化有關。",
+   "evidence_level": "其他",
+   "score": 2,
+   "score_reason": "僅為小鼠與細胞的前臨床研究，摘要未提供樣本數或主要療效的絕對數值，難以判斷效果大小與精確度。對台灣大腸直腸外科目前無直接可執行的臨床價值，較適合IBD轉譯研究者閱讀。",
+   "relevance": "低度相關",
+   "relevance_why": "研究為營養代謝物的動物與細胞實驗，未涉及IBD病人的療效、安全性或外科處置。",
+   "novelty": "仍屬早期",
+   "one_liner": "在DSS結腸炎小鼠（數量未報）中，250 µM乙醇胺較未補充減輕病情，效果量未報。",
+   "action": "目前不需改變做法；勿據此對IBD病人常規補充乙醇胺，尚無人體療效與安全性資料。",
+   "pico": {
+    "P": "DSS誘導結腸炎的C57BL/6小鼠，以及TNF-α刺激的Caco-2細胞；小鼠數量與細胞實驗重複次數未報。",
+    "I": "小鼠全研究期間飲用含250 µM EA的飲水；細胞接受EA處理，濃度未報。",
+    "C": "小鼠飲水不添加EA；細胞比較為單獨TNF-α刺激。",
+    "O": "摘要未指定主要與次要結果層級；評估疾病活動度、結腸損傷、死亡、屏障相關參數、內源性大麻素相關參數及發炎訊號。"
+   },
+   "effects": [],
+   "key_numbers": [
+    "EA飲水濃度250 µM；小鼠樣本數未報",
+    "EA組未觀察到死亡；對照組死亡數未報",
+    "ZO-1增加與血清LPS降低均未達顯著，p=0.08"
+   ],
+   "cautions": [
+    "小鼠與細胞結果不能直接推論人體療效或安全性。",
+    "病情改善卻伴p65與促發炎mRNA上升，機轉非單純抗發炎。",
+    "未報樣本數、主要療效絕對值及信賴區間，難判效果大小。"
+   ],
+   "unassessable": [
+    "動物隨機分組方式與分配隱蔽",
+    "研究執行與結果評估是否採盲法",
+    "樣本數估算、各組數量及細胞實驗重複次數",
+    "動物退出、排除與缺失資料處理，以及是否依原分組分析",
+    "DSS濃度、EA實際攝取量與研究期間",
+    "預先指定的主要結果、研究註冊及多重比較處理",
+    "利益衝突與資金來源",
+    "人體有效劑量、療效、安全性及成本效益"
+   ],
+   "context_verdict": "延伸前作",
+   "context": "前兩篇Curcumol研究同樣以DSS結腸炎模型探討疾病改善與腸道屏障，本篇將探索延伸至不同代謝物EA及內源性大麻素相關反應。介入物與訊號路徑不同，不能視為對Curcumol或miR-29a／膽酸機轉的直接驗證；這些研究均仍屬前臨床證據。",
+   "summary_provider": "openai",
+   "summary_model": "gpt-6.1-sol",
+   "summary_usage": {
+    "input_tokens": 3232,
+    "input_tokens_details": {
+     "cache_write_tokens": 3229,
+     "cache_write_tokens_details": {
+      "ttl_12h_tokens": 0,
+      "ttl_30m_tokens": 3229
+     },
+     "cached_tokens": 0
+    },
+    "output_tokens": 1782,
+    "output_tokens_details": {
+     "reasoning_tokens": 385
+    },
+    "total_tokens": 5014
+   },
+   "added_at": "2026-12-12T19:45:59+08:00"
+  },
+  {
+   "pmid": "43164831",
+   "title": "Associations of Self-Disclosure and Sleep Efficiency Among Couples Coping With Cancer: A Dyadic Diary Study",
+   "journal": "Psychooncology",
+   "journal_full": "Psycho-oncology",
+   "issn": "1099-1611",
+   "issn_linking": "1057-9249",
+   "impact_factor": 3.9,
+   "if_year": "2026",
+   "year": "2026",
+   "month": "Dec",
+   "doi": "10.1139/apnm-2020-0032",
+   "ptype": "Journal Article",
+   "ptype_list": [],
+   "authors": "Kim Y, Tsai T, Carver C, Zeitzer J",
+   "abstract": "BACKGROUND: Coping with cancer often involves interpersonal processes within close relationships. Disclosing thoughts and feelings to a significant other can reduce stress and facilitate better sleep.\nAIMS: This study examined the extent to which average levels and daily variability in self-disclosure were associated with one's own and their bed-partner's sleep among couples coping with cancer.\nMETHODS: Patients with colorectal cancer and their spousal caregivers (N = 146 dyads; M = 56.1 years old; 34% female patients; 63% Hispanic; 73% with advanced cancer; 7 months post-diagnosis) reported self-disclosure each evening and sleep patterns each morning for 14 consecutive days. Within-person average and day-to-day variability in self-disclosure and sleep efficiency across days were calculated. Age, gender, and cancer stage were covariates.\nRESULTS: On average, both patients and caregivers reported moderate levels of self-disclosure and poor sleep efficiency. Actor Partner Interdependence Modeling revealed that both patients' variability in self-disclosure and caregivers' average and variable levels of self-disclosure were associated with variability in patients' sleep efficiency (|β| ≥ 0.174, p ≤ 0.045), whereas caregivers' self-disclosure was associated primarily with caregivers' own average sleep efficiency (β = 0.209, p = 0.022).\nCONCLUSIONS: Findings highlight the differential roles of average levels and day-to-day variability of self-disclosure in sleep health. Findings inform the development of dyadic sleep interventions that address both adult patients with cancer and their sleep-partner caregivers and incorporate effective communication strategies to ultimately promote health and well-being among individuals and couples coping with cancer.",
+   "watched": [],
+   "related": [
+    {
+     "pmid": "42377336",
+     "date": "2026-06-30",
+     "title_zh": "描述波多黎各成年發炎性腸道疾病（IBD）患者之睡眠與身體活動模式",
+     "score": 1,
+     "one_liner": "在48名波多黎各IBD患者中，描述其身體活動與睡眠特徵，發現睡眠時間短且與BMI呈負相關。",
+     "sim": 0.157
+    },
+    {
+     "pmid": "42387325",
+     "date": "2026-07-02",
+     "title_zh": "自我揭露與社會支持在大腸直腸癌術後病人自覺負擔與獲益發現關係中的中介角色",
+     "score": 3,
+     "one_liner": "在165名大腸直腸癌術後病人中，發現自覺負擔與獲益發現負相關(r=-0.687)，社會支持與自我揭露中介約57.6%總效應。",
+     "sim": 0.154
+    }
+   ],
+   "title_zh": "癌症因應伴侶之自我揭露與睡眠效率的關聯：雙人日誌研究",
+   "abstract_zh": "背景：因應癌症常涉及親密關係中的人際互動歷程。向重要他人揭露想法與感受，可能減輕壓力並促進更好的睡眠。\n目的：本研究檢視，在因應癌症的伴侶中，自我揭露的平均程度與每日變異，與自身及同床伴侶睡眠之間的關聯程度。\n方法：大腸直腸癌病人及其配偶照顧者（共146對；平均年齡56.1歲；病人中34%為女性；63%為西班牙裔；73%為晚期癌症；診斷後7個月）連續14天，每晚回報自我揭露情形，並於每天早晨回報睡眠型態。研究計算各個人在多日間自我揭露及睡眠效率的平均值與逐日變異。共變項包括年齡、性別與癌症分期。\n結果：整體而言，病人與照顧者均回報中等程度的自我揭露及不佳的睡眠效率。行動者－伴侶相互依存模型顯示，病人自我揭露的變異，以及照顧者自我揭露的平均程度與變異，均與病人睡眠效率的變異相關（|β| ≥ 0.174，p ≤ 0.045）；照顧者的自我揭露則主要與照顧者自身的平均睡眠效率相關（β = 0.209，p = 0.022）。\n結論：研究結果凸顯，自我揭露的平均程度與逐日變異，在睡眠健康上具有不同作用。這些發現可為雙人睡眠介入的發展提供參考：同時涵蓋成人癌症病人及其同床伴侶照顧者，並納入有效溝通策略，最終促進因應癌症之個人與伴侶的健康及福祉。",
+   "evidence_level": "前瞻性世代",
+   "score": 3,
+   "score_reason": "連續14天的雙人日誌與相互依存模型能呈現伴侶間關聯，但仍是觀察性資料，未證明溝通介入可改善睡眠。對台灣大腸直腸癌支持性照護有參考價值，對外科處置的直接影響有限。",
+   "relevance": "中度相關",
+   "relevance_why": "研究對象為大腸直腸癌病人與配偶，但終點是心理溝通與睡眠效率，而非手術或腫瘤治療成效。",
+   "novelty": "仍屬早期",
+   "one_liner": "在146對癌症伴侶中，比較自我揭露程度與變異，發現照顧者揭露與自身睡眠效率相關（β=0.209）。",
+   "action": "目前不需改變做法；對合併睡眠困擾的大腸直腸癌病人，勿將此關聯視為溝通介入有效的證據。",
+   "pico": {
+    "P": "146對大腸直腸癌病人及配偶照顧者；平均56.1歲，73%為晚期癌症，診斷後7個月。",
+    "I": "連續14天日誌記錄的自我揭露平均程度與逐日變異。",
+    "C": "無對照組；以連續變項分析自身及伴侶間的關聯。",
+    "O": "病人與照顧者睡眠效率的平均值及逐日變異；摘要未區分主要與次要終點。"
+   },
+   "effects": [],
+   "key_numbers": [
+    "146對伴侶連續記錄14天；73%為晚期癌症",
+    "照顧者揭露與自身睡眠效率：β=0.209，p=0.022",
+    "揭露與病人睡眠變異：|β|≥0.174，p≤0.045"
+   ],
+   "cautions": [
+    "觀察性關聯無法證明增加自我揭露能改善睡眠，亦可能有反向因果。",
+    "僅14天自陳睡眠效率，不能外推長期睡眠或癌症治療成效。",
+    "僅報迴歸係數與p值，無信賴區間及睡眠改善絕對幅度。"
+   ],
+   "unassessable": [
+    "收案方式、研究場域與納入排除條件",
+    "日誌完成率、失訪情形及遺漏資料處理",
+    "自我揭露與睡眠效率的量測工具、計算方式及效度",
+    "睡眠與自我揭露的時間先後及延遲效應分析",
+    "疼痛、藥物、情緒及治療狀態等潛在混雜控制",
+    "迴歸係數是否標準化、完整模型及多重比較處理",
+    "研究註冊、預先指定分析、資金來源與利益衝突"
+   ],
+   "context_verdict": "延伸前作",
+   "context": "先前165名大腸直腸癌術後病人的研究，探討自我揭露、社會支持與心理負擔及獲益發現的關聯；本篇延伸至病人與配偶的雙人互動及每日睡眠變化。兩篇終點與設計不同，不能視為互相驗證，也都未證明提高自我揭露具有介入療效。",
+   "summary_provider": "openai",
+   "summary_model": "gpt-6.1-sol",
+   "summary_usage": {
+    "input_tokens": 3064,
+    "input_tokens_details": {
+     "cache_write_tokens": 3061,
+     "cache_write_tokens_details": {
+      "ttl_12h_tokens": 0,
+      "ttl_30m_tokens": 3061
+     },
+     "cached_tokens": 0
+    },
+    "output_tokens": 1626,
+    "output_tokens_details": {
+     "reasoning_tokens": 228
+    },
+    "total_tokens": 4690
+   },
+   "added_at": "2026-12-12T19:45:59+08:00"
+  },
+  {
+   "pmid": "43164779",
+   "title": "Saline-Immersion Versus Traction-Assisted Endoscopic Submucosal Dissection as Initial Strategies for Large Non-Pedunculated Colorectal Polyps: A Retrospective Multicentre Target Trial Emulation",
+   "journal": "United European Gastroenterol J",
+   "journal_full": "United European gastroenterology journal",
+   "issn": "2050-6414",
+   "issn_linking": "2050-6406",
+   "impact_factor": 6.4,
+   "if_year": "2026",
+   "year": "2026",
+   "month": "Dec",
+   "doi": "10.1055/a-2723-1869",
+   "ptype": "Multicenter Study, Comparative Study",
+   "ptype_list": [
+    "Multicenter Study",
+    "Comparative Study"
+   ],
+   "authors": "Calabrese G, Maresca R, Bonacci L, Mandarino F, Rovedatti L, Spychalski M",
+   "abstract": "INTRODUCTION: Saline-immersion/irrigation technique-assisted ESD (SITE-ESD) and traction-assisted ESD (T-ESD) are increasingly used for large non-pedunculated colorectal polyps (LNPCPs), but direct comparative evidence remains limited. We compared dissection speed and clinical outcomes between SITE-ESD and T-ESD using a multicentre target trial emulation.\nMETHODS: We conducted a multicentre retrospective target trial emulation including consecutive colorectal LNPCPs treated by ESD between January 2023 and February 2026 at expert centres with established experience in both techniques. Patients were classified according to the initial strategy at time zero. The primary outcome was dissection speed, analysed as the weighted average treatment effect using inverse probability of treatment weighting with truncated weights. Secondary efficacy and safety outcomes were assessed in the intention-to-treat (ITT) population and non-switcher sensitivity (NS) analysis.\nRESULTS: Among 1230 screened patients, 300 were included: 202 assigned to SITE-ESD and 98 to T-ESD. After weighting, the covariate balance was adequate. In the weighted ITT analysis, dissection speed did not differ significantly between SITE-ESD and T-ESD (21.50 vs. 20.24 mm2/min; mean difference +1.26 mm2/min, 95% CI -1.53 to 4.06; p = 0.376). R0 resection and oncological curative resection were also comparable. Intraprocedural bleeding was less frequent with SITE-ESD (1.9% vs. 6.5%; p = 0.047), whereas switching was more frequent after an initial SITE-ESD strategy (33.7% vs. 5.1%; p < 0.001). NS findings were broadly consistent.\nCONCLUSIONS: In this multicentre target trial emulation, initial SITE-ESD and T-ESD achieved comparable dissection speed and efficacy for LNPCPs. SITE-ESD may reduce clinically relevant intraprocedural bleeding but more frequently requires step-up traction, supporting its role as a flexible initial platform.",
+   "watched": [],
+   "related": [
+    {
+     "pmid": "42642167",
+     "date": "2026-08-27",
+     "title_zh": "大型無蒂型大腸直腸息肉之內視鏡治療：黏膜切除、黏膜下切除、熱刀與冷刀技術",
+     "score": 5,
+     "one_liner": "本綜述整理大型無蒂大腸息肉的內視鏡切除技術（EMR/ESD/熱刀/冷刀），強調正確評估可減少不必要外科轉介。",
+     "sim": 0.166
+    },
+    {
+     "pmid": "42609137",
+     "date": "2026-08-19",
+     "title_zh": "內視鏡黏膜下剝離術（ESD）治療發炎性腸道疾病（IBD）相關大腸直腸腫瘤之療效、安全性與預後：亞洲與西方族群比較之系統性回顧與統合分析",
+     "score": 5,
+     "one_liner": "在565名IBD相關大腸直腸腫瘤病患（732病灶、20篇研究）中，統合分析ESD治療結果，發現治癒性切除率83.9%、13.3%需追加手術。",
+     "sim": 0.163
+    },
+    {
+     "pmid": "42609137",
+     "date": "2026-08-20",
+     "title_zh": "內視鏡黏膜下剝離術（ESD）治療發炎性腸道疾病相關大腸直腸腫瘤之療效、安全性與預後：亞洲與西方結果比較之系統性回顧與統合分析",
+     "score": 5,
+     "one_liner": "在565名IBD患者、732處病灶接受ESD的統合分析中，根治性切除率83.9%，追加手術需求13.3%，局部復發5.3%，亞洲與西方無差異。",
+     "sim": 0.163
+    }
+   ],
+   "title_zh": "大型無蒂型大腸直腸息肉的初始治療策略：鹽水浸泡與牽引輔助ESD之多中心回溯性目標試驗模擬",
+   "abstract_zh": "前言：鹽水浸泡／沖洗技術輔助ESD（SITE-ESD）與牽引輔助ESD（T-ESD）日益廣泛用於大型無蒂型大腸直腸息肉（LNPCPs），但直接比較的證據仍有限。我們利用多中心目標試驗模擬，比較SITE-ESD與T-ESD的剝離速度及臨床結果。\n方法：本研究為多中心回溯性目標試驗模擬，納入2023年1月至2026年2月間，在對兩種技術皆具成熟經驗的專家中心，連續接受ESD治療的大型無蒂型大腸直腸息肉病例。患者依時間零點的初始策略分類。主要結果為剝離速度，使用截尾權重的治療逆機率加權法，估計加權平均治療效果。次要療效與安全性結果則於意向治療（ITT）族群及未轉換策略者敏感度（NS）分析中評估。\n結果：在接受篩選的1230名患者中，300名納入研究：202名歸入SITE-ESD組，98名歸入T-ESD組。加權後，共變項達到適當平衡。在加權ITT分析中，SITE-ESD與T-ESD的剝離速度未達統計顯著差異（21.50 vs. 20.24 mm²/min；平均差+1.26 mm²/min，95% CI −1.53至4.06；p=0.376）。R0切除率與腫瘤學治癒性切除率亦相近。SITE-ESD的術中出血較少（1.9% vs. 6.5%；p=0.047），但初始採SITE-ESD策略後的策略轉換較頻繁（33.7% vs. 5.1%；p<0.001）。NS分析結果大致一致。\n結論：在這項多中心目標試驗模擬中，初始採SITE-ESD與T-ESD治療LNPCPs，達到相近的剝離速度與療效。SITE-ESD可能減少具臨床意義的術中出血，但較常需要升級採用牽引，支持其作為彈性初始操作平台的角色。",
+   "evidence_level": "回溯性研究",
+   "score": 6,
+   "score_reason": "多中心、加權分析且直接比較兩種ESD策略，值得執行進階內視鏡切除的團隊讀全文。但非隨機分組、策略轉換率差異大，出血優勢仍不足以支持全面更換策略。",
+   "relevance": "高度相關",
+   "relevance_why": "直接涉及大型大腸直腸息肉的ESD技術選擇、術中出血與追加牽引需求。",
+   "novelty": "結果為陰性",
+   "one_liner": "300名大型無蒂息肉患者，鹽水較牽引ESD剝離速度無顯著差異（差1.26 mm²/min）。",
+   "action": "目前不需改變大型無蒂息肉的ESD策略；速度未見優勢，出血較少仍待更強證據確認。",
+   "pico": {
+    "P": "專家中心接受ESD的大型無蒂型大腸直腸息肉患者；篩選1230名、納入300名。",
+    "I": "初始採鹽水浸泡／沖洗技術輔助ESD（SITE-ESD），202名。",
+    "C": "初始採牽引輔助ESD（T-ESD），98名。",
+    "O": "主要結果：剝離速度；次要結果：療效與安全性，包括R0切除、腫瘤學治癒性切除、術中出血及策略轉換。"
+   },
+   "effects": [
+    {
+     "outcome": "術中出血",
+     "ok": true,
+     "i_label": "SITE-ESD",
+     "c_label": "T-ESD",
+     "i_rate": 1.9,
+     "c_rate": 6.5,
+     "i_raw": null,
+     "c_raw": null,
+     "arr": 4.6,
+     "benefit": true,
+     "event_bad": true,
+     "nnt": 22,
+     "kind": "NNT",
+     "note": ""
+    },
+    {
+     "outcome": "初始策略轉換",
+     "ok": true,
+     "i_label": "SITE-ESD",
+     "c_label": "T-ESD",
+     "i_rate": 33.7,
+     "c_rate": 5.1,
+     "i_raw": null,
+     "c_raw": null,
+     "arr": 28.6,
+     "benefit": false,
+     "event_bad": true,
+     "nnt": 3,
+     "kind": "NNH",
+     "note": ""
+    }
+   ],
+   "key_numbers": [
+    "剝離速度21.50 vs 20.24 mm²/min，p=0.376",
+    "術中出血1.9% vs 6.5%，p=0.047",
+    "策略轉換33.7% vs 5.1%，p<0.001"
+   ],
+   "cautions": [
+    "回溯性分組即使加權，仍可能有殘餘混雜與選擇偏誤。",
+    "主終點為操作效率；未達顯著差異不代表兩策略等效。",
+    "出血差異p=0.047但未報信賴區間；策略轉換率差異大。"
+   ],
+   "unassessable": [
+    "1230名篩選者中僅300名納入的具體排除原因",
+    "加權所納入的共變項、權重截尾門檻與平衡診斷細節",
+    "結果評估者是否盲化",
+    "ITT分析中策略轉換與缺失資料的具體處理方式",
+    "術中出血的定義、嚴重度與處置需求",
+    "出血百分比的加權方式、實際事件數與信賴區間",
+    "R0及腫瘤學治癒性切除的絕對數值與信賴區間",
+    "失訪率、長期復發與其他安全性結果",
+    "研究註冊、預先指定分析計畫與多重比較處理",
+    "資金來源、利益衝突與成本分析"
+   ],
+   "context_verdict": "延伸前作",
+   "context": "先前大型無蒂型大腸直腸息肉的內視鏡治療綜述整理了EMR、ESD與冷熱刀技術；本研究進一步直接比較兩種ESD初始輔助策略，補上操作效率與術中安全性的比較資料。另兩篇IBD相關腫瘤ESD統合分析的族群與比較問題不同，不能據此相互驗證效果。",
+   "summary_provider": "openai",
+   "summary_model": "gpt-6.1-sol",
+   "summary_usage": {
+    "input_tokens": 3400,
+    "input_tokens_details": {
+     "cache_write_tokens": 3397,
+     "cache_write_tokens_details": {
+      "ttl_12h_tokens": 0,
+      "ttl_30m_tokens": 3397
+     },
+     "cached_tokens": 0
+    },
+    "output_tokens": 2128,
+    "output_tokens_details": {
+     "reasoning_tokens": 398
+    },
+    "total_tokens": 5528
+   },
+   "added_at": "2026-12-12T19:45:57+08:00"
+  },
+  {
+   "pmid": "43161861",
+   "title": "Catalytic nanozymes for ulcerative colitis: harnessing immune-redox crosstalk for mucosal healing and disease remission",
+   "journal": "J Nanobiotechnology",
+   "journal_full": "Journal of nanobiotechnology",
+   "issn": "1477-3155",
+   "issn_linking": "1477-3155",
+   "impact_factor": null,
+   "if_year": "2026",
+   "year": "2026",
+   "month": "Sep",
+   "doi": "10.1021/acsnano.3c04378",
+   "ptype": "Review",
+   "ptype_list": [
+    "Review"
+   ],
+   "authors": "Liu D, Li Y, Li Y, Yang L, Khan M, Zhang K",
+   "abstract": "Ulcerative colitis (UC) is a chronic inflammatory bowel disease (IBD) characterized by disruption of the epithelial barrier, immune dysregulation, oxidative stress, and persistent mucosal inflammation. Although current therapies, including biologics and small-molecule agents, have improved disease management, many patients experience inadequate responses, adverse effects, and disease recurrence. Growing evidence indicates that immune dysfunction and redox imbalance form an interconnected pathogenic network that drives disease progression, highlighting the need for therapies that can simultaneously target both processes. Nanozymes, a class of nanomaterials with intrinsic enzyme-mimetic catalytic activity, have emerged as promising therapeutic platforms for catalytic medicine. Through superoxide dismutase (SOD), catalase (CAT), peroxidase, and glutathione peroxidase (GSH-Px)-like activities, nanozymes efficiently eliminate reactive oxygen species (ROS) and reactive nitrogen species (RNS), restore redox homeostasis, and protect intestinal barrier integrity. In addition to their antioxidant functions, specific nanozyme formulations have been shown to modulate macrophage polarization, attenuate inflammatory cytokine production, regulate innate and adaptive immune responses, and promote mucosal healing in preclinical UC models. Recent advances in catalytic optimization, stimuli-responsive systems, biomimetic engineering, and colon-targeted delivery have further enhanced their therapeutic potential. This review summarizes the role of immune-redox crosstalk in UC, discusses nanozyme classifications and mechanisms of action, highlights emerging engineering strategies, and evaluates current preclinical progress and translational challenges in this field. Nanozyme-based catalytic medicine represents a promising preclinical strategy that may contribute to durable remission and restore intestinal homeostasis in experimental models of UC. However, clinical translation requires further validation of long-term efficacy and safety.",
+   "watched": [],
+   "related": [
+    {
+     "pmid": "42322270",
+     "date": "2026-06-21",
+     "title_zh": "負載Sulfasalazine與鈰離子之聚合體囊泡增強RONS清除能力與大腸黏膜修復以改善實驗性大腸炎",
+     "score": 2,
+     "one_liner": "在小鼠急性與慢性大腸炎模型中，測試SSZ/Ce-Some奈米囊泡，發現可清除RONS並改善黏膜發炎與屏障完整性。",
+     "sim": 0.238
+    },
+    {
+     "pmid": "42909261",
+     "date": "2026-10-24",
+     "title_zh": "工程化細胞外囊泡用於發炎性腸道疾病與結腸炎相關大腸直腸癌：從治療創新到臨床轉譯",
+     "score": 2,
+     "one_liner": "本文綜述工程化EV於IBD與CAC的治療策略，未報人數、直接比較或臨床效益數值。",
+     "sim": 0.218
+    },
+    {
+     "pmid": "42909261",
+     "date": "2026-10-25",
+     "title_zh": "工程化細胞外囊泡用於發炎性腸道疾病與結腸炎相關大腸直腸癌：從治療創新到臨床轉譯",
+     "score": 2,
+     "one_liner": "本文綜述工程化EV於IBD與CAC的治療策略，未報人數、直接比較或臨床效益數值。",
+     "sim": 0.218
+    }
+   ],
+   "title_zh": "用於潰瘍性結腸炎的催化奈米酶：運用免疫—氧化還原交互作用促進黏膜癒合與疾病緩解",
+   "abstract_zh": "潰瘍性結腸炎（UC）是一種慢性發炎性腸道疾病（IBD），其特徵為上皮屏障受損、免疫失調、氧化壓力及持續性黏膜發炎。儘管包括生物製劑與小分子藥物在內的現行療法已改善疾病管理，許多病人仍面臨治療反應不足、不良反應及疾病復發。愈來愈多證據顯示，免疫功能異常與氧化還原失衡構成相互連結的致病網絡，推動疾病進展，凸顯同時針對這兩項過程進行治療的必要性。奈米酶是一類具有內在仿酵素催化活性的奈米材料，已成為催化醫學中極具潛力的治療平台。奈米酶透過類似超氧化物歧化酶（SOD）、過氧化氫酶（CAT）、過氧化酶及穀胱甘肽過氧化酶（GSH-Px）的活性，有效清除活性氧物種（ROS）與活性氮物種（RNS），恢復氧化還原恆定，並保護腸道屏障完整性。除了抗氧化功能外，特定奈米酶配方也已在臨床前UC模型中顯示，能調節巨噬細胞極化、減少發炎性細胞激素生成、調控先天與適應性免疫反應，並促進黏膜癒合。近期在催化最佳化、刺激反應型系統、仿生工程及結腸標靶遞送方面的進展，進一步提升了其治療潛力。本綜述總結免疫—氧化還原交互作用在UC中的角色，討論奈米酶的分類與作用機轉，重點介紹新興工程策略，並評估此領域目前的臨床前進展與轉譯挑戰。以奈米酶為基礎的催化醫學是一項具潛力的臨床前策略，可能有助於在UC實驗模型中達成持久緩解並恢復腸道恆定。然而，臨床轉譯仍須進一步驗證其長期療效與安全性。",
+   "evidence_level": "綜述",
+   "score": 2,
+   "score_reason": "摘要為臨床前機轉與材料工程綜述，未提供可量化的比較效果，也無法評估文獻選取完整性。對台灣大腸直腸外科即時決策幫助有限，較適合有奈米材料或IBD轉譯研究需求者讀全文。",
+   "relevance": "低度相關",
+   "relevance_why": "雖以UC為主題，但聚焦臨床前奈米材料治療，未提供人體療效或外科處置證據。",
+   "novelty": "仍屬早期",
+   "one_liner": "本篇綜述UC臨床前奈米酶研究，未報樣本數或兩組比較數據，探討免疫調節與黏膜修復潛力。",
+   "action": "目前不需改變做法；對UC病人勿據此調整藥物或手術時機，摘要未提供人體療效與安全性數據。",
+   "pico": {
+    "P": "UC臨床前實驗模型；摘要未報研究篇數、模型樣本數或人體受試者人數。",
+    "I": "具仿酵素催化活性的奈米酶，包含催化最佳化、刺激反應型、仿生及結腸標靶遞送策略。",
+    "C": "摘要未交代納入研究的比較組，亦未提供兩組直接比較結果。",
+    "O": "討論ROS／RNS清除、氧化還原恆定、免疫調節、腸道屏障完整性、黏膜癒合及疾病緩解；未指定主要與次要結果。"
+   },
+   "effects": [],
+   "key_numbers": [
+    "納入研究篇數與實驗樣本數：摘要未提供。",
+    "黏膜癒合與疾病緩解絕對率：摘要未提供。",
+    "陰性結果、效應量及信賴區間：摘要未提供。"
+   ],
+   "cautions": [
+    "臨床前機轉與黏膜修復訊號，不能等同人體持久緩解。",
+    "未報樣本數、兩組絕對效果或信賴區間，無法判斷效益大小。",
+    "摘要未交代檢索與選文方法，無法排除偏重正向研究。"
+   ],
+   "unassessable": [
+    "文獻檢索策略、納入排除標準及研究品質評讀方法",
+    "納入研究的樣本數、對照設計、隨機化、分配隱藏及盲法",
+    "納入研究的失訪或樣本排除情形，以及ITT是否適用與執行",
+    "研究或綜述計畫註冊情形",
+    "利益衝突與資金來源",
+    "奈米酶劑量、組織分布、清除、長期毒性及製程一致性",
+    "人體長期療效、安全性及成本效益"
+   ],
+   "context_verdict": "延伸前作",
+   "context": "先前SSZ/Ce-Some研究在小鼠結腸炎模型探討RONS清除與黏膜屏障修復，本篇則將相近的氧化還原治療概念擴展至奈米酶催化、免疫調節及遞送工程。相較工程化細胞外囊泡綜述，本篇聚焦不同材料平台；兩者皆屬轉譯研究脈絡，不能視為新增人體療效驗證。",
+   "summary_provider": "openai",
+   "summary_model": "gpt-6.1-sol",
+   "summary_usage": {
+    "input_tokens": 3181,
+    "input_tokens_details": {
+     "cache_write_tokens": 3178,
+     "cache_write_tokens_details": {
+      "ttl_12h_tokens": 0,
+      "ttl_30m_tokens": 3178
+     },
+     "cached_tokens": 0
+    },
+    "output_tokens": 1634,
+    "output_tokens_details": {
+     "reasoning_tokens": 117
+    },
+    "total_tokens": 4815
+   },
+   "added_at": "2026-12-12T19:45:57+08:00"
+  }
+ ]
+}
