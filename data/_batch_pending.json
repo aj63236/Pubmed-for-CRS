@@ -1,224 +1,295 @@
 {
- "batch_id": "batch_6b1bde1d248481909490e64b4ea2dddc",
- "date": "2026-12-11",
- "submitted_at": "2026-12-11T19:27:19+08:00",
+ "batch_id": null,
+ "date": "2026-12-12",
+ "submitted_at": "2026-12-12T19:45:59+08:00",
  "provider": "openai",
  "model": "gpt-6.1-sol",
  "papers": [
   {
-   "pmid": "43164779",
-   "title": "Saline-Immersion Versus Traction-Assisted Endoscopic Submucosal Dissection as Initial Strategies for Large Non-Pedunculated Colorectal Polyps: A Retrospective Multicentre Target Trial Emulation",
-   "journal": "United European Gastroenterol J",
-   "journal_full": "United European gastroenterology journal",
-   "issn": "2050-6414",
-   "issn_linking": "2050-6406",
-   "impact_factor": 6.4,
+   "pmid": "43167274",
+   "title": "Multi-ancestry genome-wide and transcriptome-wide association analyses identify new risk loci and genes for inflammatory bowel disease",
+   "journal": "Nat Commun",
+   "journal_full": "Nature communications",
+   "issn": "2041-1723",
+   "issn_linking": "2041-1723",
+   "impact_factor": null,
    "if_year": "2026",
    "year": "2026",
-   "month": "Dec",
-   "doi": "10.1055/a-2723-1869",
-   "ptype": "Multicenter Study, Comparative Study",
+   "month": "Nov",
+   "doi": "10.1074/mcp.M110.005397",
+   "ptype": "Meta-Analysis",
    "ptype_list": [
-    "Multicenter Study",
-    "Comparative Study"
+    "Meta-Analysis"
    ],
-   "authors": "Calabrese G, Maresca R, Bonacci L, Mandarino F, Rovedatti L, Spychalski M",
-   "abstract": "INTRODUCTION: Saline-immersion/irrigation technique-assisted ESD (SITE-ESD) and traction-assisted ESD (T-ESD) are increasingly used for large non-pedunculated colorectal polyps (LNPCPs), but direct comparative evidence remains limited. We compared dissection speed and clinical outcomes between SITE-ESD and T-ESD using a multicentre target trial emulation.\nMETHODS: We conducted a multicentre retrospective target trial emulation including consecutive colorectal LNPCPs treated by ESD between January 2023 and February 2026 at expert centres with established experience in both techniques. Patients were classified according to the initial strategy at time zero. The primary outcome was dissection speed, analysed as the weighted average treatment effect using inverse probability of treatment weighting with truncated weights. Secondary efficacy and safety outcomes were assessed in the intention-to-treat (ITT) population and non-switcher sensitivity (NS) analysis.\nRESULTS: Among 1230 screened patients, 300 were included: 202 assigned to SITE-ESD and 98 to T-ESD. After weighting, the covariate balance was adequate. In the weighted ITT analysis, dissection speed did not differ significantly between SITE-ESD and T-ESD (21.50 vs. 20.24 mm2/min; mean difference +1.26 mm2/min, 95% CI -1.53 to 4.06; p = 0.376). R0 resection and oncological curative resection were also comparable. Intraprocedural bleeding was less frequent with SITE-ESD (1.9% vs. 6.5%; p = 0.047), whereas switching was more frequent after an initial SITE-ESD strategy (33.7% vs. 5.1%; p < 0.001). NS findings were broadly consistent.\nCONCLUSIONS: In this multicentre target trial emulation, initial SITE-ESD and T-ESD achieved comparable dissection speed and efficacy for LNPCPs. SITE-ESD may reduce clinically relevant intraprocedural bleeding but more frequently requires step-up traction, supporting its role as a flexible initial platform.",
+   "authors": "Lyu L, Li Q, Li C, Dawwas G, Chen Y, Tao R",
+   "abstract": "To advance genetic understanding of inflammatory bowel disease (IBD), we conduct multi-ancestry genome-wide association studies (GWAS) meta-analyses of 63,415 cases of Europeans and East Asians, and identified 60 previously unreported susceptibility loci. Integrating multi-ancestry transcriptome-wide association studies (TWAS), cell type-specific TWAS, alternative splicing, and alternative polyadenylation analyses using RNA-sequencing data from normal colon tissues of 707 Europeans and 364 East Asians, we identify 441 candidate risk genes, including 324 not previously implicated by GWAS or TWAS, of which 291 were further supported by colocalization or summary-data-based Mendelian randomization analyses. These genes converge on pathways central to IBD pathogenesis (e.g., immune regulation), with over half showing transcriptional dysregulation supported by single-cell and spatial omics analyses. We further identify 44 druggable genes linked to 221 approved drugs or Phase II/III clinical-stage compounds. Our findings deepen the understanding of IBD genetics and provide insights for future research relevant to precision medicine for IBD.",
    "watched": [],
    "related": [
     {
-     "pmid": "42642167",
-     "date": "2026-08-27",
-     "title_zh": "大型無蒂型大腸直腸息肉之內視鏡治療：黏膜切除、黏膜下切除、熱刀與冷刀技術",
-     "score": 5,
-     "one_liner": "本綜述整理大型無蒂大腸息肉的內視鏡切除技術（EMR/ESD/熱刀/冷刀），強調正確評估可減少不必要外科轉介。",
-     "sim": 0.166
-    },
-    {
-     "pmid": "42609137",
-     "date": "2026-08-19",
-     "title_zh": "內視鏡黏膜下剝離術（ESD）治療發炎性腸道疾病（IBD）相關大腸直腸腫瘤之療效、安全性與預後：亞洲與西方族群比較之系統性回顧與統合分析",
-     "score": 5,
-     "one_liner": "在565名IBD相關大腸直腸腫瘤病患（732病灶、20篇研究）中，統合分析ESD治療結果，發現治癒性切除率83.9%、13.3%需追加手術。",
-     "sim": 0.159
-    },
-    {
-     "pmid": "42609137",
-     "date": "2026-08-20",
-     "title_zh": "內視鏡黏膜下剝離術（ESD）治療發炎性腸道疾病相關大腸直腸腫瘤之療效、安全性與預後：亞洲與西方結果比較之系統性回顧與統合分析",
-     "score": 5,
-     "one_liner": "在565名IBD患者、732處病灶接受ESD的統合分析中，根治性切除率83.9%，追加手術需求13.3%，局部復發5.3%，亞洲與西方無差異。",
-     "sim": 0.159
+     "pmid": "42700258",
+     "date": "2026-09-07",
+     "title_zh": "常見疾病與發炎性腸道疾病之因果關聯：全疾病範圍雙向孟德爾隨機化研究",
+     "score": 2,
+     "one_liner": "利用GSMR分析104種常見疾病與IBD雙向因果關係，發現38-52個疾病相關暴露，並鑑定RGS14、CARD9為共同致病基因。",
+     "sim": 0.207
     }
    ]
   },
   {
-   "pmid": "43158968",
-   "title": "Major Postoperative Morbidity After Short-Course Versus Long-Course Radiotherapy-Based Total Neoadjuvant Therapy for Locally Advanced Rectal Cancer: A Retrospective Propensity Score-Weighted Cohort Study",
-   "journal": "J Gastrointest Cancer",
-   "journal_full": "Journal of gastrointestinal cancer",
-   "issn": "1941-6636",
-   "issn_linking": "",
-   "impact_factor": 2.2,
+   "pmid": "43167446",
+   "title": "Oncologic impact of anastomotic leakage after curative rectal cancer resection: early vs. late leakage",
+   "journal": "Int J Colorectal Dis",
+   "journal_full": "International journal of colorectal disease",
+   "issn": "1432-1262",
+   "issn_linking": "0179-1958",
+   "impact_factor": 2.9,
    "if_year": "2026",
    "year": "2026",
-   "month": "Dec",
-   "doi": "10.1371/journal.pmed.0040296",
+   "month": "Sep",
+   "doi": "10.1007/s00384-026-05237-0",
    "ptype": "Comparative Study",
    "ptype_list": [
     "Comparative Study"
    ],
-   "authors": "Aguilar-Romero J, Vela-Sarmiento I, Lino-Silva L, Aguilar-Romero E, Melchor-Ruan J, Aguilar-Frasco J",
-   "abstract": "PURPOSE: To compare major postoperative morbidity after short-course radiotherapy (SCRT)-based versus long-course chemoradiotherapy (LCRT)-based total neoadjuvant therapy (TNT) for locally advanced rectal cancer.\nMETHODS: We performed a retrospective cohort study at a national tertiary cancer center between 2020 and 2025. The primary endpoint was Clavien-Dindo grade ≥III morbidity within 30 days after surgery. Stabilized inverse probability of treatment weighting (IPTW) used prespecified pretreatment characteristics, including categorical tumor location and baseline comorbidity.\nRESULTS: The final cohort comprised 191 patients: 134 received SCRT-based TNT and 57 received LCRT-based TNT. Major morbidity occurred in 27/134 (20.1%) and 6/57 (10.5%), respectively. After IPTW, weighted risks were 20.4% and 11.0% (risk difference 9.4 percentage points, bootstrap 95% CI -2.9 to 20.2; risk ratio 1.86, bootstrap 95% CI 0.86-6.31; OR 2.08, robust 95% CI 0.80-5.38; p=0.133).\nCONCLUSIONS: No statistically significant association between TNT strategy and 30-day major postoperative morbidity was detected after adjustment for measured pretreatment characteristics. Estimates remained imprecise and do not establish equivalence or exclude clinically relevant differences between strategies.",
+   "authors": "Kang J, Park I, Kim H, Lee C, Lee J, Kim C",
+   "abstract": "PURPOSE: To evaluate whether anastomotic leakage and its timing affect oncologic outcomes after curative rectal cancer surgery.\nMETHODS: We retrospectively analyzed patients with stage 0-III rectal adenocarcinoma undergoing curative resection with anastomosis during 2012-2020. Leakage was classified as early (EL; ≤ 30 days), late (LL; > 30 days), or no leakage (NL). Disease-free survival (DFS) and overall survival (OS) were evaluated using multivariable time-dependent Cox models with direct EL-LL comparisons. Local recurrence (LR) and distant metastasis (DM) were assessed using competing-risk methods.\nRESULTS: Among 4,338 patients, 140 developed leakages (EL, n = 71; LL, n = 69). Both EL and LL had significantly higher 5-year cumulative incidences of LR and DM than NL. In adjusted models, EL was associated with worse DFS (HR 1.64, 95% CI 1.10-2.43), whereas LL was not (HR 1.29, 95% CI 0.77-2.18). Both EL (HR 1.85, 95% CI 1.16-2.95) and LL (HR 1.99, 95% CI 1.16-3.42) were associated with worse OS. In direct adjusted comparisons using EL as the reference, LL did not differ significantly from EL for DFS (HR 0.79, 95% CI 0.41-1.51) or OS (HR 1.07, 95% CI 0.53-2.18).\nCONCLUSIONS: Anastomotic leakage was associated with adverse long-term oncologic outcomes. EL and LL showed higher cumulative incidences of LR and DM than NL. In time-dependent Cox analyses, both were associated with worse OS, whereas only EL was independently associated with worse DFS. After multivariable adjustment, DFS and OS did not differ significantly between EL and LL.",
    "watched": [],
    "related": [
     {
-     "pmid": "42955209",
-     "date": "2026-10-30",
-     "title_zh": "短程放射治療單獨使用或合併鞏固化療，相較於傳統長程同步化放療治療局部進展期直腸癌的療效與安全性：隨機對照試驗統合分析",
-     "score": 7,
-     "one_liner": "在3061名LARC病人的統合分析中，SCRT-TNT較標準LCCRT提高pCR（RR1.56）。",
-     "sim": 0.281
-    },
-    {
-     "pmid": "42955209",
-     "date": "2026-10-31",
-     "title_zh": "短程放射治療單獨使用或合併鞏固化療，相較於傳統長程同步化放療治療局部進展期直腸癌的療效與安全性：隨機對照試驗統合分析",
-     "score": 7,
-     "one_liner": "在3061名LARC病人的統合分析中，SCRT-TNT較標準LCCRT提高pCR（RR1.56）。",
-     "sim": 0.281
-    },
-    {
-     "pmid": "42506362",
-     "date": "2026-07-28",
-     "title_zh": "全直腸新輔助治療（TNT）與長療程放化療（LCRT）於局部進行性直腸癌之比較：真實世界腫瘤反應與臨床結局",
-     "score": 3,
-     "one_liner": "在110名LARC病人中，比較TNT與LCRT，pCR（18.5% vs 9.7%）與cCR（15.6% vs 6.4%）均無統計顯著差異（p=0.301、0.151）。",
-     "sim": 0.267
-    }
-   ]
-  },
-  {
-   "pmid": "43155361",
-   "title": "Integrating proteomics and metabolomics for diagnostic classification along the colitis-colorectal cancer continuum",
-   "journal": "Mol Biomed",
-   "journal_full": "Molecular biomedicine",
-   "issn": "2662-8651",
-   "issn_linking": "2662-8651",
-   "impact_factor": 13.0,
-   "if_year": "2026",
-   "year": "2026",
-   "month": "Dec",
-   "doi": "10.1021/ac051632c",
-   "ptype": "Journal Article",
-   "ptype_list": [],
-   "authors": "Zhou B, Lu L, Li S, Liu J, Pan J, Sun Q",
-   "abstract": "Accurate differentiation of colorectal cancer (CRC) from healthy controls (HC) and ulcerative colitis (UC) patients remains challenging. To develop and validate a model for early CRC detection and for distinguishing UC from CRC, we carried out a cross-sectional study (2023-2025) included 544 participants: 71 HC, 65 UC, and 71 CRC (discovery cohort), with two validation cohorts comprising 30 HC, 34 UC, and 37 CRC (validation cohort 1), and 85 HC, 74 UC, and 77 CRC (validation cohort 2). Serum samples underwent high-throughput proteomics and metabolomics to identify graded changes during HC-UC-CRC progression. Analysis revealed progressively upregulated proteins, including colony-stimulating factor 1 (CSF1), and downregulated lipid-transport proteins such as apolipoprotein A-IV (APOA4) and apolipoprotein C-III (APOC3). Metabolomic data showed reduced lipid metabolism products, particularly lysophosphatidic acids (LysoPA). The differential proteins and metabolites exhibited integrative associations and co-contributions to the development of CRC. The biomarker model achieved high accuracy (AUC = 0.992 for HC vs. CRC, AUC = 0.937 for UC vs. CRC, AUC = 0.860 for HC vs. UC) in the discovery cohort and was validated in independent cohorts. This study provides a serum signature of the HC-UC-CRC inflammatory-metabolic continuum and constructs a promising tool for CRC detection and differential diagnosis along this continuum.",
-   "watched": [],
-   "related": [
-    {
-     "pmid": "42365416",
-     "date": "2026-06-28",
-     "title_zh": "整合血漿代謝組學與蛋白質組學分析揭示大腸直腸癌濕熱瘀毒證的生物學特徵",
-     "score": 2,
-     "one_liner": "在40名CRC濕熱瘀毒證、40名CRC非此證及40名健康人中，整合蛋白質/代謝組學建立診斷模型，準確率93.33%、敏感度80%、特異度100%。",
-     "sim": 0.196
-    }
-   ]
-  },
-  {
-   "pmid": "43159085",
-   "title": "Symptoms and Presentation of Early- and Late-Onset Colorectal Cancer Using AI-Based Data Extraction",
-   "journal": "JAMA Netw Open",
-   "journal_full": "JAMA network open",
-   "issn": "2574-3805",
-   "issn_linking": "2574-3805",
-   "impact_factor": 11.7,
-   "if_year": "2026",
-   "year": "2026",
-   "month": "Dec",
-   "doi": "10.1016/j.cgh.2023.11.040",
-   "ptype": "Journal Article",
-   "ptype_list": [],
-   "authors": "Correa Cautino S, Osterlund E, Yousef M, Martin-Cullell B, Payapwattanawong S, Agrawal N",
-   "abstract": "IMPORTANCE: Colorectal cancer (CRC) incidence is rising among younger adults, yet mode of presentation and symptom profiles across age groups remain incompletely characterized despite their importance for early detection and outcomes. Large language models (LLMs) may automate medical record review and enable large-scale data analysis.\nOBJECTIVE: To characterize mode of presentation and symptoms at CRC diagnosis across age groups; temporal trends over 35 years; and screening detection before and after the 2021 US Preventive Services Task Force (USPSTF) guideline update, which lowered the screening age to 45 years.\nDESIGN, SETTING, AND PARTICIPANTS: This retrospective cohort study examined health records of patients diagnosed with CRC between January 1, 1990, and April 18, 2025, at a single US cancer center.\nEXPOSURE: Age at diagnosis categorized as early-onset CRC (EOCRC) (aged <50 years) vs late-onset CRC (LOCRC) (aged ≥50 years), with secondary analyses using stratified age groups.\nMAIN OUTCOMES AND MEASURES: Mode of presentation (symptomatic, emergency, screening, incidental, not documented) and symptoms classified using an LLM validated against manual medical record review.\nRESULTS: Of 41 152 patients included (median [range] age, 57 [6-98] years, 57.2% male), 11 806 patients (28.7%) had EOCRC and 29 346 (71.3%) had LOCRC at diagnosis, and 30 353 (73.8%) had a documented mode of presentation. Classification by LLM required 29.8 hours compared with an estimated 638 hours for manual abstraction. Symptomatic presentation predominated in both groups but was more frequent in EOCRC (odds ratio [OR], 1.36 [95% CI, 1.29-1.44]; P < .001). Early-onset CRC had higher odds of symptomatic or emergency presentation compared with LOCRC (OR, 3.16 [95% CI, 2.86-3.48]; P < .001), largely reflecting less frequent screening detection (OR, 0.24 [95% CI, 0.21-0.27]; P < .001). Emergency and screening presentations had the shortest and longest overall survival across age and stage subgroups. Abdominal or rectal pain (OR, 1.49 [95% CI, 1.41-1.57]; P < .001) and bleeding-related symptoms (OR, 1.25 [95% CI, 1.19-1.32]; P < .001) were more prevalent in EOCRC. Screening detection among patients aged 45 to 49 years increased sharply after the 2021 USPSTF guideline update from 107 of 3029 (3.5%) to 69 of 420 (16.4%) (P < .001), reaching the older population within 4 years (48 of 271 [17.7%] vs 232 of 1385 [16.8%]; P = .66).\nCONCLUSIONS AND RELEVANCE: This cohort study found that CRC predominantly presented through symptoms or emergencies. Patients with EOCRC had distinct symptom profiles, warranting increased awareness. Screening uptake among patients aged 45 to 49 years after the 2021 USPSTF guideline update was associated with a shift in mode of presentation. These findings highlight LLMs' utility for large-scale clinical research.",
-   "watched": [],
-   "related": [
-    {
-     "pmid": "42962162",
-     "date": "2026-10-31",
-     "title_zh": "早發型大腸直腸癌患者症狀與共病的網絡分析：與晚發型大腸直腸癌比較",
+     "pmid": "42782000",
+     "date": "2026-09-26",
+     "title_zh": "免疫營養對大腸癌手術後感染併發症及存活之影響：一項隨機臨床試驗的長期追蹤結果",
      "score": 5,
-     "one_liner": "在985名大腸直腸癌患者中，比較早發與晚發組，發現早發組症狀共病網絡較複雜，兩組皆以疲倦為核心。",
-     "sim": 0.263
+     "one_liner": "在161名大腸癌手術病人中，免疫營養對5年DFS(80% vs 86%)及OS(88% vs 90%)皆無顯著影響。",
+     "sim": 0.219
     },
     {
-     "pmid": "42962162",
-     "date": "2026-11-01",
-     "title_zh": "早發型大腸直腸癌患者症狀與共病的網絡分析：與晚發型大腸直腸癌比較",
-     "score": 5,
-     "one_liner": "在985名大腸直腸癌患者中，比較早發與晚發組，發現早發組症狀共病網絡較複雜，兩組皆以疲倦為核心。",
-     "sim": 0.263
-    },
-    {
-     "pmid": "42690310",
-     "date": "2026-09-04",
-     "title_zh": "早發型與晚發型大腸直腸癌的臨床病理特徵與預後因子：越南湄公河三角洲之分期分層回溯性手術世代研究",
+     "pmid": "42606630",
+     "date": "2026-08-18",
+     "title_zh": "機器人直腸癌切除併原位吻合之教科書式結果（Textbook Outcome）：整合功能性與中期結果的複合品質指標",
      "score": 4,
-     "one_liner": "486名越南I-III期CRC病人中，EOCRC與LOCRC整體存活無差異，術後併發症才是OS獨立因子(HR 8.28)。",
-     "sim": 0.204
+     "one_liner": "在115名接受機器人直腸癌切除併原位吻合的病人中，58.2%達成TO，第II-III期病人TO達成者DFS較佳（86.9% vs 61.5%）。",
+     "sim": 0.203
+    },
+    {
+     "pmid": "42678457",
+     "date": "2026-09-02",
+     "title_zh": "康多手術機器人KD-SR-01與達文西Xi在機器人輔助大腸直腸癌切除術中的比較：多中心隨機試驗三年腫瘤學結果",
+     "score": 4,
+     "one_liner": "在100名大腸直腸癌病人（各50人）中，比較KD-SR-01與達文西Xi機器人手術，三年DFS（85.3% vs 85.5%）與OS無顯著差異。",
+     "sim": 0.193
     }
    ]
   },
   {
-   "pmid": "43161861",
-   "title": "Catalytic nanozymes for ulcerative colitis: harnessing immune-redox crosstalk for mucosal healing and disease remission",
-   "journal": "J Nanobiotechnology",
-   "journal_full": "Journal of nanobiotechnology",
-   "issn": "1477-3155",
-   "issn_linking": "1477-3155",
-   "impact_factor": null,
+   "pmid": "43167846",
+   "title": "From imaging to multi-omics: decoding the tumor microenvironment in colorectal cancer",
+   "journal": "J Transl Med",
+   "journal_full": "Journal of translational medicine",
+   "issn": "1479-5876",
+   "issn_linking": "1479-5876",
+   "impact_factor": 9.7,
    "if_year": "2026",
    "year": "2026",
    "month": "Sep",
-   "doi": "10.1021/acsnano.3c04378",
+   "doi": "10.1038/s41591-020-1034-x",
    "ptype": "Review",
    "ptype_list": [
     "Review"
    ],
-   "authors": "Liu D, Li Y, Li Y, Yang L, Khan M, Zhang K",
-   "abstract": "Ulcerative colitis (UC) is a chronic inflammatory bowel disease (IBD) characterized by disruption of the epithelial barrier, immune dysregulation, oxidative stress, and persistent mucosal inflammation. Although current therapies, including biologics and small-molecule agents, have improved disease management, many patients experience inadequate responses, adverse effects, and disease recurrence. Growing evidence indicates that immune dysfunction and redox imbalance form an interconnected pathogenic network that drives disease progression, highlighting the need for therapies that can simultaneously target both processes. Nanozymes, a class of nanomaterials with intrinsic enzyme-mimetic catalytic activity, have emerged as promising therapeutic platforms for catalytic medicine. Through superoxide dismutase (SOD), catalase (CAT), peroxidase, and glutathione peroxidase (GSH-Px)-like activities, nanozymes efficiently eliminate reactive oxygen species (ROS) and reactive nitrogen species (RNS), restore redox homeostasis, and protect intestinal barrier integrity. In addition to their antioxidant functions, specific nanozyme formulations have been shown to modulate macrophage polarization, attenuate inflammatory cytokine production, regulate innate and adaptive immune responses, and promote mucosal healing in preclinical UC models. Recent advances in catalytic optimization, stimuli-responsive systems, biomimetic engineering, and colon-targeted delivery have further enhanced their therapeutic potential. This review summarizes the role of immune-redox crosstalk in UC, discusses nanozyme classifications and mechanisms of action, highlights emerging engineering strategies, and evaluates current preclinical progress and translational challenges in this field. Nanozyme-based catalytic medicine represents a promising preclinical strategy that may contribute to durable remission and restore intestinal homeostasis in experimental models of UC. However, clinical translation requires further validation of long-term efficacy and safety.",
+   "authors": "Gong L, Wu X, Zhang W, Lai B, Yuan J, Gu Y",
+   "abstract": "Colorectal cancer (CRC) remains one of the most common and lethal malignancies worldwide, characterized by substantial heterogeneity in response to immunotherapy. Accumulating evidence indicates that the tumor microenvironment (TME) plays a pivotal role in determining both treatment response and clinical outcomes. In recent years, radiomics has emerged as a promising non-invasive approach that extracts quantitative features from routine medical images, enabling whole-tumor characterization of the TME and intratumoral heterogeneity. Concurrently, the advent of pathomics allows high-throughput, quantitative profiling of tumor architecture and immune cell spatial distribution, offering complementary insights into the microscopic heterogeneity of the TME. With advances in genomics and transcriptomics, radiomic and pathomic features can now be integrated with molecular data to unravel CRC heterogeneity and TME properties across multiple scales-from macroscopic phenotypes to underlying molecular mechanisms. This narrative review organizes CRC radiomics evidence around direct TME components, vascular-invasion-related phenotypes, and TME-associated tumor-intrinsic features. It further examines cross-scale integration with genomics, transcriptomics, pathomics, and emerging single-cell, spatial-omics, and multimodal-fusion approaches. Collectively, imaging-driven multi-omics integration provides a scalable cross-scale framework for the non-invasive and quantitative assessment of CRC TME-related features, with potential value for precision risk stratification, although its clinical utility and role in therapeutic decision-making remain to be established through prospective validation.",
    "watched": [],
    "related": [
     {
-     "pmid": "42322270",
-     "date": "2026-06-21",
-     "title_zh": "負載Sulfasalazine與鈰離子之聚合體囊泡增強RONS清除能力與大腸黏膜修復以改善實驗性大腸炎",
-     "score": 2,
-     "one_liner": "在小鼠急性與慢性大腸炎模型中，測試SSZ/Ce-Some奈米囊泡，發現可清除RONS並改善黏膜發炎與屏障完整性。",
-     "sim": 0.239
+     "pmid": "43027336",
+     "date": "2026-11-15",
+     "title_zh": "大腸直腸癌生物標記：持續擴展的版圖",
+     "score": 5,
+     "one_liner": "本綜述（篇數未報）整合CRC既有與新興標記，未量化比較臨床效益，多數新標記仍屬研究階段。",
+     "sim": 0.184
     },
     {
-     "pmid": "42909261",
-     "date": "2026-10-24",
-     "title_zh": "工程化細胞外囊泡用於發炎性腸道疾病與結腸炎相關大腸直腸癌：從治療創新到臨床轉譯",
-     "score": 2,
-     "one_liner": "本文綜述工程化EV於IBD與CAC的治療策略，未報人數、直接比較或臨床效益數值。",
-     "sim": 0.214
+     "pmid": "43027336",
+     "date": "2026-11-16",
+     "title_zh": "大腸直腸癌生物標記：持續擴展的版圖",
+     "score": 5,
+     "one_liner": "本綜述（篇數未報）整合CRC既有與新興標記，未量化比較臨床效益，多數新標記仍屬研究階段。",
+     "sim": 0.184
     },
     {
-     "pmid": "42909261",
-     "date": "2026-10-25",
-     "title_zh": "工程化細胞外囊泡用於發炎性腸道疾病與結腸炎相關大腸直腸癌：從治療創新到臨床轉譯",
+     "pmid": "43121091",
+     "date": "2026-12-03",
+     "title_zh": "發炎性腸道疾病的分子分層與風險分層：從生物標記到精準醫學",
      "score": 2,
-     "one_liner": "本文綜述工程化EV於IBD與CAC的治療策略，未報人數、直接比較或臨床效益數值。",
-     "sim": 0.214
+     "one_liner": "在IBD文獻（未報人數）中，綜述既有與新興分層工具，未量化預測效能或臨床效益。",
+     "sim": 0.18
+    }
+   ]
+  },
+  {
+   "pmid": "43166912",
+   "title": "Development of inflammatory pouch disorders is correlated with inflammatory mesenteric macrophages producing high levels of calprotectin-potential for a prognostic biomarker",
+   "journal": "J Crohns Colitis",
+   "journal_full": "Journal of Crohn's & colitis",
+   "issn": "1876-4479",
+   "issn_linking": "1873-9946",
+   "impact_factor": 10.3,
+   "if_year": "2026",
+   "year": "2026",
+   "month": "Dec",
+   "doi": "10.1093/ecco-jcc/jjag201",
+   "ptype": "Journal Article",
+   "ptype_list": [],
+   "authors": "Haanappel A, Becker M, Bloemendaal F, van der Does de Willebois E, Koelink P, D'Haens G",
+   "abstract": "BACKGROUND: Mesenteric immune alterations are increasingly recognized as contributors to inflammatory bowel disease. In Crohn's disease, the mesentery shows a predominantly pro-inflammatory macrophage phenotype, and mesenteric excision during rectal surgery is associated with improved postoperative healing. The role of mesenteric inflammation in ulcerative colitis (UC) remains unclear, particularly in patients undergoing ileal pouch-anal anastomosis (IPAA). Up to 50% of UC patients undergoing IPAA develop inflammatory disorders of the pouch (IDP), including pouchitis and Crohn's-like disease of the pouch. This study investigated whether mesorectal macrophage phenotypes are associated with IDP development in UC.\nMETHODS: Mesenteric tissue was collected from 25 UC patients undergoing IPAA. Macrophages were identified using flow cytometry (CD45+CD66b-CD14+) and classified into regulatory (CD206+) and pro-inflammatory (CD206-) subsets. The regulatory-to-pro-inflammatory ratio was correlated with development of IDP. Sorted macrophages underwent phenotypic and functional analyses.\nRESULTS: Patients who developed IDP demonstrated a significantly lower regulatory-to-pro-inflammatory macrophage ratio compared with patients without IDP (0.05 vs 0.39; P < .001), indicating a relative predominance of pro-inflammatory macrophages. Lower macrophage ratios were also associated with higher pouch-dysfunction scores. Two distinct macrophage populations were identified: CD11b-CD206+ regulatory/M2-like macrophages and CD11b+CD206- pro-inflammatory/M1-like macrophages. The pro-inflammatory subset showed increased expression of S100A8 and S100A9, encoding calprotectin. Therefore, calprotectin levels were quantified in mesenteric tissue. Mesenteric calprotectin levels inversely correlated with the CD206+/CD206- macrophage ratio (Spearman rho -0.745, P < .05).\nCONCLUSION: These findings suggest that a pro-inflammatory mesenteric macrophage profile is associated with the development of IDP following IPAA in UC patients. Elevated calprotectin expression by pro-inflammatory macrophages identifies calprotectin as a potential biomarker for mesenteric inflammatory activity and perioperative risk stratification.",
+   "watched": [],
+   "related": [
+    {
+     "pmid": "43043534",
+     "date": "2026-11-18",
+     "title_zh": "骨盆放射治療對迴腸肛門儲袋的影響：系統性回顧與統合分析",
+     "score": 6,
+     "one_liner": "101名放療病人中，IPAA術後較術前放療者儲袋炎較多：53.7%對7.7%。",
+     "sim": 0.186
+    },
+    {
+     "pmid": "43043534",
+     "date": "2026-11-19",
+     "title_zh": "骨盆放射治療對迴腸肛門儲袋的影響：系統性回顧與統合分析",
+     "score": 6,
+     "one_liner": "101名放療病人中，IPAA術後較術前放療者儲袋炎較多：53.7%對7.7%。",
+     "sim": 0.186
+    },
+    {
+     "pmid": "42680252",
+     "date": "2026-09-03",
+     "title_zh": "迴腸儲袋疾患之基層照護：診斷、治療與轉診",
+     "score": 4,
+     "one_liner": "本文為綜述，整理IPAA患者儲袋相關發炎性（如儲袋炎，終生發生率達80%）與結構性併發症之基層診斷、治療與轉診原則。",
+     "sim": 0.18
+    }
+   ]
+  },
+  {
+   "pmid": "43165557",
+   "title": "Activation of KCNQ4 reveals a peripheral inhibitory mechanism for visceral pain",
+   "journal": "Proc Natl Acad Sci U S A",
+   "journal_full": "Proceedings of the National Academy of Sciences of the United States of America",
+   "issn": "1091-6490",
+   "issn_linking": "0027-8424",
+   "impact_factor": 9.5,
+   "if_year": "2026",
+   "year": "2026",
+   "month": "Dec",
+   "doi": "10.1073/pnas.2621107123",
+   "ptype": "Journal Article",
+   "ptype_list": [],
+   "authors": "Wang L, Xu M, Ma D, Gu Z, Dong W, Li X",
+   "abstract": "Visceral pain lacks safe and durable analgesics. Here we identify potassium channel KCNQ4 as a peripheral control node for visceral nociception. Genetic deletion of Kcnq4 significantly amplifies innocuous colorectal mechanosensitivity, a pathophysiologically relevant feature of visceral allodynia, and exacerbates inflammation-associated visceral hypersensitivity relevant to inflammatory bowel disease. Pharmacological activation with K354a, a small-molecule activator we developed with strong functional selectivity for KCNQ4, suppresses afferent excitability, reduces spontaneous colonic contractility, and produces robust analgesia in multiple acute and chronic models of visceral pain. These pharmacological effects are markedly attenuated in Kcnq4-/- mice, establishing target relevance in vivo. Cryogenic electron microscopy and molecular dynamics reveal that K354a engages the fenestration pocket yet uniquely drives pore-C-terminal domain remodeling to stabilize an open-state architecture, whereas a nonproductive pose in KCNQ2 is enforced by subtype-specific pocket geometry. Together, our study provides a KCNQ4-selective chemical probe, defines a structural basis for subtype selectivity, and supports peripheral KCNQ4 activation as a strategy for visceral analgesia.",
+   "watched": [],
+   "related": []
+  },
+  {
+   "pmid": "43164983",
+   "title": "Depletion of CCR8+ Treg cells restores dendritic cell function to drive anti-tumor immunity",
+   "journal": "Cancer Immunol Immunother",
+   "journal_full": "Cancer immunology, immunotherapy : CII",
+   "issn": "1432-0851",
+   "issn_linking": "0340-7004",
+   "impact_factor": 5.8,
+   "if_year": "2026",
+   "year": "2026",
+   "month": "Aug",
+   "doi": "10.1615/ForumImmunDisTher.2015014188",
+   "ptype": "Journal Article",
+   "ptype_list": [],
+   "authors": "Hagiwara M, Ueyama A, Morishita K, Nakamura Y, Aoyama S, Saito T",
+   "abstract": "CCR8-targeted regulatory T (Treg) cell depletion is a potent strategy to overcome tumor immunosuppression, yet the cellular mechanisms driving the subsequent immune response have remained unclear. This study demonstrates that anti-CCR8 antibody treatment promotes anti-tumor immunity by specifically relieving mature dendritic cells (DCs) enriched in immunoregulatory molecules (mregDCs) from Treg cell-mediated suppression. Using single-cell RNA sequencing and spatial transcriptomics in a murine colon carcinoma model, we revealed that CCR8+ Treg cell depletion induces rapid upregulation of costimulatory and activation signals in intratumoral mregDCs. The treatment also decreased mregDCs proximity to suppressive Treg cells while promoting closer interactions with both CD4+ and CD8+ effector T cells. This reactivation was also evident in tumor-draining lymph nodes, where tumor antigen-bearing migratory DCs-representing the dLN-migrating counterparts of intratumoral mregDCs-exhibited enhanced maturation, accompanied by robust priming of tumor-specific CD8+ T cells. Therapeutic efficacy was dependent on lymphocyte egress, confirming the critical role of peripheral priming. In addition, multiplex immunohistochemistry in human colorectal cancer revealed a preferential spatial association between CCR8+ Treg cells and LAMP3+ DCs (human DCs exhibiting features associated with the mregDC state), supporting the clinical relevance of this axis. Collectively, these findings indicate that anti-CCR8 therapy restores a critical antigen-presentation axis by liberating mregDCs from Treg cell-mediated suppression, thereby re-initiating the cancer-immunity cycle.",
+   "watched": [],
+   "related": []
+  },
+  {
+   "pmid": "43168111",
+   "title": "Ethanolamine Attenuates DSS-Induced Colitis in Mice and Alters Epithelial Barrier-Associated and Endocannabinoid-Related Responses",
+   "journal": "Mol Nutr Food Res",
+   "journal_full": "Molecular nutrition & food research",
+   "issn": "1613-4133",
+   "issn_linking": "1613-4125",
+   "impact_factor": 4.5,
+   "if_year": "2026",
+   "year": "2026",
+   "month": "Dec",
+   "doi": "10.1002/mnfr.70657",
+   "ptype": "Journal Article",
+   "ptype_list": [],
+   "authors": "Cui, Bravo Iniguez A, Deavila J, Du M, Zhu M",
+   "abstract": "Ethanolamine (EA), a food-derived phospholipid metabolite, has been implicated in intestinal homeostasis; however, its role in inflammatory bowel disease (IBD) remains poorly understood. Here, the effects of EA supplementation were investigated in dextran sulfate sodium (DSS)-induced colitis in C57BL/6 mice and tumor necrosis factor-α (TNF-α)-stimulated Caco-2 cells. Mice received drinking water with or without 250 µM EA through out the study. EA supplementation alleviated colitis severity, as demonstrated by reduced disease activity and attenuated colonic injury, with no mortality observed in EA-supplemented mice. EA increased colonic goblet cell area and claudin-3 protein content (p < 0.05), with trends toward increased zonula occludens-1 (ZO-1) expression and reduced serum lipopolysaccharide levels (p = 0.08 for both), suggesting favorable changes in barrier-associated parameters. EA supplementation increased colonic cannabinoid receptor 2 (CB2) expression and serum 2-arachidonoylglycerol (2-AG) levels while altering the expression of endocannabinoid metabolic genes. EA also increased p65 phosphorylation and proinflammatory cytokine mRNA expression in colonic tissue of DSS-treated mice. In TNF-α-stimulated Caco-2 cells, EA further increased p65 phosphorylation, CB2 protein expression, and Snail protein abundance relative to TNF-α alone. Collectively, EA supplementation alleviated DSS-induced colitis and was associated with changes in barrier-related, inflammatory, and endocannabinoid-related parameters during intestinal inflammation.",
+   "watched": [],
+   "related": [
+    {
+     "pmid": "42729387",
+     "date": "2026-09-14",
+     "title_zh": "整合多體學、網絡藥理學與實驗驗證揭示薑黃烯（Curcumol）對抗DSS誘導潰瘍性大腸炎之保護機制",
+     "score": 2,
+     "one_liner": "在DSS誘導UC小鼠模型中，比較高劑量薑黃烯與對照，發現可經SPP1/CD44/PI3K/Akt訊號改善腸道發炎與屏障損傷。",
+     "sim": 0.218
+    },
+    {
+     "pmid": "42729387",
+     "date": "2026-09-15",
+     "title_zh": "整合多體學、網絡藥理學與實驗驗證揭示薑黃酮（Curcumol）對DSS誘導潰瘍性結腸炎的保護機轉",
+     "score": 2,
+     "one_liner": "在DSS誘導UC小鼠模型中，比較高劑量薑黃酮與5-ASA/未給藥，發現可減輕發炎並調節SPP1/CD44/PI3K/Akt訊號路徑。",
+     "sim": 0.218
+    },
+    {
+     "pmid": "42824149",
+     "date": "2026-10-04",
+     "title_zh": "MiR-29a缺失破壞腸道菌叢-膽酸平衡並削弱石膽酸於結腸炎中的抗發炎作用",
+     "score": 2,
+     "one_liner": "在DSS誘導結腸炎小鼠與Caco-2細胞模型中，發現miR-29a缺失破壞菌叢-膽酸代謝軸，削弱LCA之抗發炎效果。",
+     "sim": 0.211
+    }
+   ]
+  },
+  {
+   "pmid": "43164831",
+   "title": "Associations of Self-Disclosure and Sleep Efficiency Among Couples Coping With Cancer: A Dyadic Diary Study",
+   "journal": "Psychooncology",
+   "journal_full": "Psycho-oncology",
+   "issn": "1099-1611",
+   "issn_linking": "1057-9249",
+   "impact_factor": 3.9,
+   "if_year": "2026",
+   "year": "2026",
+   "month": "Dec",
+   "doi": "10.1139/apnm-2020-0032",
+   "ptype": "Journal Article",
+   "ptype_list": [],
+   "authors": "Kim Y, Tsai T, Carver C, Zeitzer J",
+   "abstract": "BACKGROUND: Coping with cancer often involves interpersonal processes within close relationships. Disclosing thoughts and feelings to a significant other can reduce stress and facilitate better sleep.\nAIMS: This study examined the extent to which average levels and daily variability in self-disclosure were associated with one's own and their bed-partner's sleep among couples coping with cancer.\nMETHODS: Patients with colorectal cancer and their spousal caregivers (N = 146 dyads; M = 56.1 years old; 34% female patients; 63% Hispanic; 73% with advanced cancer; 7 months post-diagnosis) reported self-disclosure each evening and sleep patterns each morning for 14 consecutive days. Within-person average and day-to-day variability in self-disclosure and sleep efficiency across days were calculated. Age, gender, and cancer stage were covariates.\nRESULTS: On average, both patients and caregivers reported moderate levels of self-disclosure and poor sleep efficiency. Actor Partner Interdependence Modeling revealed that both patients' variability in self-disclosure and caregivers' average and variable levels of self-disclosure were associated with variability in patients' sleep efficiency (|β| ≥ 0.174, p ≤ 0.045), whereas caregivers' self-disclosure was associated primarily with caregivers' own average sleep efficiency (β = 0.209, p = 0.022).\nCONCLUSIONS: Findings highlight the differential roles of average levels and day-to-day variability of self-disclosure in sleep health. Findings inform the development of dyadic sleep interventions that address both adult patients with cancer and their sleep-partner caregivers and incorporate effective communication strategies to ultimately promote health and well-being among individuals and couples coping with cancer.",
+   "watched": [],
+   "related": [
+    {
+     "pmid": "42377336",
+     "date": "2026-06-30",
+     "title_zh": "描述波多黎各成年發炎性腸道疾病（IBD）患者之睡眠與身體活動模式",
+     "score": 1,
+     "one_liner": "在48名波多黎各IBD患者中，描述其身體活動與睡眠特徵，發現睡眠時間短且與BMI呈負相關。",
+     "sim": 0.157
+    },
+    {
+     "pmid": "42387325",
+     "date": "2026-07-02",
+     "title_zh": "自我揭露與社會支持在大腸直腸癌術後病人自覺負擔與獲益發現關係中的中介角色",
+     "score": 3,
+     "one_liner": "在165名大腸直腸癌術後病人中，發現自覺負擔與獲益發現負相關(r=-0.687)，社會支持與自我揭露中介約57.6%總效應。",
+     "sim": 0.154
     }
    ]
   }
  ],
- "submission_id": "0859e44c1b93425e9461e4a78e656445",
- "state": "submitted",
- "input_file_id": "file-PAyrB4Ftk54orQE5eBYptk",
- "input_sha256": "0202253eefd213ce752d9a4957ec609f1dc2a45170f08e5e669a7215536e0fd0"
+ "submission_id": "a9316982bc6249f9a3635fa9d429a20f",
+ "state": "preparing"
 }
