@@ -1,0 +1,189 @@
+{
+ "batch_id": null,
+ "date": "2026-12-26",
+ "submitted_at": "2026-12-26T10:06:41+08:00",
+ "provider": "openai",
+ "model": "gpt-6.1-sol",
+ "papers": [
+  {
+   "pmid": "43241117",
+   "title": "Integrating experimental feedback into deep learning for fusion-derived neoantigen prioritization",
+   "journal": "J Immunother Cancer",
+   "journal_full": "Journal for immunotherapy of cancer",
+   "issn": "2051-1426",
+   "issn_linking": "2051-1426",
+   "impact_factor": 11.7,
+   "if_year": "2026",
+   "year": "2026",
+   "month": "Dec",
+   "doi": "10.1136/jitc-2026-016308",
+   "ptype": "Journal Article",
+   "ptype_list": [],
+   "authors": "Zhang L, Li C, Wang K, Sun G, Cui J, Shi J",
+   "abstract": "BACKGROUND: Fusion-derived neoantigens are ideal targets for precision immunotherapy because of their high immunogenicity and clonality. However, their reliable identification is limited by the scarcity of labeled data, and the gap between in silico predictions and biological reality.\nMETHODS: We developed FusNeoPred, a biologically calibrated deep learning framework that integrates expert rule-derived pseudo-labels with experimental feedback to prioritize fusion-derived neoantigen candidates. Integrating Nanopore long-read sequencing, it employs a multimodule scoring system featuring a customized sigmoid transformation for major histocompatibility complex binding affinity to better reflect physiological immunogenicity. The feature of our framework is the closed-loop calibration strategy, in which a multilayer perceptron model is first pretrained using expert rule-derived pseudo-labels, and is subsequently fine-tuned iteratively with experimental feedback obtained from peptide synthesis and IFN-γ ELISpot assays conducted in humanized HLA-A2.1 transgenic mice.\nRESULTS: Profiling colorectal cancer samples, FusNeoPred initially identified 19,656 candidate neoantigens from 32 high-confidence fusion transcripts. Although the observed responses varied across peptides, ELISpot measurements from fusion-derived neoantigens were incorporated as feedback. Incorporating these experimental labels through a pairwise margin ranking loss enabled the model to update candidate rankings. Following calibration, the model retained 80%-92% of top candidates while reprioritizing candidates, demonstrating the feasibility of iterative model refinement.\nCONCLUSIONS: FusNeoPred provides an adaptive, closed-loop framework for integrating limited experimental feedback into neoantigen candidate prioritization. This approach offers a basis for iterative model calibration and the prioritization of fusion-derived neoantigen candidates.",
+   "watched": [],
+   "related": []
+  },
+  {
+   "pmid": "43241056",
+   "title": "Current treatment and future perspectives in anal squamous cell carcinoma: a state of the art summary",
+   "journal": "Best Pract Res Clin Gastroenterol",
+   "journal_full": "Best practice & research. Clinical gastroenterology",
+   "issn": "1532-1916",
+   "issn_linking": "1521-6918",
+   "impact_factor": 5.2,
+   "if_year": "2026",
+   "year": "2026",
+   "month": "Dec",
+   "doi": "10.1016/j.bpg.2026.102172",
+   "ptype": "Review",
+   "ptype_list": [
+    "Review"
+   ],
+   "authors": "Toullec C, Palmieri L, Fonck M, Boillet G, Milhade N, Pouvreau P",
+   "abstract": "BACKGROUND: Squamous cell carcinoma of the anal canal (SCCA) is a rare but increasing HPV-driven malignancy, with approximately 54,306 new cases diagnosed globally in 2022. Definitive chemoradiotherapy (CRT) is the current standard treatment of localised SCCA. However, recurrence occurs in 20-44% of cases, and CRT carries a substantial burden of acute and late toxicity. Furthermore, effective strategies for metastatic disease are needed.\nMETHODS: This article synthesises evidence from randomised trials and guidelines (NCCN, ESMO, ASCO, French Intergroup) to provide a comprehensive update on SCCA management across all stages.\nRESULTS: Chemoradiotherapy (CRT) with 5-fluorouracil/capecitabine and mitomycin C to 50.4 Gy remains the cornerstone of locoregional treatment, achieving complete response rates of 90%. Dose de-escalation (41.4 Gy) maintains oncological outcomes in early-stage tumors, while dose escalation shows no benefit in locally advanced disease. Several trials are now evaluating the integration of immune checkpoint inhibitors (ICIs) into the CRT backbone and HPV ct-DNA-guided strategies. In advanced disease, the phase III POD1UM-303/InterAACT-2 trial established carboplatin-paclitaxel plus retifanlimab as the new first-line standard (PFS primary endpoint: 9.3 vs. 7.4 months; HR 0.62, 95% CI 0.47-0.81, P = 0.0002).\nCONCLUSIONS: SCCA management is rapidly evolving, driven by personalised radiotherapy strategies, biomarker-guided immunotherapy, and novel HPV-targeted cellular therapies.",
+   "watched": [],
+   "related": [
+    {
+     "pmid": "42955180",
+     "date": "2026-10-30",
+     "title_zh": "化學免疫治療時代的晚期肛門鱗狀上皮細胞癌：Retifanlimab、Nivolumab 與實用的治療選擇架構",
+     "score": 6,
+     "one_liner": "晚期ASCC（人數未載）化免對比化療：中位OS為32.8比22.2月，未確證OS優勢。",
+     "sim": 0.236
+    },
+    {
+     "pmid": "42955180",
+     "date": "2026-10-31",
+     "title_zh": "化學免疫治療時代的晚期肛門鱗狀上皮細胞癌：Retifanlimab、Nivolumab 與實用的治療選擇架構",
+     "score": 6,
+     "one_liner": "晚期ASCC（人數未載）化免對比化療：中位OS為32.8比22.2月，未確證OS優勢。",
+     "sim": 0.236
+    },
+    {
+     "pmid": "42855208",
+     "date": "2026-10-11",
+     "title_zh": "肛門癌之磁振造影檢查",
+     "score": 4,
+     "one_liner": "本文綜述MR造影於肛門鱗狀細胞癌的解剖、分期、治療計畫與追蹤角色，並提及HPV ctDNA作為反應評估新興指標。",
+     "sim": 0.23
+    }
+   ]
+  },
+  {
+   "pmid": "43241054",
+   "title": "The role of endoscopy in familial adenomatous polyposis: diagnosis, surveillance, and treatment",
+   "journal": "Best Pract Res Clin Gastroenterol",
+   "journal_full": "Best practice & research. Clinical gastroenterology",
+   "issn": "1532-1916",
+   "issn_linking": "1521-6918",
+   "impact_factor": 5.2,
+   "if_year": "2026",
+   "year": "2026",
+   "month": "Dec",
+   "doi": "10.1016/j.bpg.2026.102164",
+   "ptype": "Review",
+   "ptype_list": [
+    "Review"
+   ],
+   "authors": "Zare B, Stasinos K, Vakeeswarasarma V, Nishad N, Georgiades F, Hadjinicolaou A",
+   "abstract": "Familial adenomatous polyposis (FAP) is a hereditary gastrointestinal cancer-predisposition syndrome in which advances in prophylactic colorectal surgery have shifted preventable morbidity towards lifelong endoscopic management of residual and extracolonic disease. This review evaluates the role of endoscopy in diagnosis, surveillance and therapy across the native colorectum, postoperative anatomy and upper gastrointestinal tract. Particular emphasis is placed on high-quality examination, optical characterisation of subtle gastric and duodenal lesions, meticulous inspection of postoperative anatomy and contemporary therapeutic techniques. Endoscopy should inform surgical decisions by defining adenoma distribution, size, morphology, histology and endoscopic controllability. The stomach, non-ampullary duodenum and ampulla must be assessed separately, as Spigelman staging alone is insufficient. FAP-specific evidence supports selective intensive cold-snare resection, treatment of clinically important duodenal lesions, and endoscopic management of suitable rectal, pouch and ampullary adenomas. Treatment choice must also consider suspected invasion, feasibility of complete clearance and the cumulative burden of repeat procedures. Gastric surveillance requires attention to carpeting fundic gland polyposis, white mucosal patches, polypoid mounds and lesion distribution. Evidence for newer image-enhancement modes, computer-aided detection, full-thickness resection and hybrid dissection in FAP remains limited and is largely extrapolated from sporadic disease. Future studies should prioritise technique-level outcomes, standardised reporting and reconstruction strategies that preserve endoscopic access. High-quality endoscopy is an integral component of lifelong cancer prevention and multidisciplinary management in FAP.",
+   "watched": [],
+   "related": [
+    {
+     "pmid": "42683623",
+     "date": "2026-09-03",
+     "title_zh": "ACG臨床指引：腺瘤性大腸直腸息肉症候群之診斷與治療",
+     "score": 7,
+     "one_liner": "本指引以GRADE方法學更新遺傳性腺瘤性大腸息肉症候群（FAP、MAP為主）之基因檢測、內視鏡監測與手術治療建議。",
+     "sim": 0.209
+    },
+    {
+     "pmid": "42683623",
+     "date": "2026-09-04",
+     "title_zh": "ACG臨床指引：腺瘤性大腸息肉症候群之診斷與處置",
+     "score": 6,
+     "one_liner": "ACG更新指引，針對FAP、MAP等腺瘤性息肉症候群，以GRADE方法提出基因檢測、內視鏡監測與手術時機之管理建議。",
+     "sim": 0.209
+    },
+    {
+     "pmid": "42373266",
+     "date": "2026-06-30",
+     "title_zh": "家族性大腸腺瘤性息肉症之手術治療與術後監測",
+     "score": 4,
+     "one_liner": "本文為敘述性綜述，整理FAP患者五種預防性手術方式（IRA、IPAA等）之選擇考量與術後監測現有證據，未提供新試驗數據。",
+     "sim": 0.194
+    }
+   ]
+  },
+  {
+   "pmid": "43241053",
+   "title": "Choosing the first biologic in pediatric Crohn's disease: Evidence, uncertainty, and the continuing role of anti-TNF therapy",
+   "journal": "Best Pract Res Clin Gastroenterol",
+   "journal_full": "Best practice & research. Clinical gastroenterology",
+   "issn": "1532-1916",
+   "issn_linking": "1521-6918",
+   "impact_factor": 5.2,
+   "if_year": "2026",
+   "year": "2026",
+   "month": "Dec",
+   "doi": "10.1016/j.bpg.2026.102163",
+   "ptype": "Review",
+   "ptype_list": [
+    "Review"
+   ],
+   "authors": "Kakiuchi T",
+   "abstract": "The expanding therapeutic landscape of pediatric Crohn's disease has made selection of the first biologic increasingly complex. This practical review evaluates whether tumor necrosis factor (TNF) inhibition should remain the reference first-biologic strategy, focusing on evidence generated at or near treatment initiation rather than cross-trial efficacy estimates. Infliximab has uniquely direct randomized first-line strategy data and long-term pediatric follow-up, while adalimumab is supported by first-line cohorts and comparative studies showing broadly similar outcomes within the anti-TNF class. Ustekinumab is the strongest non-TNF challenger, with prospective phase 3 pediatric data including a substantial subgroup without previous biologic failure. Vedolizumab has prospective pediatric efficacy data and preliminary mixed-inflammatory-bowel-disease comparative evidence, but Crohn's disease-specific first-line comparisons remain limited. Published pediatric selective interleukin-23 evidence is still concentrated in refractory disease. Anti-TNF therapy therefore remains the most evidence-secure reference first-biologic class, not because alternative mechanisms have been shown to be inferior, but because its first-line evidence is the most direct and mature. Individual selection should also incorporate disease behavior, perianal disease, growth, need for rapid control, treatment burden, safety context, and family preference.",
+   "watched": [],
+   "related": [
+    {
+     "pmid": "43167597",
+     "date": "2026-12-13",
+     "title_zh": "Crohn氏症患者先前使用ustekinumab後接受anti-TNF治療的有效性：傾向分數加權世代研究",
+     "score": 5,
+     "one_liner": "173名CD患者比較UST後與初線anti-TNF，52週無類固醇緩解51.4%對65.2%。",
+     "sim": 0.2
+    },
+    {
+     "pmid": "43153018",
+     "date": "2026-12-09",
+     "title_zh": "兒童發炎性腸道疾病使用anti-TNF合併免疫調節劑與anti-TNF單藥治療之比較：系統性回顧與統合分析",
+     "score": 5,
+     "one_liner": "在3512名兒童IBD中，合併免疫調節劑較anti-TNF單藥少失去反應（p=0.004；幅度未報）。",
+     "sim": 0.187
+    },
+    {
+     "pmid": "43153018",
+     "date": "2026-12-10",
+     "title_zh": "兒童發炎性腸道疾病使用anti-TNF合併免疫調節劑與anti-TNF單藥治療之比較：系統性回顧與統合分析",
+     "score": 5,
+     "one_liner": "在3512名兒童IBD中，合併免疫調節劑較anti-TNF單藥少失去反應（p=0.004；幅度未報）。",
+     "sim": 0.187
+    }
+   ]
+  },
+  {
+   "pmid": "43241049",
+   "title": "Small bowel adenocarcinoma",
+   "journal": "Best Pract Res Clin Gastroenterol",
+   "journal_full": "Best practice & research. Clinical gastroenterology",
+   "issn": "1532-1916",
+   "issn_linking": "1521-6918",
+   "impact_factor": 5.2,
+   "if_year": "2026",
+   "year": "2026",
+   "month": "Dec",
+   "doi": "10.1016/j.bpg.2026.102145",
+   "ptype": "Review",
+   "ptype_list": [
+    "Review"
+   ],
+   "authors": "Aparicio T",
+   "abstract": "Small bowel adenocarcinomas (SBA) are rare tumors, but their incidence is increasing. The most common primary location is the duodenum. Althaugh SBA is most often sporadic, some diseases are risk factors, such as Crohn's disease, as are genetic predispositions to cancer, such as Lynch syndrome and familial adenomatous polyposis. Molecular phenotyping has revealed some differences between SBA and colorectal cancer. After R0 surgical resection, the main prognostic factor is lymph node involvement. The indication for adjuvant chemotherapy is controversial. The results of the randomized BALLAD trial, which evaluated the benefit of adjuvant chemotherapy, are awaited. For metastatic disease, retrospectives studies suggest that platinum-based chemotherapy is the most effective treatment, but no significant improvement has been achieved for decades. The randomized PRODIGE 86-FFCD-GONO-FOLFIRINOX-SBA trial, which is evaluating FOLFIRINOX and FOLFOX, is ongoing. Dramatic effects have been reported with immunotherapy in tumors with a deficient mismatch repair system. Anti-EGFR and antiangiogenic treatments deserve further evaluation. Other targeted therapy may be effective in cases of specific molecular alterations.",
+   "watched": [],
+   "related": []
+  }
+ ],
+ "submission_id": "dd73baab43ff46769eb25f719ac0ddcc",
+ "state": "preparing"
+}
