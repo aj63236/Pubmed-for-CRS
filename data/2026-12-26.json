@@ -1,0 +1,1813 @@
+{
+ "date": "2026-12-26",
+ "generated_at": "2026-12-26T10:07:48+08:00",
+ "count": 18,
+ "papers": [
+  {
+   "pmid": "43241117",
+   "title": "Integrating experimental feedback into deep learning for fusion-derived neoantigen prioritization",
+   "journal": "J Immunother Cancer",
+   "journal_full": "Journal for immunotherapy of cancer",
+   "issn": "2051-1426",
+   "issn_linking": "2051-1426",
+   "impact_factor": 11.7,
+   "if_year": "2026",
+   "year": "2026",
+   "month": "Dec",
+   "doi": "10.1136/jitc-2026-016308",
+   "ptype": "Journal Article",
+   "ptype_list": [],
+   "authors": "Zhang L, Li C, Wang K, Sun G, Cui J, Shi J",
+   "abstract": "BACKGROUND: Fusion-derived neoantigens are ideal targets for precision immunotherapy because of their high immunogenicity and clonality. However, their reliable identification is limited by the scarcity of labeled data, and the gap between in silico predictions and biological reality.\nMETHODS: We developed FusNeoPred, a biologically calibrated deep learning framework that integrates expert rule-derived pseudo-labels with experimental feedback to prioritize fusion-derived neoantigen candidates. Integrating Nanopore long-read sequencing, it employs a multimodule scoring system featuring a customized sigmoid transformation for major histocompatibility complex binding affinity to better reflect physiological immunogenicity. The feature of our framework is the closed-loop calibration strategy, in which a multilayer perceptron model is first pretrained using expert rule-derived pseudo-labels, and is subsequently fine-tuned iteratively with experimental feedback obtained from peptide synthesis and IFN-γ ELISpot assays conducted in humanized HLA-A2.1 transgenic mice.\nRESULTS: Profiling colorectal cancer samples, FusNeoPred initially identified 19,656 candidate neoantigens from 32 high-confidence fusion transcripts. Although the observed responses varied across peptides, ELISpot measurements from fusion-derived neoantigens were incorporated as feedback. Incorporating these experimental labels through a pairwise margin ranking loss enabled the model to update candidate rankings. Following calibration, the model retained 80%-92% of top candidates while reprioritizing candidates, demonstrating the feasibility of iterative model refinement.\nCONCLUSIONS: FusNeoPred provides an adaptive, closed-loop framework for integrating limited experimental feedback into neoantigen candidate prioritization. This approach offers a basis for iterative model calibration and the prioritization of fusion-derived neoantigen candidates.",
+   "watched": [],
+   "related": [],
+   "title_zh": "將實驗回饋整合至深度學習，以排序融合基因衍生新抗原的優先順序",
+   "abstract_zh": "背景：融合基因衍生新抗原因具有高度免疫原性與克隆性，是精準免疫治療的理想標的。然而，標記資料稀缺，以及電腦預測與生物實際情況之間的落差，限制了其可靠辨識。\n方法：我們開發了 FusNeoPred，這是一個經生物學校準的深度學習框架，整合由專家規則產生的偽標籤與實驗回饋，為融合基因衍生新抗原候選者排定優先順序。此框架整合 Nanopore 長讀長定序，採用多模組評分系統，其中針對主要組織相容性複合體結合親和力設計客製化 sigmoid 轉換，以更貼近生理狀態下的免疫原性。本框架的特色是閉環校準策略：多層感知器模型首先使用專家規則產生的偽標籤進行預訓練，隨後利用胜肽合成，以及在人源化 HLA-A2.1 轉基因小鼠中進行 IFN-γ ELISpot 試驗所取得的實驗回饋，反覆微調。\n結果：透過分析大腸直腸癌檢體，FusNeoPred 最初從 32 個高可信度融合轉錄本中辨識出 19,656 個候選新抗原。儘管不同胜肽所觀察到的反應有所差異，融合基因衍生新抗原的 ELISpot 測量結果仍被納入作為回饋。透過成對間隔排序損失函數納入這些實驗標籤，使模型得以更新候選者的排序。校準後，模型在重新調整候選者優先順序的同時，保留了原先排名前段候選者的 80%–92%，顯示反覆改良模型的可行性。\n結論：FusNeoPred 提供一個具適應性的閉環框架，可將有限的實驗回饋整合至新抗原候選者的優先排序。此方法為反覆校準模型，以及融合基因衍生新抗原候選者的優先排序提供了基礎。",
+   "evidence_level": "其他",
+   "score": 3,
+   "score_reason": "屬模型開發結合小鼠實驗的前臨床研究，摘要未提供獨立驗證效能或病人治療結果。對台灣大腸直腸外科日常決策幫助有限，主要值得從事新抗原或癌症疫苗研究者讀全文。",
+   "relevance": "低度相關",
+   "relevance_why": "雖使用大腸直腸癌檢體，研究重點仍是新抗原排序模型與小鼠免疫反應，未評估外科介入或臨床療效。",
+   "novelty": "仍屬早期",
+   "one_liner": "在大腸直腸癌檢體（人數未報）中，比較模型校準前後，前段候選保留率為80%–92%。",
+   "action": "目前不需改變做法；對考慮新抗原治療的大腸直腸癌病人，本研究尚無人體療效證據。",
+   "pico": {
+    "P": "大腸直腸癌檢體，病人人數未報；辨識出32個高可信度融合轉錄本，並於人源化HLA-A2.1轉基因小鼠進行實驗",
+    "I": "FusNeoPred整合專家規則偽標籤、Nanopore長讀長定序及胜肽合成與IFN-γ ELISpot實驗回饋，反覆校準候選新抗原排序",
+    "C": "校準前的模型排序；無臨床對照組",
+    "O": "摘要未明定主要與次要終點；報告候選新抗原數量、ELISpot回饋導入後的排序更新，以及前段候選保留比例"
+   },
+   "effects": [],
+   "key_numbers": [
+    "辨識出32個高可信度融合轉錄本",
+    "初始產生19,656個候選新抗原",
+    "校準後保留原前段候選的80%–92%"
+   ],
+   "cautions": [
+    "前段候選保留率不等於預測準確度，更非病人治療獲益。",
+    "小鼠ELISpot反應不能直接外推人體免疫反應或抗腫瘤療效。",
+    "未報檢體與小鼠數、效能信賴區間或獨立驗證結果。"
+   ],
+   "unassessable": [
+    "病人人數、檢體來源、分期及代表性",
+    "小鼠數量、實驗分組、隨機分派與盲法",
+    "實驗測試胜肽的選取方式、數量及完整ELISpot數據",
+    "訓練、校準與獨立測試資料的切分方式及資料洩漏風險",
+    "與既有方法比較的預測效能及其不確定性",
+    "前段候選的定義與80%–92%範圍的計算依據",
+    "人體免疫原性、臨床療效、安全性與成本",
+    "研究註冊、資金來源及利益衝突"
+   ],
+   "context_verdict": "無相關前作",
+   "context": "無相關前作",
+   "summary_provider": "openai",
+   "summary_model": "gpt-6.1-sol",
+   "summary_usage": {
+    "input_tokens": 2841,
+    "input_tokens_details": {
+     "cache_write_tokens": 2838,
+     "cache_write_tokens_details": {
+      "ttl_12h_tokens": 0,
+      "ttl_30m_tokens": 2838
+     },
+     "cached_tokens": 0
+    },
+    "output_tokens": 1649,
+    "output_tokens_details": {
+     "reasoning_tokens": 239
+    },
+    "total_tokens": 4490
+   },
+   "added_at": "2026-12-26T10:06:40+08:00"
+  },
+  {
+   "pmid": "43241056",
+   "title": "Current treatment and future perspectives in anal squamous cell carcinoma: a state of the art summary",
+   "journal": "Best Pract Res Clin Gastroenterol",
+   "journal_full": "Best practice & research. Clinical gastroenterology",
+   "issn": "1532-1916",
+   "issn_linking": "1521-6918",
+   "impact_factor": 5.2,
+   "if_year": "2026",
+   "year": "2026",
+   "month": "Dec",
+   "doi": "10.1016/j.bpg.2026.102172",
+   "ptype": "Review",
+   "ptype_list": [
+    "Review"
+   ],
+   "authors": "Toullec C, Palmieri L, Fonck M, Boillet G, Milhade N, Pouvreau P",
+   "abstract": "BACKGROUND: Squamous cell carcinoma of the anal canal (SCCA) is a rare but increasing HPV-driven malignancy, with approximately 54,306 new cases diagnosed globally in 2022. Definitive chemoradiotherapy (CRT) is the current standard treatment of localised SCCA. However, recurrence occurs in 20-44% of cases, and CRT carries a substantial burden of acute and late toxicity. Furthermore, effective strategies for metastatic disease are needed.\nMETHODS: This article synthesises evidence from randomised trials and guidelines (NCCN, ESMO, ASCO, French Intergroup) to provide a comprehensive update on SCCA management across all stages.\nRESULTS: Chemoradiotherapy (CRT) with 5-fluorouracil/capecitabine and mitomycin C to 50.4 Gy remains the cornerstone of locoregional treatment, achieving complete response rates of 90%. Dose de-escalation (41.4 Gy) maintains oncological outcomes in early-stage tumors, while dose escalation shows no benefit in locally advanced disease. Several trials are now evaluating the integration of immune checkpoint inhibitors (ICIs) into the CRT backbone and HPV ct-DNA-guided strategies. In advanced disease, the phase III POD1UM-303/InterAACT-2 trial established carboplatin-paclitaxel plus retifanlimab as the new first-line standard (PFS primary endpoint: 9.3 vs. 7.4 months; HR 0.62, 95% CI 0.47-0.81, P = 0.0002).\nCONCLUSIONS: SCCA management is rapidly evolving, driven by personalised radiotherapy strategies, biomarker-guided immunotherapy, and novel HPV-targeted cellular therapies.",
+   "watched": [],
+   "related": [
+    {
+     "pmid": "42955180",
+     "date": "2026-10-30",
+     "title_zh": "化學免疫治療時代的晚期肛門鱗狀上皮細胞癌：Retifanlimab、Nivolumab 與實用的治療選擇架構",
+     "score": 6,
+     "one_liner": "晚期ASCC（人數未載）化免對比化療：中位OS為32.8比22.2月，未確證OS優勢。",
+     "sim": 0.236
+    },
+    {
+     "pmid": "42955180",
+     "date": "2026-10-31",
+     "title_zh": "化學免疫治療時代的晚期肛門鱗狀上皮細胞癌：Retifanlimab、Nivolumab 與實用的治療選擇架構",
+     "score": 6,
+     "one_liner": "晚期ASCC（人數未載）化免對比化療：中位OS為32.8比22.2月，未確證OS優勢。",
+     "sim": 0.236
+    },
+    {
+     "pmid": "42855208",
+     "date": "2026-10-11",
+     "title_zh": "肛門癌之磁振造影檢查",
+     "score": 4,
+     "one_liner": "本文綜述MR造影於肛門鱗狀細胞癌的解剖、分期、治療計畫與追蹤角色，並提及HPV ctDNA作為反應評估新興指標。",
+     "sim": 0.23
+    }
+   ],
+   "title_zh": "肛門鱗狀細胞癌的現行治療與未來展望：最新進展綜述",
+   "abstract_zh": "背景：肛管鱗狀細胞癌（SCCA）是一種罕見但發生率持續上升、由 HPV 驅動的惡性腫瘤，2022 年全球約有 54,306 例新診斷病例。根治性化學放射治療（CRT）是目前局限性 SCCA 的標準治療。然而，20–44% 的病例會復發，且 CRT 帶來相當大的急性與晚期毒性負擔。此外，轉移性疾病仍需要有效的治療策略。\n方法：本文綜整隨機試驗及指引（NCCN、ESMO、ASCO、法國跨團體指引）的證據，全面更新各期 SCCA 的處置。\n結果：以 5-fluorouracil／capecitabine 與 mitomycin C 合併總劑量 50.4 Gy 放射治療的 CRT，仍是局部區域治療的基石，完全緩解率達 90%。早期腫瘤降低放射劑量至 41.4 Gy 仍可維持腫瘤學結果，而局部晚期疾病提高放射劑量則未顯示效益。目前數項試驗正評估在 CRT 基礎上加入免疫檢查點抑制劑（ICIs），以及由 HPV ct-DNA 引導的治療策略。在晚期疾病方面，第 III 期 POD1UM-303／InterAACT-2 試驗確立 carboplatin-paclitaxel 加上 retifanlimab 為新的一線標準治療（主要終點無惡化存活期〔PFS〕：9.3 對 7.4 個月；HR 0.62，95% CI 0.47–0.81，P＝0.0002）。\n結論：在個人化放射治療策略、生物標記引導的免疫治療，以及新型 HPV 標靶細胞治療的推動下，SCCA 的處置正快速演進。",
+   "evidence_level": "綜述",
+   "score": 7,
+   "score_reason": "整合隨機試驗與多國指引，適合快速掌握各期 SCCA 的治療更新，值得讀全文釐清降劑量條件與晚期用藥。惟摘要未交代系統性搜尋與品質評估方法，且台灣適應症、給付及可近性仍須另查。",
+   "relevance": "高度相關",
+   "relevance_why": "涵蓋大腸直腸外科參與的肛門癌多專科治療決策，包括根治性 CRT、放射劑量調整及晚期全身治療。",
+   "novelty": "可能改變實務",
+   "one_liner": "晚期SCCA（人數未載）比較化療加免疫與化療，中位PFS為9.3對7.4月。",
+   "action": "對晚期SCCA病人，於多專科會議討論化療加retifanlimab，先確認台灣適應症與給付。",
+   "pico": {
+    "P": "各期肛管鱗狀細胞癌（SCCA）病人；本文綜述涵蓋的總人數及各試驗人數未載。",
+    "I": "現行與新興治療，包括標準 CRT、放射劑量調整、免疫治療及 HPV 導向策略；晚期重點為 carboplatin-paclitaxel 加 retifanlimab。",
+    "C": "依所引研究而異，包括標準放射劑量及單獨 carboplatin-paclitaxel；並非單一比較研究。",
+    "O": "綜述未設定單一主要終點；報告完全緩解、復發、毒性及腫瘤學結果。POD1UM-303／InterAACT-2 的主要終點為 PFS。"
+   },
+   "effects": [],
+   "key_numbers": [
+    "CRT完全緩解率90%；復發率20–44%。",
+    "早期降至41.4 Gy可維持療效；局部晚期加量無益。",
+    "晚期中位PFS：9.3 vs 7.4月；HR 0.62。"
+   ],
+   "cautions": [
+    "綜述未交代系統性搜尋與品質評估，可能有選文偏差。",
+    "降劑量未列分期條件、組間數值及信賴區間，勿全面套用。",
+    "免疫合併治療證據為PFS改善，摘要未報OS與毒性。"
+   ],
+   "unassessable": [
+    "文獻搜尋策略、納入排除標準及證據品質評估方法",
+    "所引隨機試驗的分派隱匿、盲法、ITT 分析及失訪率",
+    "所引試驗的註冊資訊與預設分析計畫",
+    "作者利益衝突與資助來源",
+    "放射降劑量研究的入選條件、追蹤期間及非劣性界值",
+    "晚期合併免疫治療的整體存活、生活品質及毒性結果",
+    "台灣藥物適應症、健保給付、成本效益與可近性"
+   ],
+   "context_verdict": "延伸前作",
+   "context": "相較先前兩篇聚焦晚期 ASCC 化學免疫治療選擇的綜述，本篇將範圍擴展至各期疾病，補上局部治療放射劑量調整與 HPV 導向策略。本文摘要強調 retifanlimab 合併化療的 PFS 優勢，與前作所述 OS 優勢尚未確證並不矛盾；不能將 PFS 改善等同 OS 改善。",
+   "summary_provider": "openai",
+   "summary_model": "gpt-6.1-sol",
+   "summary_usage": {
+    "input_tokens": 3173,
+    "input_tokens_details": {
+     "cache_write_tokens": 3170,
+     "cache_write_tokens_details": {
+      "ttl_12h_tokens": 0,
+      "ttl_30m_tokens": 3170
+     },
+     "cached_tokens": 0
+    },
+    "output_tokens": 1706,
+    "output_tokens_details": {
+     "reasoning_tokens": 237
+    },
+    "total_tokens": 4879
+   },
+   "added_at": "2026-12-26T10:06:40+08:00"
+  },
+  {
+   "pmid": "43241054",
+   "title": "The role of endoscopy in familial adenomatous polyposis: diagnosis, surveillance, and treatment",
+   "journal": "Best Pract Res Clin Gastroenterol",
+   "journal_full": "Best practice & research. Clinical gastroenterology",
+   "issn": "1532-1916",
+   "issn_linking": "1521-6918",
+   "impact_factor": 5.2,
+   "if_year": "2026",
+   "year": "2026",
+   "month": "Dec",
+   "doi": "10.1016/j.bpg.2026.102164",
+   "ptype": "Review",
+   "ptype_list": [
+    "Review"
+   ],
+   "authors": "Zare B, Stasinos K, Vakeeswarasarma V, Nishad N, Georgiades F, Hadjinicolaou A",
+   "abstract": "Familial adenomatous polyposis (FAP) is a hereditary gastrointestinal cancer-predisposition syndrome in which advances in prophylactic colorectal surgery have shifted preventable morbidity towards lifelong endoscopic management of residual and extracolonic disease. This review evaluates the role of endoscopy in diagnosis, surveillance and therapy across the native colorectum, postoperative anatomy and upper gastrointestinal tract. Particular emphasis is placed on high-quality examination, optical characterisation of subtle gastric and duodenal lesions, meticulous inspection of postoperative anatomy and contemporary therapeutic techniques. Endoscopy should inform surgical decisions by defining adenoma distribution, size, morphology, histology and endoscopic controllability. The stomach, non-ampullary duodenum and ampulla must be assessed separately, as Spigelman staging alone is insufficient. FAP-specific evidence supports selective intensive cold-snare resection, treatment of clinically important duodenal lesions, and endoscopic management of suitable rectal, pouch and ampullary adenomas. Treatment choice must also consider suspected invasion, feasibility of complete clearance and the cumulative burden of repeat procedures. Gastric surveillance requires attention to carpeting fundic gland polyposis, white mucosal patches, polypoid mounds and lesion distribution. Evidence for newer image-enhancement modes, computer-aided detection, full-thickness resection and hybrid dissection in FAP remains limited and is largely extrapolated from sporadic disease. Future studies should prioritise technique-level outcomes, standardised reporting and reconstruction strategies that preserve endoscopic access. High-quality endoscopy is an integral component of lifelong cancer prevention and multidisciplinary management in FAP.",
+   "watched": [],
+   "related": [
+    {
+     "pmid": "42683623",
+     "date": "2026-09-03",
+     "title_zh": "ACG臨床指引：腺瘤性大腸直腸息肉症候群之診斷與治療",
+     "score": 7,
+     "one_liner": "本指引以GRADE方法學更新遺傳性腺瘤性大腸息肉症候群（FAP、MAP為主）之基因檢測、內視鏡監測與手術治療建議。",
+     "sim": 0.209
+    },
+    {
+     "pmid": "42683623",
+     "date": "2026-09-04",
+     "title_zh": "ACG臨床指引：腺瘤性大腸息肉症候群之診斷與處置",
+     "score": 6,
+     "one_liner": "ACG更新指引，針對FAP、MAP等腺瘤性息肉症候群，以GRADE方法提出基因檢測、內視鏡監測與手術時機之管理建議。",
+     "sim": 0.209
+    },
+    {
+     "pmid": "42373266",
+     "date": "2026-06-30",
+     "title_zh": "家族性大腸腺瘤性息肉症之手術治療與術後監測",
+     "score": 4,
+     "one_liner": "本文為敘述性綜述，整理FAP患者五種預防性手術方式（IRA、IPAA等）之選擇考量與術後監測現有證據，未提供新試驗數據。",
+     "sim": 0.194
+    }
+   ],
+   "title_zh": "內視鏡在家族性腺瘤性息肉症中的角色：診斷、監測與治療",
+   "abstract_zh": "家族性腺瘤性息肉症（FAP）是一種遺傳性胃腸道癌症易感症候群；隨著預防性大腸直腸手術的進步，可預防之疾病負擔的處理重心，已轉向對殘存及大腸外病灶進行終生內視鏡管理。本綜述評估內視鏡在原有大腸直腸、術後解剖構造及上消化道之診斷、監測與治療中的角色。本文特別強調高品質檢查、細微胃部及十二指腸病灶的光學特徵判讀、術後解剖構造的仔細檢視，以及當代治療技術。內視鏡應藉由確認腺瘤的分布、大小、形態、組織學及能否以內視鏡控制，協助外科決策。胃、非壺腹部十二指腸及壺腹必須分別評估，因為單靠 Spigelman 分期並不足夠。FAP 專屬證據支持選擇性採行密集冷圈套切除、治療具臨床重要性的十二指腸病灶，以及對適合的直腸、儲袋與壺腹腺瘤進行內視鏡處置。治療選擇也必須考量是否疑有侵犯、完整清除的可行性，以及重複處置的累積負擔。胃部監測須注意地毯狀胃底腺息肉症、白色黏膜斑塊、息肉樣隆起及病灶分布。較新影像增強模式、電腦輔助偵測、全層切除與混合式剝離在 FAP 中的證據仍然有限，且主要由散發性疾病的研究外推而來。未來研究應優先關注各項技術的成效、標準化報告，以及可保留內視鏡進入途徑的重建策略。高品質內視鏡是 FAP 終生癌症預防與多專科管理不可或缺的一環。",
+   "evidence_level": "綜述",
+   "score": 6,
+   "score_reason": "對 FAP 術式選擇、術後監測及上消化道評估具實務價值，值得負責遺傳性息肉症照護者閱讀。惟摘要未提供量化療效或證據評讀方法，不能視為改變治療門檻的高確定性證據。",
+   "relevance": "高度相關",
+   "relevance_why": "直接涉及大腸直腸外科照護 FAP 時的手術決策、殘存直腸與儲袋監測，以及終生跨科追蹤。",
+   "novelty": "再確認已知",
+   "one_liner": "本綜述整理FAP終生內視鏡管理，涵蓋術前、術後及上消化道；未報告人數、組間比較或量化效果。",
+   "action": "檢視FAP術後病人的直腸／儲袋及上消化道追蹤計畫；胃、十二指腸與壺腹請分別評估。",
+   "pico": {
+    "P": "FAP 患者，涵蓋保留原有大腸直腸及接受手術後者；摘要未提供總人數。",
+    "I": "高品質內視鏡診斷、終生監測及選擇性病灶治療，涵蓋大腸直腸、術後構造與上消化道。",
+    "C": "無對照組",
+    "O": "未指定主要或次要 outcome；討論癌症預防、病灶辨識與控制、完整清除可行性及重複處置負擔。"
+   },
+   "effects": [],
+   "key_numbers": [
+    "納入研究數與病人總數：摘要未提供",
+    "癌症發生率與完整清除率：摘要未提供",
+    "併發症率、組間差異及信賴區間：摘要未提供"
+   ],
+   "cautions": [
+    "未提供對照組或量化效果，無法估計癌症預防效益與傷害。",
+    "新型影像與切除技術多由散發性病灶外推，FAP適用性未定。",
+    "勿以Spigelman分期取代胃與壺腹評估，否則可能漏判風險。"
+   ],
+   "unassessable": [
+    "文獻檢索策略、納入排除標準及是否進行系統性搜尋",
+    "納入研究的數量、樣本數、研究設計與偏誤風險",
+    "各項治療建議的證據確定性與推薦強度",
+    "原始研究的追蹤期間、失訪率及長期癌症結局",
+    "不同監測間隔與內視鏡介入門檻的比較效果",
+    "作者利益衝突、資金來源及成本效益"
+   ],
+   "context_verdict": "延伸前作",
+   "context": "相較先前兩篇 ACG 指引所涵蓋的基因檢測、監測與手術時機，本篇進一步聚焦內視鏡檢查品質、上消化道分區評估及治療技術。也補充先前 FAP 手術與術後監測綜述中的內視鏡操作面向，但摘要未提供足以推翻既有建議的新比較數據。",
+   "summary_provider": "openai",
+   "summary_model": "gpt-6.1-sol",
+   "summary_usage": {
+    "input_tokens": 3134,
+    "input_tokens_details": {
+     "cache_write_tokens": 3131,
+     "cache_write_tokens_details": {
+      "ttl_12h_tokens": 0,
+      "ttl_30m_tokens": 3131
+     },
+     "cached_tokens": 0
+    },
+    "output_tokens": 1550,
+    "output_tokens_details": {
+     "reasoning_tokens": 129
+    },
+    "total_tokens": 4684
+   },
+   "added_at": "2026-12-26T10:06:40+08:00"
+  },
+  {
+   "pmid": "43241053",
+   "title": "Choosing the first biologic in pediatric Crohn's disease: Evidence, uncertainty, and the continuing role of anti-TNF therapy",
+   "journal": "Best Pract Res Clin Gastroenterol",
+   "journal_full": "Best practice & research. Clinical gastroenterology",
+   "issn": "1532-1916",
+   "issn_linking": "1521-6918",
+   "impact_factor": 5.2,
+   "if_year": "2026",
+   "year": "2026",
+   "month": "Dec",
+   "doi": "10.1016/j.bpg.2026.102163",
+   "ptype": "Review",
+   "ptype_list": [
+    "Review"
+   ],
+   "authors": "Kakiuchi T",
+   "abstract": "The expanding therapeutic landscape of pediatric Crohn's disease has made selection of the first biologic increasingly complex. This practical review evaluates whether tumor necrosis factor (TNF) inhibition should remain the reference first-biologic strategy, focusing on evidence generated at or near treatment initiation rather than cross-trial efficacy estimates. Infliximab has uniquely direct randomized first-line strategy data and long-term pediatric follow-up, while adalimumab is supported by first-line cohorts and comparative studies showing broadly similar outcomes within the anti-TNF class. Ustekinumab is the strongest non-TNF challenger, with prospective phase 3 pediatric data including a substantial subgroup without previous biologic failure. Vedolizumab has prospective pediatric efficacy data and preliminary mixed-inflammatory-bowel-disease comparative evidence, but Crohn's disease-specific first-line comparisons remain limited. Published pediatric selective interleukin-23 evidence is still concentrated in refractory disease. Anti-TNF therapy therefore remains the most evidence-secure reference first-biologic class, not because alternative mechanisms have been shown to be inferior, but because its first-line evidence is the most direct and mature. Individual selection should also incorporate disease behavior, perianal disease, growth, need for rapid control, treatment burden, safety context, and family preference.",
+   "watched": [],
+   "related": [
+    {
+     "pmid": "43167597",
+     "date": "2026-12-13",
+     "title_zh": "Crohn氏症患者先前使用ustekinumab後接受anti-TNF治療的有效性：傾向分數加權世代研究",
+     "score": 5,
+     "one_liner": "173名CD患者比較UST後與初線anti-TNF，52週無類固醇緩解51.4%對65.2%。",
+     "sim": 0.2
+    },
+    {
+     "pmid": "43153018",
+     "date": "2026-12-09",
+     "title_zh": "兒童發炎性腸道疾病使用anti-TNF合併免疫調節劑與anti-TNF單藥治療之比較：系統性回顧與統合分析",
+     "score": 5,
+     "one_liner": "在3512名兒童IBD中，合併免疫調節劑較anti-TNF單藥少失去反應（p=0.004；幅度未報）。",
+     "sim": 0.187
+    },
+    {
+     "pmid": "43153018",
+     "date": "2026-12-10",
+     "title_zh": "兒童發炎性腸道疾病使用anti-TNF合併免疫調節劑與anti-TNF單藥治療之比較：系統性回顧與統合分析",
+     "score": 5,
+     "one_liner": "在3512名兒童IBD中，合併免疫調節劑較anti-TNF單藥少失去反應（p=0.004；幅度未報）。",
+     "sim": 0.187
+    }
+   ],
+   "title_zh": "兒童Crohn氏症首個生物製劑的選擇：證據、不確定性與anti-TNF治療的持續角色",
+   "abstract_zh": "兒童Crohn氏症的治療選項持續擴展，使首個生物製劑的選擇日益複雜。本實務導向綜述評估腫瘤壞死因子（TNF）抑制治療是否仍應作為首個生物製劑策略的參考標準，重點放在治療開始時或接近開始時所產生的證據，而非跨試驗的療效估計。Infliximab具有其他藥物所沒有的直接隨機首線治療策略資料，以及長期兒童追蹤資料；adalimumab則有首線治療世代研究，以及顯示anti-TNF類別內治療結果大致相近的比較研究支持。Ustekinumab是非TNF機轉藥物中最有力的挑戰者，具有前瞻性第3期兒童研究資料，其中包含相當比例先前未曾發生生物製劑治療失敗的次群組。Vedolizumab具有前瞻性兒童療效資料，以及納入不同類型發炎性腸道疾病族群的初步比較證據，但Crohn氏症專屬的首線治療比較仍有限。已發表的兒童選擇性介白素-23治療證據，目前仍集中於難治性疾病。因此，anti-TNF治療仍是證據最穩固的首個生物製劑參考類別；這並非因為其他作用機轉已被證明較差，而是因為其首線治療證據最直接且成熟。個別治療選擇也應納入疾病行為、肛周疾病、生長、快速控制病情的需求、治療負擔、安全性背景及家庭偏好。",
+   "evidence_level": "綜述",
+   "score": 5,
+   "score_reason": "聚焦首線治療證據的直接性，對兒童CD跨科決策有參考價值；但摘要未提供量化比較或文獻評讀方法，無法據此判斷各藥的效益差距。",
+   "relevance": "中度相關",
+   "relevance_why": "與兒童CD及肛周疾病的內外科共同照護相關，但主題是生物製劑選擇，並非手術介入。",
+   "novelty": "再確認已知",
+   "one_liner": "在兒童CD（人數未報）中，綜述anti-TNF與其他首線生物製劑，認為前者證據最成熟，未報比較效量。",
+   "action": "目前不需改變做法；兒童CD首選生物製劑時，與兒童腸胃科共同評估肛周病灶、生長及快速控制需求。",
+   "pico": {
+    "P": "考慮開始首個生物製劑的兒童Crohn氏症患者；綜述涵蓋總人數未報",
+    "I": "以anti-TNF（infliximab、adalimumab）作為首個生物製劑",
+    "C": "其他作用機轉生物製劑，包括ustekinumab、vedolizumab及選擇性介白素-23抑制劑；非單一直接對照研究",
+    "O": "首線治療證據的直接性與成熟度、療效及長期追蹤；未指定主要或次要結局，也未提供量化結果"
+   },
+   "effects": [],
+   "key_numbers": [
+    "摘要未報納入研究數或總人數",
+    "未報各藥緩解率、絕對差異或信賴區間",
+    "未報陰性比較數據，無法估計ARR或NNT"
+   ],
+   "cautions": [
+    "首線證據較成熟，不等於已證明療效優於其他機轉。",
+    "未曾生物製劑失敗，不等於從未使用；須核對次群組定義。",
+    "未報絕對療效、信賴區間及安全性數據，無法量化取捨。"
+   ],
+   "unassessable": [
+    "文獻搜尋策略、納入排除標準及是否系統性選文",
+    "納入研究數、總樣本數及各研究偏差風險",
+    "原始隨機試驗的分派隱蔽、盲法及ITT分析",
+    "原始研究的失訪率、缺失資料處理及試驗註冊",
+    "各藥比較研究的混雜控制與族群可比性",
+    "緩解、黏膜癒合、生長、手術及安全性結局的定義與效量",
+    "作者利益衝突、資助來源及成本效益"
+   ],
+   "context_verdict": "延伸前作",
+   "context": "先前列出的兒童IBD統合分析著重anti-TNF合併免疫調節劑或單藥治療，本篇則將決策往前延伸至首個生物製劑應選哪一類，補充不同機轉首線證據成熟度的討論。兩者問題不同，不能用先前合併治療較少失去反應的結果，證明anti-TNF優於其他生物製劑。",
+   "summary_provider": "openai",
+   "summary_model": "gpt-6.1-sol",
+   "summary_usage": {
+    "input_tokens": 3073,
+    "input_tokens_details": {
+     "cache_write_tokens": 3070,
+     "cache_write_tokens_details": {
+      "ttl_12h_tokens": 0,
+      "ttl_30m_tokens": 3070
+     },
+     "cached_tokens": 0
+    },
+    "output_tokens": 1603,
+    "output_tokens_details": {
+     "reasoning_tokens": 271
+    },
+    "total_tokens": 4676
+   },
+   "added_at": "2026-12-26T10:06:40+08:00"
+  },
+  {
+   "pmid": "43241049",
+   "title": "Small bowel adenocarcinoma",
+   "journal": "Best Pract Res Clin Gastroenterol",
+   "journal_full": "Best practice & research. Clinical gastroenterology",
+   "issn": "1532-1916",
+   "issn_linking": "1521-6918",
+   "impact_factor": 5.2,
+   "if_year": "2026",
+   "year": "2026",
+   "month": "Dec",
+   "doi": "10.1016/j.bpg.2026.102145",
+   "ptype": "Review",
+   "ptype_list": [
+    "Review"
+   ],
+   "authors": "Aparicio T",
+   "abstract": "Small bowel adenocarcinomas (SBA) are rare tumors, but their incidence is increasing. The most common primary location is the duodenum. Althaugh SBA is most often sporadic, some diseases are risk factors, such as Crohn's disease, as are genetic predispositions to cancer, such as Lynch syndrome and familial adenomatous polyposis. Molecular phenotyping has revealed some differences between SBA and colorectal cancer. After R0 surgical resection, the main prognostic factor is lymph node involvement. The indication for adjuvant chemotherapy is controversial. The results of the randomized BALLAD trial, which evaluated the benefit of adjuvant chemotherapy, are awaited. For metastatic disease, retrospectives studies suggest that platinum-based chemotherapy is the most effective treatment, but no significant improvement has been achieved for decades. The randomized PRODIGE 86-FFCD-GONO-FOLFIRINOX-SBA trial, which is evaluating FOLFIRINOX and FOLFOX, is ongoing. Dramatic effects have been reported with immunotherapy in tumors with a deficient mismatch repair system. Anti-EGFR and antiangiogenic treatments deserve further evaluation. Other targeted therapy may be effective in cases of specific molecular alterations.",
+   "watched": [],
+   "related": [],
+   "title_zh": "小腸腺癌",
+   "abstract_zh": "小腸腺癌（SBA）是罕見腫瘤，但其發生率正在上升。最常見的原發部位是十二指腸。雖然 SBA 多為散發性，但某些疾病是其危險因子，例如克隆氏症；癌症的遺傳易感性也是危險因子，例如 Lynch 症候群與家族性腺瘤性息肉症。分子表型分析顯示，SBA 與大腸直腸癌之間存在一些差異。在 R0 手術切除後，主要的預後因子是淋巴結侵犯。輔助化學治療的適應症仍有爭議。評估輔助化學治療效益的隨機 BALLAD 試驗，其結果仍待公布。對於轉移性疾病，回溯性研究顯示，以鉑類為基礎的化學治療是最有效的治療，但數十年來尚未取得顯著進展。比較 FOLFIRINOX 與 FOLFOX 的隨機 PRODIGE 86-FFCD-GONO-FOLFIRINOX-SBA 試驗正在進行中。在錯配修復系統缺陷的腫瘤中，已有免疫治療產生顯著療效的報告。抗 EGFR 與抗血管新生治療值得進一步評估。對於具有特定分子變異的病例，其他標靶治療可能有效。",
+   "evidence_level": "綜述",
+   "score": 5,
+   "score_reason": "可快速掌握罕見小腸腺癌的治療爭議與研究方向，但摘要未提供文獻搜尋方法或量化療效，無法判定治療效益大小。對照護 SBA 的團隊值得選讀，對一般大腸直腸外科日常決策的直接影響有限。",
+   "relevance": "中度相關",
+   "relevance_why": "涉及腸道腫瘤手術後與轉移性疾病的治療，但 SBA 罕見，且不能直接套用大腸直腸癌證據。",
+   "novelty": "再確認已知",
+   "one_liner": "本綜述整理小腸腺癌治療，未提供比較人數或效應值；術後輔助化療效益仍有爭議。",
+   "action": "遇到 R0 切除後或轉移性 SBA，選讀全文供多專科討論；勿僅憑此摘要更換療程。",
+   "pico": {
+    "P": "小腸腺癌病人，涵蓋 R0 切除後及轉移性疾病；未提供總人數",
+    "I": "手術、輔助化療、鉑類化療、免疫治療與標靶治療的文獻綜述",
+    "C": "本綜述無單一對照組；提及進行中的 FOLFIRINOX 與 FOLFOX 隨機比較試驗",
+    "O": "未指定主要或次要結局；討論淋巴結侵犯的預後意義及各類全身性治療效益"
+   },
+   "effects": [],
+   "key_numbers": [
+    "R0 切除後：未提供依淋巴結狀態分層的存活率",
+    "輔助化療：未提供兩組絕對效益或信賴區間",
+    "轉移性治療：未提供反應率、存活期或陰性比較數據"
+   ],
+   "cautions": [
+    "鉑類化療的優勢來自回溯性研究，不能確立因果。",
+    "免疫治療顯著療效限於 dMMR 報告，不宜外推所有 SBA。",
+    "未報樣本數、絕對療效或信賴區間，無法量化效益。"
+   ],
+   "unassessable": [
+    "綜述的文獻搜尋策略、納入標準與證據品質評估方法",
+    "各治療證據的樣本數、病人特徵、追蹤期間與偏差風險",
+    "所引隨機試驗的分派隱蔽、盲法、ITT 分析及失訪率",
+    "所引試驗的註冊資料與預先指定結局",
+    "治療毒性、生活品質及成本效益",
+    "作者利益衝突與研究資助來源"
+   ],
+   "context_verdict": "無相關前作",
+   "context": "無相關前作",
+   "summary_provider": "openai",
+   "summary_model": "gpt-6.1-sol",
+   "summary_usage": {
+    "input_tokens": 2735,
+    "input_tokens_details": {
+     "cache_write_tokens": 2732,
+     "cache_write_tokens_details": {
+      "ttl_12h_tokens": 0,
+      "ttl_30m_tokens": 2732
+     },
+     "cached_tokens": 0
+    },
+    "output_tokens": 1311,
+    "output_tokens_details": {
+     "reasoning_tokens": 179
+    },
+    "total_tokens": 4046
+   },
+   "added_at": "2026-12-26T10:06:40+08:00"
+  },
+  {
+   "pmid": "43235433",
+   "title": "Low anterior resection syndrome after intersphincteric resection for low and ultralow rectal cancer: a systematic review and meta-analysis with narrative synthesis of reported factors",
+   "journal": "World J Surg Oncol",
+   "journal_full": "World journal of surgical oncology",
+   "issn": "1477-7819",
+   "issn_linking": "1477-7819",
+   "impact_factor": 2.8,
+   "if_year": "2026",
+   "year": "2026",
+   "month": "Jul",
+   "doi": "10.1111/codi.15517",
+   "ptype": "Systematic Review, Meta-Analysis",
+   "ptype_list": [
+    "Systematic Review",
+    "Meta-Analysis",
+    "Review"
+   ],
+   "authors": "Shamohammadi M, Ullah S, Yiasemidou M, Bahardoust M, Garavand A, Yarahmadi D",
+   "abstract": "BACKGROUND: Intersphincteric resection (ISR) is an important sphincter-preserving option for low and ultralow rectal cancer. However, postoperative bowel dysfunction remains a major concern. This systematic review and meta-analysis evaluated the prevalence and severity distribution of Low Anterior Resection Syndrome (LARS) after ISR and summarized reported factors potentially associated with major LARS.\nMETHODS: Clinical studies reporting ISR-specific LARS score data after surgery for low or ultralow rectal cancer were included. The primary outcome was the pooled prevalence of LARS severity (major, minor, no). Random-effects models were used to estimate pooled prevalence. Reported factors potentially associated with major LARS were synthesized narratively because of heterogeneous reporting. Risk of bias was assessed using the JBI checklist and QUIPS.\nRESULTS: Eighteen studies including 1,337 ISR patients were included, of whom 1,141 had postoperative LARS score data. The pooled prevalence (18 studies) of major LARS was 46% (95%CI, 33%-60%; I²= 97.05%). The pooled prevalence (13 studies) of minor LARS was 25% (95%CI, 17%-33%; I²= 87.20%), and the pooled prevalence (13 studies) of no LARS was 37% (95%CI, 24%-49%; I²=9 4.71%). Narrative synthesis identified several reported factors associated with LARS burden, including distal tumor location, low anastomotic level, chemoradiotherapy, reconstruction/anastomotic technique, and timing of functional assessment.\nCONCLUSION: Major LARS was estimated to affect nearly half of patients after ISR for low and ultralow rectal cancer. Reported associated factors were inconsistent and should be considered hypothesis-generating. Standardized ISR-specific LARS score reporting and prospective studies evaluating predictors of postoperative bowel dysfunction are needed.",
+   "watched": [],
+   "related": [
+    {
+     "pmid": "42578777",
+     "date": "2026-08-12",
+     "title_zh": "低前位切除症候群（LARS）之盛行率與危險因子：統合分析與次群組分析",
+     "score": 5,
+     "one_liner": "統合21篇研究3,730名直腸癌術後病人，發現重度LARS合併盛行率36.8%，低位腫瘤與新輔助放化療為顯著危險因子。",
+     "sim": 0.386
+    },
+    {
+     "pmid": "42578777",
+     "date": "2026-08-13",
+     "title_zh": "低前位切除症候群（LARS）之發生率與風險因子：統合分析暨次群組分析",
+     "score": 5,
+     "one_liner": "在21篇研究3,730名直腸癌術後病人中，統合分析發現重度LARS發生率36.8%，低位腫瘤與新輔助放化療為顯著風險因子。",
+     "sim": 0.386
+    },
+    {
+     "pmid": "42463577",
+     "date": "2026-07-18",
+     "title_zh": "低前位切除症候群（LARS）之病人自述結果：開腹手術與機器手臂手術之比較",
+     "score": 5,
+     "one_liner": "在184位直腸/乙狀結腸癌術後病人中，比較開腹與機器手臂手術，LARS發生率無顯著差異（重度39.1% vs. 39.2%，p=0.451）。",
+     "sim": 0.265
+    }
+   ],
+   "title_zh": "低位與超低位直腸癌接受括約肌間切除術後的低前位切除症候群：系統性回顧、統合分析及已報告相關因素的敘述性綜整",
+   "abstract_zh": "背景：括約肌間切除術（ISR）是低位與超低位直腸癌重要的保留括約肌手術選項。然而，術後排便功能障礙仍是一大疑慮。本系統性回顧與統合分析評估ISR後低前位切除症候群（LARS）的盛行率與嚴重程度分布，並彙整已報告、可能與重度LARS相關的因素。\n方法：納入針對低位或超低位直腸癌術後、提供ISR專屬LARS評分資料的臨床研究。主要結果為各嚴重程度LARS（重度、輕度、無）的合併盛行率。使用隨機效應模型估計合併盛行率。由於報告方式存在異質性，對已報告、可能與重度LARS相關的因素採敘述性綜整。使用JBI檢核表與QUIPS工具評估偏誤風險。\n結果：共納入18篇研究、1,337名ISR病人，其中1,141人有術後LARS評分資料。重度LARS的合併盛行率（18篇研究）為46%（95%信賴區間，33%–60%；I²＝97.05%）。輕度LARS的合併盛行率（13篇研究）為25%（95%信賴區間，17%–33%；I²＝87.20%），無LARS的合併盛行率（13篇研究）為37%（95%信賴區間，24%–49%；I²＝94.71%）。敘述性綜整辨識出數項已報告與LARS負擔相關的因素，包括腫瘤位置偏遠端、吻合位置低、放化療、重建／吻合技術，以及功能評估的時間點。\n結論：估計低位與超低位直腸癌病人接受ISR後，近半數會出現重度LARS。已報告的相關因素並不一致，應視為假說生成之用。未來需要標準化的ISR專屬LARS評分報告，以及評估術後排便功能障礙預測因子的前瞻性研究。",
+   "evidence_level": "統合分析",
+   "score": 6,
+   "score_reason": "聚焦ISR族群，對術前功能風險溝通高度實用，值得閱讀全文確認評估時點與病人組成。但重度LARS的異質性極高，相關因素僅為敘述性綜整，無法據此比較術式或建立個人化預測。",
+   "relevance": "高度相關",
+   "relevance_why": "直接涉及低位直腸癌保肛決策、ISR術前告知及術後排便功能追蹤。",
+   "novelty": "再確認已知",
+   "one_liner": "彙整1,337名ISR病人、無直接對照，重度LARS合併盛行率46%。",
+   "action": "對考慮ISR的低位或超低位直腸癌病人，術前說明重度LARS約占近半，並討論保肛後功能風險。",
+   "pico": {
+    "P": "18篇研究共1,337名低位或超低位直腸癌ISR病人，其中1,141人有術後LARS評分資料。",
+    "I": "接受括約肌間切除術（ISR）。",
+    "C": "無對照組；本次統合未提供其他術式的直接比較。",
+    "O": "主要結果為重度、輕度及無LARS的合併盛行率；另敘述性綜整可能與重度LARS相關的已報告因素。"
+   },
+   "effects": [],
+   "key_numbers": [
+    "重度LARS 46%（95%CI 33–60%）；I²＝97.05%",
+    "輕度LARS 25%（95%CI 17–33%）；13篇研究",
+    "無LARS 37%（95%CI 24–49%）；13篇研究"
+   ],
+   "cautions": [
+    "重度LARS異質性極高，46%不可直接當作個別病人的風險。",
+    "三類來自不同研究集合且分別統合，比例不可直接相加。",
+    "相關因素結果不一致且無直接術式對照，不能推論因果或術式優劣。"
+   ],
+   "unassessable": [
+    "文獻搜尋資料庫、搜尋期間、語言限制與完整納入排除條件",
+    "納入研究的設計分布、各研究樣本數及追蹤完整性",
+    "JBI與QUIPS偏誤風險評估的實際結果",
+    "各研究功能評估時點、與造口關閉的時間關係及追蹤長度",
+    "未取得術後LARS評分資料的原因與缺失資料處理",
+    "各相關因素的效應量、信賴區間及混雜因子調整情形",
+    "ISR切除範圍、重建技術及放化療方案的分布",
+    "敏感度分析、發表偏誤評估與證據確定性",
+    "系統性回顧計畫註冊、資金來源及利益衝突"
+   ],
+   "context_verdict": "延伸前作",
+   "context": "相較前兩篇一般直腸癌術後LARS統合分析，本篇聚焦ISR，補上低位與超低位直腸癌保肛後的功能風險資料。重度LARS合併盛行率為46%，但不能與前作36.8%直接比較並推論ISR增加風險，因族群、評估時點及研究組成可能不同。先前開腹與機器手臂比較研究處理的是手術途徑，並非本篇的ISR特定問題。",
+   "summary_provider": "openai",
+   "summary_model": "gpt-6.1-sol",
+   "summary_usage": {
+    "input_tokens": 3267,
+    "input_tokens_details": {
+     "cache_write_tokens": 3264,
+     "cache_write_tokens_details": {
+      "ttl_12h_tokens": 0,
+      "ttl_30m_tokens": 3264
+     },
+     "cached_tokens": 0
+    },
+    "output_tokens": 1776,
+    "output_tokens_details": {
+     "reasoning_tokens": 251
+    },
+    "total_tokens": 5043
+   },
+   "added_at": "2026-12-25T10:16:55+08:00"
+  },
+  {
+   "pmid": "43234843",
+   "title": "Type 2 diabetes-driven metabolic reprogramming reshapes the colorectal cancer ecosystem",
+   "journal": "Signal Transduct Target Ther",
+   "journal_full": "Signal transduction and targeted therapy",
+   "issn": "2059-3635",
+   "issn_linking": "2059-3635",
+   "impact_factor": 81.2,
+   "if_year": "2026",
+   "year": "2026",
+   "month": "Dec",
+   "doi": "10.1016/j.trecan.2025.04.010",
+   "ptype": "Journal Article",
+   "ptype_list": [],
+   "authors": "Ding J, Hu H, Rui Y, Pan T, Yu L, Zou X",
+   "abstract": "Type 2 diabetes mellitus (T2DM) aggravates colorectal cancer (CRC), yet how systemic metabolic stress rewires the tumor microenvironment remains incompletely defined. We integrated iTRAQ proteomics, single-cell RNA sequencing, and multiplex immunofluorescence in CRC with or without T2DM. In the independent tissue microarray cohort, compared with NDM-CRC, DM-CRC was also associated with significantly shorter disease-free survival. Proteomics corroborated matrix activation, proangiogenic signaling, immune dysregulation, and oxidative/lipid metabolic reprogramming in diabetic CRC. Single-cell analysis revealed a diabetes-specific metabolic-proliferative cancer cell subtype driven by SREBF1, which exhibited concurrent activation of glycolysis, oxidative phosphorylation, and lipid metabolism. The stroma was dominated by BHLHE41-regulated MMP1⁺ fibroblasts with profibrotic and inflammatory outputs, and the expansion of ESM1+ tip endothelial cells was characterized by mTORC1 activation and weakened junctional integrity. The immune composition shifted toward suppression, with enrichment of IFIT2⁺ neutrophils, CXCL5⁺ M2-like macrophages, LAG3⁺ exhausted CD8⁺ T cells, and TNFRSF4⁺ Tregs. Ligand-receptor mapping revealed a diabetes-selective signaling architecture centered on TGF-β and MPZL1 that strengthens fibroblast‒endothelial-immune crosstalk and converges on malignant cells, coupling structural remodeling to metabolic adaptation. Overall, T2DM imprints a fibrotic, high-flux, and immune-restricted CRC ecosystem and reveals that a BHLHE41-regulated TGF-β and MPZL1 signaling network is a plausible therapeutic entry point that warrants prospective validation.",
+   "watched": [],
+   "related": [],
+   "title_zh": "第2型糖尿病驅動的代謝重編程重塑大腸直腸癌生態系",
+   "abstract_zh": "第2型糖尿病（T2DM）會加重大腸直腸癌（CRC），但全身性代謝壓力如何重塑腫瘤微環境，仍未完全釐清。我們整合了合併或未合併T2DM之CRC的iTRAQ蛋白質體學、單細胞RNA定序及多重免疫螢光分析。在獨立的組織微陣列世代中，相較於未合併糖尿病的CRC（NDM-CRC），合併糖尿病的CRC（DM-CRC）亦與顯著較短的無病存活期相關。蛋白質體學證實，糖尿病相關CRC具有基質活化、促血管新生訊號、免疫失調，以及氧化代謝與脂質代謝重編程。單細胞分析發現一種由SREBF1驅動、糖尿病特有的代謝－增殖型癌細胞亞型，其糖解作用、氧化磷酸化及脂質代謝同時活化。間質以受BHLHE41調控的MMP1⁺纖維母細胞為主，具有促纖維化及發炎性產出；擴增的ESM1⁺尖端內皮細胞則以mTORC1活化及細胞間連結完整性減弱為特徵。免疫組成轉向抑制狀態，IFIT2⁺嗜中性球、CXCL5⁺類M2巨噬細胞、LAG3⁺耗竭型CD8⁺ T細胞及TNFRSF4⁺調節型T細胞（Tregs）均增加。配體－受體圖譜分析揭示一種糖尿病選擇性的訊號架構，以TGF-β與MPZL1為核心，強化纖維母細胞、內皮細胞與免疫細胞之間的交互溝通，並匯聚至惡性細胞，將結構重塑與代謝適應連結起來。整體而言，T2DM塑造出纖維化、高代謝通量且免疫受限的CRC生態系，並揭示受BHLHE41調控的TGF-β與MPZL1訊號網絡可能是合理的治療切入點，值得進行前瞻性驗證。",
+   "evidence_level": "其他",
+   "score": 4,
+   "score_reason": "多體學分析搭配獨立組織微陣列世代，具機轉研究價值；但摘要未報樣本數、存活效應量或混雜校正，無法支持改變台灣大腸直腸外科臨床處置。",
+   "relevance": "低度相關",
+   "relevance_why": "雖聚焦合併糖尿病的CRC，主要仍是腫瘤微環境機轉，未直接檢驗外科處置或可用的治療策略。",
+   "novelty": "仍屬早期",
+   "one_liner": "在人數未報的CRC病人中，比較合併與未合併T2DM者，前者無病存活較短，未報差異幅度。",
+   "action": "目前不需改變做法；對合併T2DM的CRC病人，勿僅據此研究新增標靶治療或加密追蹤。",
+   "pico": {
+    "P": "合併或未合併T2DM的CRC病人與腫瘤組織，含獨立組織微陣列世代；各世代人數未報。",
+    "I": "合併T2DM；以iTRAQ蛋白質體學、單細胞RNA定序及多重免疫螢光分析。",
+    "C": "未合併糖尿病的CRC（NDM-CRC）。",
+    "O": "摘要未指定主要與次要終點；報告無病存活、癌細胞代謝亞型、間質與免疫細胞組成，以及配體－受體訊號網絡。"
+   },
+   "effects": [],
+   "key_numbers": [
+    "各組與獨立驗證世代人數均未報。",
+    "無病存活顯著較短；未報絕對率、HR或信賴區間。",
+    "未報治療比較或陰性結果，無法量化臨床效益。"
+   ],
+   "cautions": [
+    "糖尿病與較差存活為相關性，不能據此判定因果。",
+    "訊號網絡屬機轉線索，尚不能推論抑制後可改善存活。",
+    "未報樣本數、絕對存活率、效應量及信賴區間。"
+   ],
+   "unassessable": [
+    "病人招募方式、納排條件及研究為前瞻性或回溯性",
+    "各分析與獨立組織微陣列世代的樣本數、代表性及彼此重疊情形",
+    "糖尿病病程、血糖控制與降血糖藥物暴露",
+    "癌症分期、肥胖、共病及抗癌治療等混雜因子的校正",
+    "無病存活定義、追蹤長度、失訪率及缺失資料處理",
+    "組織判讀與分析是否盲化",
+    "多重比較校正、批次效應處理及訊號網絡的功能性驗證",
+    "研究註冊、預先指定分析計畫、資金來源及利益衝突"
+   ],
+   "context_verdict": "無相關前作",
+   "context": "無相關前作",
+   "summary_provider": "openai",
+   "summary_model": "gpt-6.1-sol",
+   "summary_usage": {
+    "input_tokens": 2866,
+    "input_tokens_details": {
+     "cache_write_tokens": 2863,
+     "cache_write_tokens_details": {
+      "ttl_12h_tokens": 0,
+      "ttl_30m_tokens": 2863
+     },
+     "cached_tokens": 0
+    },
+    "output_tokens": 1682,
+    "output_tokens_details": {
+     "reasoning_tokens": 247
+    },
+    "total_tokens": 4548
+   },
+   "added_at": "2026-12-25T10:16:55+08:00"
+  },
+  {
+   "pmid": "43238012",
+   "title": "Sex Differences in Perioperative and Survival Outcomes After Resection of Stage IV Colorectal Cancer: A Two-Centre Cohort Study",
+   "journal": "Curr Oncol",
+   "journal_full": "Current oncology (Toronto, Ont.)",
+   "issn": "1718-7729",
+   "issn_linking": "1198-0052",
+   "impact_factor": 3.6,
+   "if_year": "2026",
+   "year": "2026",
+   "month": "Nov",
+   "doi": "10.3390/curroncol33120740",
+   "ptype": "Multicenter Study",
+   "ptype_list": [
+    "Multicenter Study"
+   ],
+   "authors": "Goodall K, Centauri S, Asghari-Jafarabadi M, Baqar A, Georges C, McMurrick P",
+   "abstract": "Background: Whether sex-related differences in presentation and perioperative management are accompanied by differences in overall survival (OS) after primary resection of Stage IV colorectal cancer remains uncertain. Methods: We analysed 412 patients (208 males, 204 females) treated at two Melbourne hospitals (2010-2022), using Kaplan-Meier analysis and a primary pooled Cox model adjusted for age, ASA class, and tumour site. Results: Females more often had colon primaries (83.5% vs. 72.5%; p = 0.008) and, in unadjusted comparisons, fewer surgical complications (14.8% vs. 24.6%; p = 0.012), although any-complication rates were similar (26.0% vs. 29.0%; p = 0.495). Stoma formation was more frequent in males (41.3% vs. 28.6%; p = 0.007). Five-year OS was 29.8% in males and 25.8% in females. The primary adjusted female-versus-male HR for death was 1.25 (95% CI 0.96-1.63; p = 0.101; 350 patients, 222 deaths), consistent with the exploratory extensive model. Conclusions: Perioperative patterns differed by sex, but no statistically significant OS difference was detected. The findings do not establish equivalence or causality.",
+   "watched": [],
+   "related": [
+    {
+     "pmid": "42747085",
+     "date": "2026-09-17",
+     "title_zh": "機器人與腹腔鏡低前位切除術治療直腸癌之性別特異性癌症相關存活分析：多中心研究",
+     "score": 4,
+     "one_liner": "在380名接受LAR的直腸癌病人中（配對後男172/女114），比較機器人與腹腔鏡手術，兩性別五年疾病特異性存活率均無顯著差異。",
+     "sim": 0.221
+    },
+    {
+     "pmid": "42747085",
+     "date": "2026-09-18",
+     "title_zh": "機器人手臂與腹腔鏡低前位切除術治療直腸腺癌之性別分層癌症相關存活分析：多中心研究",
+     "score": 4,
+     "one_liner": "在380名直腸癌LAR病人性別分層分析中，機器人組住院天數較短、女性淋巴結摘取較少，兩性五年疾病特異存活率均無差異。",
+     "sim": 0.221
+    },
+    {
+     "pmid": "42382226",
+     "date": "2026-07-01",
+     "title_zh": "肝臟移植治療大腸直腸癌肝轉移後，基於[18F]FDG PET/CT代謝腫瘤體積(MTV)之性別相關存活差異",
+     "score": 3,
+     "one_liner": "在45名接受LT治療nCRLM患者中，比較男女性存活，發現高MTV女性OS中位25個月顯著短於男性59個月(p<0.001)。",
+     "sim": 0.213
+    }
+   ],
+   "title_zh": "第四期大腸直腸癌切除術後圍手術期與存活結果的性別差異：雙中心世代研究",
+   "abstract_zh": "背景：第四期大腸直腸癌病人在臨床表現與圍手術期處置上的性別差異，是否伴隨原發腫瘤切除後整體存活（OS）的差異，目前仍不確定。方法：我們分析2010至2022年間於墨爾本兩家醫院接受治療的412名病人（男性208名、女性204名），採用Kaplan–Meier分析，以及校正年齡、ASA分級與腫瘤部位的主要合併Cox模型。結果：女性的原發腫瘤較常位於結腸（83.5% vs. 72.5%；p = 0.008）；在未校正比較中，女性的手術併發症較少（14.8% vs. 24.6%；p = 0.012），但任何併發症的發生率相近（26.0% vs. 29.0%；p = 0.495）。男性較常接受造口（41.3% vs. 28.6%；p = 0.007）。男性與女性的五年OS分別為29.8%與25.8%。主要校正模型中，女性相較男性的死亡HR為1.25（95% CI 0.96–1.63；p = 0.101；350名病人、222例死亡），與探索性擴充模型的結果一致。結論：圍手術期的臨床樣態因性別而異，但未偵測到統計上顯著的OS差異。本研究結果無法確立等效性或因果關係。",
+   "evidence_level": "其他",
+   "score": 5,
+   "score_reason": "雙中心世代研究提供絕對事件率與校正死亡HR，但摘要未交代前瞻或回溯性設計，且主要模型僅納入350人。對第四期病人的術前諮詢有參考價值，但不足以支持依性別改變治療。",
+   "relevance": "高度相關",
+   "relevance_why": "直接涉及第四期大腸直腸癌原發腫瘤切除後的併發症、造口與存活，符合大腸直腸外科日常決策情境。",
+   "novelty": "仍屬早期",
+   "one_liner": "412名第四期大腸直腸癌切除病人中，女較男死亡風險未顯著不同（校正HR 1.25）。",
+   "action": "目前不需改變做法；第四期病人的切除與造口決策，勿僅依性別調整，本研究未證實因果。",
+   "pico": {
+    "P": "墨爾本兩家醫院2010至2022年間接受原發腫瘤切除的412名第四期大腸直腸癌病人；男性208名、女性204名",
+    "I": "女性；屬性別暴露比較，非治療介入",
+    "C": "男性",
+    "O": "主要評估整體存活與校正死亡風險；另評估手術併發症、任何併發症及造口，摘要未明確列出主要與次要終點層級"
+   },
+   "effects": [
+    {
+     "outcome": "五年整體存活",
+     "ok": true,
+     "i_label": "女性",
+     "c_label": "男性",
+     "i_rate": 25.8,
+     "c_rate": 29.8,
+     "i_raw": null,
+     "c_raw": null,
+     "arr": 4.0,
+     "benefit": false,
+     "event_bad": false,
+     "nnt": 25,
+     "kind": "NNH",
+     "note": ""
+    },
+    {
+     "outcome": "手術併發症（未校正）",
+     "ok": true,
+     "i_label": "女性",
+     "c_label": "男性",
+     "i_rate": 14.8,
+     "c_rate": 24.6,
+     "i_raw": null,
+     "c_raw": null,
+     "arr": 9.8,
+     "benefit": true,
+     "event_bad": true,
+     "nnt": 10,
+     "kind": "NNT",
+     "note": ""
+    },
+    {
+     "outcome": "造口形成",
+     "ok": true,
+     "i_label": "女性",
+     "c_label": "男性",
+     "i_rate": 28.6,
+     "c_rate": 41.3,
+     "i_raw": null,
+     "c_raw": null,
+     "arr": 12.7,
+     "benefit": true,
+     "event_bad": true,
+     "nnt": 8,
+     "kind": "NNT",
+     "note": ""
+    }
+   ],
+   "key_numbers": [
+    "手術併發症女14.8% vs 男24.6%，p=0.012",
+    "任何併發症女26.0% vs 男29.0%，p=0.495",
+    "五年OS女25.8%、男29.8%；校正死亡風險未達顯著"
+   ],
+   "cautions": [
+    "主模型僅校正年齡、ASA與部位，仍可能有殘餘混雜。",
+    "OS未達顯著不等於等效；死亡HR信賴區間0.96–1.63。",
+    "主要Cox模型僅納350/412人，未納入原因不明。"
+   ],
+   "unassessable": [
+    "世代研究為前瞻性或回溯性設計",
+    "收案是否連續、排除條件及原發腫瘤切除適應症",
+    "主要Cox模型未納入其餘62人的原因與缺失資料處理",
+    "轉移負荷、轉移灶切除、全身性治療及治療意圖的組間分布",
+    "探索性擴充模型的完整變項與效應估計",
+    "併發症定義、嚴重度與觀察期間",
+    "追蹤期間、失訪率與存活資料完整性",
+    "結果評估者是否盲化",
+    "研究註冊、預先分析計畫、資金來源與利益衝突"
+   ],
+   "context_verdict": "延伸前作",
+   "context": "前兩篇聚焦直腸癌LAR，於性別分層後比較機器人與腹腔鏡手術；本篇則直接比較第四期大腸直腸癌男女病人的圍手術期結果與OS，延伸至不同分期與比較問題。兩者比較軸與存活終點不同，不能視為互相驗證；肝移植與MTV研究的族群及治療情境也不同，無法直接對照。",
+   "summary_provider": "openai",
+   "summary_model": "gpt-6.1-sol",
+   "summary_usage": {
+    "input_tokens": 3167,
+    "input_tokens_details": {
+     "cache_write_tokens": 3164,
+     "cache_write_tokens_details": {
+      "ttl_12h_tokens": 0,
+      "ttl_30m_tokens": 3164
+     },
+     "cached_tokens": 0
+    },
+    "output_tokens": 2150,
+    "output_tokens_details": {
+     "reasoning_tokens": 516
+    },
+    "total_tokens": 5317
+   },
+   "added_at": "2026-12-25T10:16:55+08:00"
+  },
+  {
+   "pmid": "43237598",
+   "title": "Comparative effectiveness of four bowel preparation regimens for colonoscopy: a propensity score-matched analysis",
+   "journal": "Ann Med",
+   "journal_full": "Annals of medicine",
+   "issn": "1365-2060",
+   "issn_linking": "0785-3890",
+   "impact_factor": 4.9,
+   "if_year": "2026",
+   "year": "2026",
+   "month": "Dec",
+   "doi": "10.1080/07853890.2026.2780538",
+   "ptype": "Comparative Study",
+   "ptype_list": [
+    "Comparative Study"
+   ],
+   "authors": "Jiang X, Li J, Lin B, Yang H, Pan J, Wang S",
+   "abstract": "BACKGROUND: Clean bowels are key to finding polyps during colonoscopy, but the optimal preparation remains unclear. We compared four preparations: sodium phosphate (NaP), polyethylene glycol electrolyte powder I/II (PEG-EP I/II), and magnesium sulfate, sodium sulfate and potassium sulfate concentrate oral solution (MSP).\nMETHODS: We analyzed 1813 colonoscopies using the Boston Bowel Preparation Scale. Regimens were compared using propensity score matching (PSM), sensitivity analyses, E-value analysis, inverse probability of treatment weighting, and machine learning models.\nRESULTS: After PSM, MSP was associated with higher detection of diminutive polyps (<5 mm) than matched controls receiving other preparations (46.7% vs. 34.2%, adjusted OR 1.77, 95% CI 1.21-2.57, p = 0.003) and polyps ≥5 mm (58.8% vs. 34.6%, adjusted OR 2.98, 95% CI 2.03-4.37, p < 0.001), with 240 matched pairs. Sensitivity analyses were consistent (OR range: 1.66-1.70; all p < 0.05), and the E-value was 2.761. NaP showed no advantage after matching (diminutive polyps: 52.7% vs. 54.8%, p = 0.770; polyps ≥5 mm: 37.6% vs. 59.1%, matched OR 0.42, 95% CI 0.22-0.78, p = 0.005), with 93 matched pairs. PEG-EP I also showed no advantage (diminutive polyps: 36.8% vs. 42.8%, adjusted OR 0.80, 95% CI 0.53-1.19, p = 0.267; polyps ≥5 mm: 39.8% vs. 51.2%, adjusted OR 0.63, 95% CI 0.42-0.94, p = 0.023), with 201 matched pairs. In the full cohort, male sex was associated with higher polyp detection (crude OR 2.45, 95% CI 2.04-2.95). Gut symptoms were associated with fewer polyps.\nCONCLUSION: In this propensity score-matched analysis, MSP was associated with better polyp detection, but not confirmed adenoma detection, while NaP and PEG-EP I showed no clear advantage. Male sex was significantly associated with polyp detection. In an exploratory analysis, patients with gastrointestinal symptoms had lower polyp detection rates, but this requires confirmation and should not change current practice. These findings cannot be directly translated into improved adenoma detection or colorectal cancer prevention.\nIn this propensity score-matched analysis, MSP was associated with better polyp detection than NaP or PEG-EP I, but adenoma detection was not confirmed.Male sex was significantly associated with polyp detection, and no significant sex-by-preparation interaction was observed.These findings are hypothesis-generating and should not change current screening practice.",
+   "watched": [],
+   "related": [
+    {
+     "pmid": "42379779",
+     "date": "2026-07-01",
+     "title_zh": "電腦輔助偵測系統（CADe）於大腸鏡檢查中在多元臨床條件下提升腺瘤與息肉偵測率之效益研究",
+     "score": 6,
+     "one_liner": "在724名接受大腸鏡病患（PSM配對）中，比較CADe輔助與傳統大腸鏡，發現CADe組整體ADR提升10.2%（40.6% vs 30.4%, p=0.004）。",
+     "sim": 0.223
+    },
+    {
+     "pmid": "42714031",
+     "date": "2026-09-10",
+     "title_zh": "不同AI系統於大腸鏡檢查中依息肉大小偵測效能之比較：系統性回顧與網絡統合分析",
+     "score": 5,
+     "one_liner": "在13篇RCT、4156名受檢者中，比較AI輔助大腸鏡與傳統大腸鏡，發現AI僅對≤5mm息肉偵測有微弱效益（SMD 0.21），對6-9mm及≥10mm息肉幾無差異。",
+     "sim": 0.203
+    },
+    {
+     "pmid": "42692496",
+     "date": "2026-09-05",
+     "title_zh": "機器人輔助手術與腹腔鏡手術治療直腸癌之比較：單一機構傾向分數配對研究",
+     "score": 6,
+     "one_liner": "在553名（PSM後214對）第I-III期直腸腺癌病人中，比較機器人與腹腔鏡手術，3年RFS相近(82.2% vs 81.1%)但機器人組轉開腹率較低(0.5% vs 3.7%)。",
+     "sim": 0.157
+    }
+   ],
+   "title_zh": "四種大腸鏡清腸方案的比較效果：傾向分數配對分析",
+   "abstract_zh": "背景：腸道清潔是大腸鏡檢查發現息肉的關鍵，但最佳清腸方案仍不明確。我們比較四種製劑：磷酸鈉（NaP）、聚乙二醇電解質散劑I／II（PEG-EP I／II），以及硫酸鎂、硫酸鈉與硫酸鉀濃縮口服溶液（MSP）。\n方法：我們分析1813次大腸鏡檢查，並使用波士頓腸道準備量表評估。透過傾向分數配對（PSM）、敏感度分析、E-value分析、治療機率反向加權及機器學習模型比較各方案。\n結果：PSM後，共有240對配對個案；相較於接受其他清腸製劑的配對對照，MSP與較高的微小息肉（<5毫米）偵測率（46.7%對34.2%；校正後OR 1.77，95% CI 1.21–2.57，p＝0.003）及≥5毫米息肉偵測率（58.8%對34.6%；校正後OR 2.98，95% CI 2.03–4.37，p<0.001）相關。敏感度分析結果一致（OR範圍：1.66–1.70；所有p值均<0.05），E-value為2.761。NaP配對後未顯示優勢，共有93對配對個案（微小息肉：52.7%對54.8%，p＝0.770；≥5毫米息肉：37.6%對59.1%，配對OR 0.42，95% CI 0.22–0.78，p＝0.005）。PEG-EP I也未顯示優勢，共有201對配對個案（微小息肉：36.8%對42.8%；校正後OR 0.80，95% CI 0.53–1.19，p＝0.267；≥5毫米息肉：39.8%對51.2%；校正後OR 0.63，95% CI 0.42–0.94，p＝0.023）。在完整世代中，男性與較高的息肉偵測率相關（未校正OR 2.45，95% CI 2.04–2.95）。腸道症狀與較少的息肉相關。\n結論：在這項傾向分數配對分析中，MSP與較佳的息肉偵測表現相關，但未證實腺瘤偵測效益；NaP及PEG-EP I則未顯示明確優勢。男性與息肉偵測顯著相關。在探索性分析中，有腸胃道症狀的病人息肉偵測率較低，但此結果仍須確認，不應改變目前實務。這些發現不能直接轉譯為腺瘤偵測改善或大腸直腸癌預防效益。\n在這項傾向分數配對分析中，MSP相較於NaP或PEG-EP I與較佳的息肉偵測表現相關，但腺瘤偵測效益尚未獲得證實。男性與息肉偵測顯著相關，且未觀察到顯著的性別與清腸製劑交互作用。這些發現屬於假說生成性質，不應改變目前的篩檢實務。",
+   "evidence_level": "其他",
+   "score": 6,
+   "score_reason": "屬觀察性比較研究，摘要未交代前瞻或回溯收案；PSM與多種敏感度分析增加結果一致性，但不能排除殘餘混雜。清腸選擇貼近臨床，值得讀全文釐清明顯的偵測率差異，但尚不足以更換常規方案。",
+   "relevance": "高度相關",
+   "relevance_why": "清腸方案與息肉偵測直接涉及大腸直腸外科日常大腸鏡品質管理。",
+   "novelty": "仍屬早期",
+   "one_liner": "在1813次大腸鏡中，比較MSP與其他清腸劑，配對後≥5毫米息肉偵測率58.8%對34.6%。",
+   "action": "目前不需改變做法；勿僅據此將篩檢病人改用MSP，因腺瘤效益未證實，安全性資料亦未提供。",
+   "pico": {
+    "P": "接受大腸鏡檢查的1813次檢查；MSP、NaP、PEG-EP I分析分別有240、93及201對配對個案。",
+    "I": "MSP、NaP、PEG-EP I及PEG-EP II四種清腸方案。",
+    "C": "各方案與接受其他清腸製劑的配對對照比較；摘要未列出各對照組的製劑組成。",
+    "O": "報告微小息肉（<5毫米）及≥5毫米息肉偵測率，並使用波士頓腸道準備量表；主要與次要終點層級未交代，腺瘤偵測效益未獲證實。"
+   },
+   "effects": [
+    {
+     "outcome": "微小息肉（<5毫米）偵測",
+     "ok": true,
+     "i_label": "MSP",
+     "c_label": "其他清腸製劑配對對照",
+     "i_rate": 46.7,
+     "c_rate": 34.2,
+     "i_raw": null,
+     "c_raw": null,
+     "arr": 12.5,
+     "benefit": true,
+     "event_bad": false,
+     "nnt": 8,
+     "kind": "NNT",
+     "note": ""
+    },
+    {
+     "outcome": "≥5毫米息肉偵測",
+     "ok": true,
+     "i_label": "MSP",
+     "c_label": "其他清腸製劑配對對照",
+     "i_rate": 58.8,
+     "c_rate": 34.6,
+     "i_raw": null,
+     "c_raw": null,
+     "arr": 24.2,
+     "benefit": true,
+     "event_bad": false,
+     "nnt": 4,
+     "kind": "NNT",
+     "note": ""
+    },
+    {
+     "outcome": "≥5毫米息肉偵測",
+     "ok": true,
+     "i_label": "NaP",
+     "c_label": "其他清腸製劑配對對照",
+     "i_rate": 37.6,
+     "c_rate": 59.1,
+     "i_raw": null,
+     "c_raw": null,
+     "arr": 21.5,
+     "benefit": false,
+     "event_bad": false,
+     "nnt": 5,
+     "kind": "NNH",
+     "note": ""
+    }
+   ],
+   "key_numbers": [
+    "MSP微小息肉偵測：46.7%對34.2%，p＝0.003",
+    "MSP≥5毫米息肉：58.8%對34.6%，p<0.001",
+    "NaP微小息肉：52.7%對54.8%，p＝0.770"
+   ],
+   "cautions": [
+    "息肉偵測不等於腺瘤偵測，更不能推論癌症預防效益。",
+    "PSM不能排除未測量混雜；E-value不代表已證實因果。",
+    "四方案未完整呈現PEG-EP II及清腸分數，無法判定最佳方案。"
+   ],
+   "unassessable": [
+    "前瞻或回溯收案、研究場域、收案期間及各方案原始樣本數",
+    "PSM納入變項、配對方法、配對後平衡及各對照組製劑組成",
+    "內視鏡醫師是否知悉清腸方案，以及病理判讀是否盲化",
+    "主要與次要終點預先指定、多重比較校正及試驗或研究註冊",
+    "缺失資料、排除個案、未完成檢查及追蹤流失的處理方式",
+    "清腸劑劑量、分次服用、服藥至檢查間隔及病人遵從性",
+    "各組波士頓腸道準備量表結果、腺瘤偵測率及完整PEG-EP II結果",
+    "退鏡時間、內視鏡醫師差異、檢查適應症及病理確認流程",
+    "不良反應、腎功能與電解質安全性、耐受性及成本",
+    "利益衝突與研究資助"
+   ],
+   "context_verdict": "延伸前作",
+   "context": "前兩篇文獻探討CADe／AI對大腸鏡病灶偵測的影響，本篇則延伸至清腸方案這項不同的可調整因素。既有CADe研究報告ADR提升，但本篇僅支持息肉偵測的關聯，不能視為腺瘤效益的再確認，也不能與AI研究直接比較效果大小。",
+   "summary_provider": "openai",
+   "summary_model": "gpt-6.1-sol",
+   "summary_usage": {
+    "input_tokens": 3585,
+    "input_tokens_details": {
+     "cache_write_tokens": 3582,
+     "cache_write_tokens_details": {
+      "ttl_12h_tokens": 0,
+      "ttl_30m_tokens": 3582
+     },
+     "cached_tokens": 0
+    },
+    "output_tokens": 2605,
+    "output_tokens_details": {
+     "reasoning_tokens": 356
+    },
+    "total_tokens": 6190
+   },
+   "added_at": "2026-12-25T10:16:55+08:00"
+  },
+  {
+   "pmid": "43235440",
+   "title": "METTL14-mediated RNA methylation of IFT22 drives cilia changes and cetuximab resistance in colorectal cancer",
+   "journal": "J Exp Clin Cancer Res",
+   "journal_full": "Journal of experimental & clinical cancer research : CR",
+   "issn": "1756-9966",
+   "issn_linking": "0392-9078",
+   "impact_factor": 14.3,
+   "if_year": "2026",
+   "year": "2026",
+   "month": "Dec",
+   "doi": "10.1016/j.cub.2005.09.012",
+   "ptype": "Journal Article",
+   "ptype_list": [],
+   "authors": "Wen R, Zhou L, Peng Z, Zhang T, Lin R, Wu J",
+   "abstract": "BACKGROUND AND AIMS: Targeted therapy is a cornerstone in the treatment of metastatic colorectal cancer (mCRC). Cetuximab, an epidermal growth factor receptor (EGFR) inhibitor, improves clinical outcomes but is often limited by acquired resistance. Dysregulated METTL14-mediated m6A modification reprograms key RNA networks (including miRNA biogenesis and RNA stability), ultimately fostering chemoresistance and limiting clinical response to cytotoxic and targeted agents. This study investigated the role of METTL14-mediated m6A modification in cetuximab resistance.\nMETHODS: Patient-derived organoids (PDOs) were used to establish cetuximab-resistant models. RNA-seq and methylated RNA immunoprecipitation sequencing were performed to identify the role of METTL14 in resistance. Immunohistochemistry, qPCR, dual-luciferase reporter, RNA stability, Cell Counting Kit-8, colony formation, flow cytometry, and xenograft assays were performed to assess METTL14 regulation of IFT22 via m6A. Proteomics, co-immunoprecipitation, immunofluorescence co-localization, western blotting, and rescue experiments were conducted to explore downstream mechanisms.\nRESULTS: METTL14 downregulation decreased cetuximab sensitivity by increasing IFT22 mRNA stability via m6A modification. IFT22 overexpression further reduced cetuximab sensitivity, enhanced proliferation, and inhibited apoptosis. Cetuximab-resistant Caco-2 cells displayed more numerous and longer cilia, which were further enhanced by IFT22 overexpression. Mechanistically, IFT22 upregulated p-ERK and interacted with CDK18, whereas CDK18 knockdown reversed IFT22-induced p-ERK activation.\nCONCLUSION: METTL14 regulates IFT22 mRNA stability via m6A modification and contributes to cetuximab resistance in CRC. IFT22 promotes CDK18 recruitment, activates ERK signaling downstream of EGFR, and induces ciliogenesis, suggesting potential therapeutic targets for overcoming anti-EGFR resistance.",
+   "watched": [],
+   "related": [
+    {
+     "pmid": "42470494",
+     "date": "2026-07-20",
+     "title_zh": "利用加權基因共表現網路分析（WGCNA）與機器學習探討大腸直腸癌惡性進展之機制",
+     "score": 2,
+     "one_liner": "在CRC細胞株與異種移植小鼠模型中，發現TFAP4-CDK1軸促進增殖、侵襲與糖解，敲低TFAP4可抑制體內腫瘤生長。",
+     "sim": 0.193
+    },
+    {
+     "pmid": "42352951",
+     "date": "2026-06-26",
+     "title_zh": "大腸直腸癌中的N7-甲基鳥苷（m7G）修飾：分子機轉與臨床意涵",
+     "score": 2,
+     "one_liner": "本文綜述m7G RNA修飾（METTL1/WDR4、eIF4E等）在大腸直腸癌致病、進展、預後與治療中的分子機轉，屬純機轉整理無臨床數據。",
+     "sim": 0.158
+    }
+   ],
+   "title_zh": "METTL14介導的IFT22 RNA甲基化驅動大腸直腸癌的纖毛變化與cetuximab抗藥性",
+   "abstract_zh": "背景與目的：標靶治療是轉移性大腸直腸癌（mCRC）治療的基石。Cetuximab是一種表皮生長因子受體（EGFR）抑制劑，可改善臨床結果，但其療效常受後天性抗藥性限制。METTL14介導的m6A修飾失調會重塑關鍵RNA網絡，包括miRNA生合成與RNA穩定性，最終促進化療抗藥性，並限制細胞毒性藥物與標靶藥物的臨床療效。本研究探討METTL14介導的m6A修飾在cetuximab抗藥性中的角色。\n方法：使用病人衍生類器官（PDOs）建立cetuximab抗藥性模型。進行RNA定序與甲基化RNA免疫沉澱定序，以辨識METTL14在抗藥性中的角色。透過免疫組織化學染色、qPCR、雙螢光素酶報導基因分析、RNA穩定性分析、Cell Counting Kit-8分析、集落形成分析、流式細胞分析及異種移植實驗，評估METTL14經由m6A調控IFT22的作用。另進行蛋白質體學、共同免疫沉澱、免疫螢光共定位、西方墨點法及救援實驗，以探討下游機轉。\n結果：METTL14下調透過m6A修飾增加IFT22 mRNA穩定性，降低對cetuximab的敏感性。IFT22過度表現進一步降低對cetuximab的敏感性、增強增殖並抑制細胞凋亡。具cetuximab抗藥性的Caco-2細胞呈現數量更多且更長的纖毛，而IFT22過度表現使這些變化更加明顯。機轉上，IFT22上調磷酸化ERK（p-ERK）並與CDK18交互作用；敲低CDK18則可逆轉IFT22誘發的p-ERK活化。\n結論：METTL14透過m6A修飾調控IFT22 mRNA穩定性，並參與CRC的cetuximab抗藥性。IFT22促進CDK18募集、活化EGFR下游的ERK訊息傳遞，並誘導纖毛生成，提示可望作為克服抗EGFR抗藥性的潛在治療標的。",
+   "evidence_level": "其他",
+   "score": 2,
+   "score_reason": "結合PDO、細胞與異種移植模型探討機轉，但摘要未提供樣本數、效應量或統計不確定性，難評估結果穩健性。對抗EGFR抗藥性研究有參考價值，尚不足以影響台灣大腸直腸外科的臨床決策。",
+   "relevance": "低度相關",
+   "relevance_why": "雖涉及mCRC抗EGFR治療，但屬前臨床機轉研究，未提供可直接指導手術或藥物選擇的病人療效資料。",
+   "novelty": "仍屬早期",
+   "one_liner": "在CRC模型（n未述）中，比較METTL14表現變化，發現下調降低cetuximab敏感性，未報效應量。",
+   "action": "目前不需改變做法；勿據此為cetuximab抗藥性mCRC病人加做IFT22檢測或調整用藥。",
+   "pico": {
+    "P": "病人衍生類器官、CRC細胞（包含Caco-2）及異種移植模型；病人來源數、細胞實驗重複數與動物數均未提供。",
+    "I": "建立cetuximab抗藥性模型，並操弄METTL14、IFT22及CDK18表現。",
+    "C": "不同基因表現及抗藥性狀態間的比較；具體對照組配置未於摘要交代。",
+    "O": "未明定主要與次要終點；評估cetuximab敏感性、IFT22 mRNA穩定性、增殖、凋亡、纖毛數量與長度，以及CDK18／ERK相關機轉。"
+   },
+   "effects": [],
+   "key_numbers": [
+    "PDO來源病人數、動物數及實驗重複數均未報告。",
+    "cetuximab敏感性僅報方向，未提供絕對值。",
+    "未提供p值、信賴區間或陰性結果。"
+   ],
+   "cautions": [
+    "終點為模型藥物敏感性與機轉，不能推論病人存活獲益。",
+    "未報樣本數、效應量及信賴區間，無法判斷穩健性。",
+    "未呈現病人治療反應驗證，尚不能作為選藥標記。"
+   ],
+   "unassessable": [
+    "PDO來源病人的人數、臨床特徵、RAS／BRAF狀態及既往治療",
+    "各項實驗樣本數、生物重複數及樣本數估算",
+    "抗藥性模型的建立條件、判定標準及臨床代表性",
+    "動物實驗的隨機分組、分派隱匿、盲法與排除情形",
+    "效應量、統計方法、多重比較校正及結果再現性",
+    "研究預先登錄、利益衝突及資助來源"
+   ],
+   "context_verdict": "無相關前作",
+   "context": "無相關前作",
+   "summary_provider": "openai",
+   "summary_model": "gpt-6.1-sol",
+   "summary_usage": {
+    "input_tokens": 3175,
+    "input_tokens_details": {
+     "cache_write_tokens": 3172,
+     "cache_write_tokens_details": {
+      "ttl_12h_tokens": 0,
+      "ttl_30m_tokens": 3172
+     },
+     "cached_tokens": 0
+    },
+    "output_tokens": 1701,
+    "output_tokens_details": {
+     "reasoning_tokens": 242
+    },
+    "total_tokens": 4876
+   },
+   "added_at": "2026-12-25T10:16:55+08:00"
+  },
+  {
+   "pmid": "43235189",
+   "title": "ATG16L2 rewires autophagy to restore oxaliplatin sensitivity through GSDMD-associated pyroptosis in colorectal cancer",
+   "journal": "J Exp Clin Cancer Res",
+   "journal_full": "Journal of experimental & clinical cancer research : CR",
+   "issn": "1756-9966",
+   "issn_linking": "0392-9078",
+   "impact_factor": 14.3,
+   "if_year": "2026",
+   "year": "2026",
+   "month": "Dec",
+   "doi": "10.1002/ame2.12102",
+   "ptype": "Journal Article",
+   "ptype_list": [],
+   "authors": "Yan X, Chen W, Gong Y, Su J, Zhang X, Zhong Y",
+   "abstract": "BACKGROUND: Oxaliplatin resistance remains a major challenge in the treatment of colorectal cancer (CRC), and cytoprotective autophagy contributes to tumor-cell survival under chemotherapy-induced stress. However, the mechanisms that regulate autophagy adaptation during acquired drug resistance and its connection with regulated cell death pathways remain incompletely understood. Here, we investigated the role of ATG16L2 in oxaliplatin sensitivity, autophagy remodeling, and pyroptosis-associated signaling in resistant CRC.\nMETHODS: ATG16L2 expression and its association with treatment response were evaluated in a cohort of 84 patients with stage III CRC receiving neoadjuvant chemotherapy. Single-cell RNA sequencing of paired pre- and post-treatment CRC specimens was performed to characterize ATG16L2-associated malignant epithelial cell states and autophagy-related changes. Functional studies were conducted in oxaliplatin-resistant HCT-116 and HT-29 models using genetic manipulation and molecular approaches to investigate ATG16L2-mediated regulation of the ATG5-ATG16L1 complex and its impact on pyroptosis-associated signaling. The therapeutic relevance of targeting autophagy was further assessed by hydroxychloroquine and oxaliplatin in resistant CRC models and xenograft mice.\nRESULTS: Higher tumor ATG16L2 expression was associated with improved treatment response in patients with CRC. Single-cell analysis revealed that ATG16L2-high malignant epithelial cells exhibited reduced autophagy-related activity after chemotherapy and an inverse relationship between ATG16L2 and ATG16L1 expression. In oxaliplatin-resistant CRC cells, ATG16L2 depletion promoted resistance, whereas ATG16L2 overexpression enhanced oxaliplatin sensitivity. Mechanistically, ATG16L2 interacted with ATG5 and disrupted ATG16L1-ATG5 association under oxaliplatin stress, leading to increased K48-linked ubiquitination and proteasome-dependent degradation of ATG16L1. This autophagy remodeling was accompanied by increased reactive oxygen species (ROS), NLRP3/ASC inflammasome activation, and GSDMD-associated pyroptosis signaling. Pharmacological autophagy inhibition with hydroxychloroquine enhanced oxaliplatin efficacy in resistant CRC cells and xenografts and partially alleviated the treatment disadvantage associated with low ATG16L2 expression.\nCONCLUSIONS: These findings identify an ATG16L2-ATG5-ATG16L1 regulatory axis that links stress-associated autophagy remodeling with pyroptosis-associated signaling and contributes to oxaliplatin sensitivity in CRC. Targeting autophagy may represent a potential strategy to improve therapeutic responses in oxaliplatin-resistant CRC.",
+   "watched": [],
+   "related": [
+    {
+     "pmid": "42694559",
+     "date": "2026-09-06",
+     "title_zh": "ALDH2 透過 PDE4B 調控 p53 突變型大腸直腸癌之 Oxaliplatin 敏感性",
+     "score": 3,
+     "one_liner": "在CRC細胞株與公開資料庫中，發現ALDH2缺失經PDE4B上調造成p53突變型細胞對oxaliplatin產生抗藥性，roflumilast可逆轉此現象。",
+     "sim": 0.177
+    },
+    {
+     "pmid": "42389518",
+     "date": "2026-07-02",
+     "title_zh": "腸道菌叢代謝物丁酸鹽透過增強自噬相關訊號傳導減輕DSS誘導結腸炎之腸道發炎反應",
+     "score": 2,
+     "one_liner": "在DSS誘導結腸炎小鼠模型中，口服丁酸鈉透過增強自噬訊號（ATG16L1、LC3-II上升）減輕腸道發炎與屏障破壞。",
+     "sim": 0.174
+    },
+    {
+     "pmid": "43114399",
+     "date": "2026-12-03",
+     "title_zh": "UQCRC2 乳醯化介導的粒線體自噬調控大腸直腸癌細胞代謝，在化學治療期間建立藥物耐受狀態",
+     "score": 4,
+     "one_liner": "在CRC模型與檢體（人數未報）中，比較SIRT1抑制與未抑制，殘存細胞存活下降，幅度未報。",
+     "sim": 0.152
+    }
+   ],
+   "title_zh": "ATG16L2 透過重塑自噬與 GSDMD 相關細胞焦亡，恢復大腸直腸癌對 oxaliplatin 的敏感性",
+   "abstract_zh": "背景：Oxaliplatin 抗藥性仍是大腸直腸癌（CRC）治療的一大挑戰，而具細胞保護作用的自噬，有助於腫瘤細胞在化療誘發的壓力下存活。然而，後天性抗藥過程中調控自噬適應的機制，以及其與受調控細胞死亡路徑之間的關聯，仍未完全釐清。本研究探討 ATG16L2 在抗藥性 CRC 中，對 oxaliplatin 敏感性、自噬重塑及細胞焦亡相關訊號傳導的作用。\n\n方法：在包含84名接受術前輔助化療之第III期 CRC 患者的世代中，評估 ATG16L2 表現及其與治療反應的關聯。對治療前後配對的 CRC 檢體進行單細胞 RNA 定序，以解析與 ATG16L2 相關的惡性上皮細胞狀態及自噬相關變化。在具 oxaliplatin 抗藥性的 HCT-116 與 HT-29 模型中，透過基因操作及分子研究方法進行功能性研究，探討 ATG16L2 對 ATG5–ATG16L1 複合體的調控，以及其對細胞焦亡相關訊號傳導的影響。另於抗藥性 CRC 模型及異種移植小鼠中，使用 hydroxychloroquine 與 oxaliplatin，進一步評估以自噬為標靶的治療意義。\n\n結果：CRC 患者腫瘤中較高的 ATG16L2 表現，與較佳的治療反應相關。單細胞分析顯示，ATG16L2 高表現的惡性上皮細胞，在化療後呈現較低的自噬相關活性，且 ATG16L2 與 ATG16L1 表現呈反向關係。在具 oxaliplatin 抗藥性的 CRC 細胞中，降低 ATG16L2 表現會促進抗藥性，而 ATG16L2 過度表現則提高對 oxaliplatin 的敏感性。機制方面，在 oxaliplatin 壓力下，ATG16L2 與 ATG5 交互作用，並破壞 ATG16L1 與 ATG5 的結合，導致 ATG16L1 的 K48 連結型泛素化增加，以及蛋白酶體依賴性降解。這種自噬重塑伴隨活性氧物種（ROS）增加、NLRP3/ASC 發炎小體活化，以及 GSDMD 相關細胞焦亡訊號傳導增加。以 hydroxychloroquine 進行藥理性自噬抑制，可在抗藥性 CRC 細胞與異種移植腫瘤中增強 oxaliplatin 的療效，並部分減輕 ATG16L2 低表現所伴隨的治療劣勢。\n\n結論：這些發現確認了一條 ATG16L2–ATG5–ATG16L1 調控軸，將壓力相關的自噬重塑與細胞焦亡相關訊號傳導連結，並參與 CRC 對 oxaliplatin 敏感性的調控。以自噬為標靶，可能是改善 oxaliplatin 抗藥性 CRC 治療反應的潛在策略。",
+   "evidence_level": "其他",
+   "score": 4,
+   "score_reason": "結合84人臨床世代、配對單細胞分析及細胞與動物功能實驗，具機轉研究價值，但摘要未提供臨床效應量或精確度。對抗藥性研究值得讀全文，尚不足以改變台灣大腸直腸外科的治療決策。",
+   "relevance": "中度相關",
+   "relevance_why": "直接探討 CRC 的 oxaliplatin 抗藥性，但治療介入證據仍來自細胞與動物，並非可直接採用的臨床策略。",
+   "novelty": "仍屬早期",
+   "one_liner": "在84名CRC患者及抗藥模型中，比較ATG16L2表現差異，發現高表現與較佳療效相關，幅度未報。",
+   "action": "目前不需改變做法；對oxaliplatin抗藥病人，勿僅據此加用hydroxychloroquine。",
+   "pico": {
+    "P": "84名接受術前輔助化療的第III期CRC患者；另含抗藥性HCT-116、HT-29細胞及異種移植小鼠，動物數未報。",
+    "I": "臨床評估ATG16L2表現；實驗進行ATG16L2基因操作，以及hydroxychloroquine與oxaliplatin治療。",
+    "C": "臨床比較不同ATG16L2表現與治療反應的關聯；基因操作及藥物實驗的具體對照配置未於摘要交代。",
+    "O": "摘要未指定主要與次要終點；評估治療反應、oxaliplatin敏感性、自噬變化、ATG16L1降解、ROS及細胞焦亡相關訊號。"
+   },
+   "effects": [],
+   "key_numbers": [
+    "臨床世代84人，皆為接受術前化療的第III期CRC",
+    "抗藥細胞模型2種：HCT-116與HT-29",
+    "療效絕對值、信賴區間及陰性結果均未報"
+   ],
+   "cautions": [
+    "人體僅呈現表現量與療效的相關性，不能證明調控ATG16L2可改善臨床療效。",
+    "加藥效益僅見於細胞及小鼠，不能外推病人存活、安全性或適用劑量。",
+    "未報療效絕對值、效應量、p值或信賴區間，無法判斷效益大小與精確度。"
+   ],
+   "unassessable": [
+    "臨床世代為前瞻性或回溯性、收案方式與納入排除條件",
+    "結腸癌與直腸癌比例、分期判定時點及術前化療方案",
+    "治療反應的定義、評估時點與評估者盲法",
+    "ATG16L2檢測方法、表現分層方式及臨床預測效能",
+    "臨床混雜因子調整、失訪率與缺失資料處理",
+    "配對單細胞定序的患者數及檢體選擇方式",
+    "動物實驗樣本數、隨機分組、分派隱匿及盲法",
+    "藥物劑量、毒性、長期腫瘤控制與存活結果",
+    "研究註冊、預先指定分析、資金來源與利益衝突"
+   ],
+   "context_verdict": "延伸前作",
+   "context": "相較於前作「UQCRC2乳醯化介導的粒線體自噬調控」，本篇延伸了CRC化療耐受與自噬調控的研究主題，提出不同的ATG16L2–ATG5–ATG16L1軸及GSDMD相關細胞焦亡機轉。兩篇並非同一機轉的直接驗證，且均未提供足以改變臨床治療的介入證據。",
+   "summary_provider": "openai",
+   "summary_model": "gpt-6.1-sol",
+   "summary_usage": {
+    "input_tokens": 3414,
+    "input_tokens_details": {
+     "cache_write_tokens": 3411,
+     "cache_write_tokens_details": {
+      "ttl_12h_tokens": 0,
+      "ttl_30m_tokens": 3411
+     },
+     "cached_tokens": 0
+    },
+    "output_tokens": 2226,
+    "output_tokens_details": {
+     "reasoning_tokens": 311
+    },
+    "total_tokens": 5640
+   },
+   "added_at": "2026-12-25T10:16:55+08:00"
+  },
+  {
+   "pmid": "43235216",
+   "title": "Bacteriophages as an ecological driver of bacterial carcinogenesis in colorectal cancer",
+   "journal": "J Transl Med",
+   "journal_full": "Journal of translational medicine",
+   "issn": "1479-5876",
+   "issn_linking": "1479-5876",
+   "impact_factor": 9.7,
+   "if_year": "2026",
+   "year": "2026",
+   "month": "Oct",
+   "doi": "10.1016/j.cmi.2023.03.011",
+   "ptype": "Review",
+   "ptype_list": [
+    "Review"
+   ],
+   "authors": "Li Y, Liu W, Tian L, Deng L, Li Y, Zhang S",
+   "abstract": "BACKGROUND: The occurrence and development of colorectal cancer (CRC) are rooted in the complex gut microbiota. Moving beyond the bacteria-centric paradigm, the gut virome, predominantly bacteriophages, may be involved in the transmission of environmental factors to carcinogenic phenotypes, but their ecological functions and mechanisms still lack systematic integration.\nMETHODS: Based on an ecological perspective, this review summarizes and integrates current evidence on viral ecological imbalance, lysis-lysogeny switching, horizontal gene transfer, metabolic reprogramming, and host immune regulation. We discuss how bacteriophages play an \"ecological amplifier\" role between environmental disturbances and bacterial oncogenic reprogramming.\nRESULTS: Existing evidence suggests that environmental stress disrupts the homeostasis of the virome, potentially driving some bacteriophages from a stable lysogenic to a dysbiotic lytic state. This shift may reshape bacterial transcription programs, altering metabolic functions, disrupting microbial interaction networks, and regulating host immune responses. This multi-level amplification is hypothesized to converge to establish a tumor-promoting niche characterized by genotoxic metabolites, chronic inflammation, and barrier dysfunction. Recent human studies have observed enrichment of lytic bacteriophages in the stage of colorectal adenomas, suggesting that they may serve as candidate biomarkers for early events. Consequently, the virome presents a novel landscape for early warning, risk stratification, and ecological intervention of CRC.\nCONCLUSIONS: Within this framework, bacteriophages are not passive companions, but may serve as key mediators between environmental factors and CRC. Future studies should integrate longitudinal human cohorts, functional validation, and safe delivery platforms to advance virome-targeted strategies from concept to clinic.",
+   "watched": [],
+   "related": [
+    {
+     "pmid": "42902375",
+     "date": "2026-10-22",
+     "title_zh": "解碼人類母乳病毒體：組成、定殖與健康影響的比較分析",
+     "score": 2,
+     "one_liner": "在土耳其與美國母乳世代（人數未報）中比較病毒體，土耳其病毒豐富度較高；僅納入2項研究。",
+     "sim": 0.188
+    },
+    {
+     "pmid": "42902375",
+     "date": "2026-10-23",
+     "title_zh": "解碼人類母乳病毒體：組成、定殖與健康影響的比較分析",
+     "score": 2,
+     "one_liner": "在土耳其與美國母乳世代（人數未報）中比較病毒體，土耳其病毒豐富度較高；僅納入2項研究。",
+     "sim": 0.188
+    },
+    {
+     "pmid": "42944051",
+     "date": "2026-10-29",
+     "title_zh": "胃腸道癌症中的腸道病毒體：機制、生物標記與轉譯應用契機",
+     "score": 4,
+     "one_liner": "在胃腸癌文獻（人數未報）中，綜整病毒體與癌症關聯，無直接對照或可量化臨床效益。",
+     "sim": 0.184
+    }
+   ],
+   "title_zh": "噬菌體作為大腸直腸癌中細菌致癌作用的生態驅動因子",
+   "abstract_zh": "背景：大腸直腸癌（CRC）的發生與發展根植於複雜的腸道微生物群。跳脫以細菌為中心的典範後，以噬菌體為主的腸道病毒體，可能參與環境因子轉化為致癌表型的過程，但其生態功能與機制仍缺乏系統性的整合。\n方法：本綜述從生態學觀點出發，彙整並整合目前關於病毒生態失衡、裂解—溶原轉換、水平基因轉移、代謝重編程及宿主免疫調節的證據。我們討論噬菌體如何在環境擾動與細菌致癌性重編程之間，扮演「生態放大器」的角色。\n結果：現有證據顯示，環境壓力會擾亂病毒體的恆定狀態，可能促使部分噬菌體由穩定的溶原狀態轉為生態失衡的裂解狀態。此轉變可能重塑細菌的轉錄程式、改變代謝功能、擾亂微生物交互作用網絡，並調節宿主免疫反應。研究假設，這種多層次的放大作用可能匯聚形成促腫瘤微環境，其特徵包括具基因毒性的代謝物、慢性發炎及屏障功能障礙。近期人體研究觀察到，在大腸直腸腺瘤階段，裂解型噬菌體有所富集，提示其可能成為早期事件的候選生物標記。因此，病毒體為CRC的早期預警、風險分層及生態介入提供了新的探索領域。\n結論：在此架構下，噬菌體並非被動的伴隨者，而可能是環境因子與CRC之間的關鍵媒介。未來研究應整合縱向人體世代、功能驗證及安全遞送平台，以推進病毒體標靶策略從概念走向臨床。",
+   "evidence_level": "綜述",
+   "score": 4,
+   "score_reason": "提供噬菌體參與CRC致癌的機制整合，適合作為轉譯研究背景閱讀；但摘要未提供可量化臨床效益或證據品質評估，對目前外科決策幫助有限。",
+   "relevance": "中度相關",
+   "relevance_why": "主題直接涉及CRC致癌與早期偵測，但尚未提供可用於篩檢、手術或追蹤決策的臨床證據。",
+   "novelty": "仍屬早期",
+   "one_liner": "在CRC文獻（人數未報）中，綜整噬菌體致癌機制，無直接組間比較或可量化臨床效益。",
+   "action": "目前不需改變做法；對腺瘤或CRC病人，勿僅據此新增病毒體檢測或噬菌體介入。",
+   "pico": {
+    "P": "CRC相關腸道病毒體與噬菌體研究，包含腺瘤階段的人體觀察；納入研究數及總人數未報。",
+    "I": "噬菌體生態失衡、裂解—溶原轉換、水平基因轉移、代謝重編程及宿主免疫調節。",
+    "C": "無統一對照組；摘要未交代各原始研究的比較對象。",
+    "O": "未指定主要或次要結局；討論促腫瘤微環境、腺瘤期裂解型噬菌體富集，以及潛在生物標記與介入用途。"
+   },
+   "effects": [],
+   "key_numbers": [
+    "納入研究數與總人數：摘要未報。",
+    "腺瘤期裂解型噬菌體富集：未報絕對量或效應值。",
+    "無診斷準確度、臨床效益或陰性結果的量化資料。"
+   ],
+   "cautions": [
+    "腺瘤期富集僅屬關聯，不能證明噬菌體驅動致癌。",
+    "候選生物標記不等於有效篩檢工具，未報診斷效能。",
+    "未報樣本數、效應值與信賴區間，無法判讀幅度及精確度。"
+   ],
+   "unassessable": [
+    "文獻搜尋策略、搜尋期間與納入排除標準",
+    "納入研究數、研究設計分布及總樣本數",
+    "原始研究的偏誤風險與整體證據確定性",
+    "人體研究的混雜控制、時間先後關係與追蹤完整性",
+    "生物標記的獨立驗證、診斷效能與臨床增益",
+    "綜述計畫是否預先註冊、資金來源與利益衝突"
+   ],
+   "context_verdict": "延伸前作",
+   "context": "與前作〈胃腸道癌症中的腸道病毒體：機制、生物標記與轉譯應用契機〉主題相關，兩者皆討論病毒體與癌症的機制及轉譯潛力。本篇將焦點縮至CRC中的噬菌體，深化環境擾動、細菌重編程與促腫瘤微環境的機制架構，但未提供可量化的臨床效益證據。",
+   "summary_provider": "openai",
+   "summary_model": "gpt-6.1-sol",
+   "summary_usage": {
+    "input_tokens": 3094,
+    "input_tokens_details": {
+     "cache_write_tokens": 3091,
+     "cache_write_tokens_details": {
+      "ttl_12h_tokens": 0,
+      "ttl_30m_tokens": 3091
+     },
+     "cached_tokens": 0
+    },
+    "output_tokens": 1598,
+    "output_tokens_details": {
+     "reasoning_tokens": 184
+    },
+    "total_tokens": 4692
+   },
+   "added_at": "2026-12-25T10:16:55+08:00"
+  },
+  {
+   "pmid": "43235252",
+   "title": "Micro-fragmented adipose tissue (MFAT) in selected non-musculoskeletal disorders: evidence, biological rationale, and translational challenges",
+   "journal": "Stem Cell Res Ther",
+   "journal_full": "Stem cell research & therapy",
+   "issn": "1757-6512",
+   "issn_linking": "1757-6512",
+   "impact_factor": 7.8,
+   "if_year": "2026",
+   "year": "2026",
+   "month": "Dec",
+   "doi": "10.1002/jgh3.12295",
+   "ptype": "Review",
+   "ptype_list": [
+    "Review"
+   ],
+   "authors": "Sun X, Zhou C, Sinyangwe M, Ye M, Chen C, Wang Y",
+   "abstract": "Micro-fragmented adipose tissue (MFAT) is a mechanically processed autologous graft. Previous reviews have emphasized musculoskeletal indications or broad regenerative applications, with less detailed appraisal of anorectal, wound-related, and urogenital uses. This narrative review examines clinical evidence and biological rationale in these settings. A single-center, unmasked randomized trial reported more frequent healing of diabetic minor amputation wounds with adjunctive MFAT in patients with adequate perfusion. A multicenter Crohn's fistula trial also reported a difference in remission, although its results are available only as a conference abstract. Most other studies were uncontrolled, and MFAT was often combined with surgical repair. Experimental studies document retained stromal structures and mediator release in culture; their contribution to healing in patients remains uncertain. Drug-loaded MFAT is discussed separately as an experimental delivery platform, for which no human pharmacokinetic or clinical safety data were identified. Clinical adoption requires reproducible preparations and evidence of sustained healing or functional benefit beyond background care.",
+   "watched": [],
+   "related": [],
+   "title_zh": "微碎化脂肪組織（MFAT）於特定非肌肉骨骼疾病的應用：證據、生物學理據與轉譯挑戰",
+   "abstract_zh": "微碎化脂肪組織（MFAT）是一種經機械處理的自體移植物。過去的回顧著重於肌肉骨骼適應症或廣泛的再生醫學應用，對肛直腸、傷口相關及泌尿生殖用途的詳細評析較少。本篇敘述性回顧檢視這些領域的臨床證據與生物學理據。一項單中心、未採盲法的隨機試驗報告，在灌流充足的糖尿病病人中，輔以 MFAT 治療的小截肢傷口較常癒合。一項多中心克隆氏症瘻管試驗也報告緩解率有所差異，但其結果目前僅以會議摘要形式提供。其他研究多數沒有對照組，而且 MFAT 經常與外科修補合併使用。實驗研究記錄了基質結構的保留，以及培養環境中的介質釋放；這些現象對病人傷口癒合的貢獻仍不確定。本文另將載藥 MFAT 作為實驗性藥物遞送平台單獨討論，目前未找到其人體藥物動力學或臨床安全性資料。臨床採用需要可重現的製備方式，以及能證明其在既有照護之外帶來持續癒合或功能效益的證據。",
+   "evidence_level": "綜述",
+   "score": 4,
+   "score_reason": "可作為了解 MFAT 肛直腸應用與轉譯限制的入門，但屬敘述性回顧，所引研究多無對照，且關鍵瘻管試驗僅有會議摘要。對台灣大腸直腸外科的實用性主要在掌握研究方向，尚不足支持常規採用。",
+   "relevance": "中度相關",
+   "relevance_why": "涵蓋克隆氏症瘻管及肛直腸應用，但同時討論多種非大腸直腸疾病，且可直接支持臨床決策的證據有限。",
+   "novelty": "仍屬早期",
+   "one_liner": "綜述MFAT於肛直腸等疾病的應用，多數研究無對照；摘要未報人數或療效數值。",
+   "action": "目前不需改變做法；對克隆氏症瘻管病人，勿僅據此將MFAT納入常規治療。",
+   "pico": {
+    "P": "肛直腸、傷口相關及泌尿生殖疾病病人；涵蓋克隆氏症瘻管與糖尿病小截肢傷口，總人數未報告。",
+    "I": "MFAT 自體移植，部分作為輔助治療或合併外科修補；另討論實驗性載藥 MFAT。",
+    "C": "多數研究無對照組；所引隨機試驗及多中心瘻管試驗的對照處置未於摘要交代。",
+    "O": "傷口癒合、瘻管緩解，以及持續癒合或功能效益；未明定主要與次要結果。"
+   },
+   "effects": [],
+   "key_numbers": [
+    "糖尿病傷口試驗：未報人數、兩組癒合率或信賴區間。",
+    "克隆氏症瘻管試驗：未報兩組緩解率、差值或p值。",
+    "載藥MFAT：未找到人體藥動學或臨床安全性資料。"
+   ],
+   "cautions": [
+    "多數研究無對照且合併手術，無法分離MFAT的獨立效益。",
+    "克隆氏症瘻管試驗僅有會議摘要，不能確認持續緩解效益。",
+    "未提供兩組絕對結果或信賴區間，無法判斷效果大小與精確度。"
+   ],
+   "unassessable": [
+    "回顧的檢索範圍、文獻納入標準與偏差風險評讀方法",
+    "各研究樣本數、疾病嚴重度與詳細納入排除條件",
+    "隨機試驗的隨機序列產生與分派隱蔽",
+    "糖尿病傷口試驗以外研究的盲法安排",
+    "各試驗的 ITT 分析、失訪率與試驗註冊",
+    "對照組照護內容、手術方式與其他共同介入",
+    "結果定義、追蹤期間、不良事件及長期復發",
+    "MFAT 製備標準、給予劑量與跨中心可重現性",
+    "利益衝突、經費來源與成本效益"
+   ],
+   "context_verdict": "無相關前作",
+   "context": "無相關前作",
+   "summary_provider": "openai",
+   "summary_model": "gpt-6.1-sol",
+   "summary_usage": {
+    "input_tokens": 2709,
+    "input_tokens_details": {
+     "cache_write_tokens": 2706,
+     "cache_write_tokens_details": {
+      "ttl_12h_tokens": 0,
+      "ttl_30m_tokens": 2706
+     },
+     "cached_tokens": 0
+    },
+    "output_tokens": 1478,
+    "output_tokens_details": {
+     "reasoning_tokens": 210
+    },
+    "total_tokens": 4187
+   },
+   "added_at": "2026-12-25T10:16:55+08:00"
+  },
+  {
+   "pmid": "43235446",
+   "title": "Prospects of mesenchymal stem cell therapy in IBD: focus on the impact of autophagy",
+   "journal": "Stem Cell Res Ther",
+   "journal_full": "Stem cell research & therapy",
+   "issn": "1757-6512",
+   "issn_linking": "1757-6512",
+   "impact_factor": 7.8,
+   "if_year": "2026",
+   "year": "2026",
+   "month": "Oct",
+   "doi": "10.7150/thno.44113",
+   "ptype": "Review",
+   "ptype_list": [
+    "Review"
+   ],
+   "authors": "Cai X, Li X, Wu Y, Lin H, Gu F, Pan Z",
+   "abstract": "Inflammatory bowel disease (IBD) is a chronic and currently incurable intestinal disorder, with existing treatments often being limited and burdened by challenges. Mesenchymal stem cell (MSC) therapy has emerged as a highly promising therapeutic strategy, primarily due to its profound immunomodulatory and tissue-reparative capabilities. Autophagy, an essential cellular homeostatic process, is deeply implicated in both the pathogenesis of IBD and the biological functions of MSCs. This review consolidates current knowledge on the critical role of autophagy within MSC-based treatment paradigms for IBD. We examine how MSCs and their derived extracellular vesicles (EVs) alleviate intestinal inflammation, and conversely, how autophagy regulates vital MSC properties such as cellular survival, differentiation potential, and immunomodulatory activity. A deeper understanding of this bidirectional interaction provides innovative insights for enhancing the therapeutic efficacy of MSCs. Ultimately, strategically modulating autophagy in conjunction with MSC therapy represents a meaningful and promising frontier for developing novel and effective treatments against IBD.\nNot applicable.",
+   "watched": [],
+   "related": [
+    {
+     "pmid": "43062771",
+     "date": "2026-11-21",
+     "title_zh": "幹細胞及其衍生物於發炎性腸道疾病：機轉、來源與治療展望",
+     "score": 4,
+     "one_liner": "本文綜述IBD幹細胞與衍生物治療，未提供病人人數、直接比較或臨床效益數值。",
+     "sim": 0.261
+    },
+    {
+     "pmid": "43062771",
+     "date": "2026-11-22",
+     "title_zh": "幹細胞及其衍生物於發炎性腸道疾病：機轉、來源與治療展望",
+     "score": 4,
+     "one_liner": "本文綜述IBD幹細胞與衍生物治療，未提供病人人數、直接比較或臨床效益數值。",
+     "sim": 0.261
+    },
+    {
+     "pmid": "42426985",
+     "date": "2026-07-10",
+     "title_zh": "源自食蟹獼猴間質幹細胞之細胞外囊泡作為候選癌症治療劑的潛力",
+     "score": 2,
+     "one_liner": "在MCF-7乳癌與WiDr大腸癌細胞株中，比較EV處理與未處理組，發現EV可抑制生長並降低存活率（未附具體數值）。",
+     "sim": 0.172
+    }
+   ],
+   "title_zh": "間質幹細胞治療 IBD 的前景：聚焦自噬的影響",
+   "abstract_zh": "發炎性腸道疾病（IBD）是一種慢性且目前無法治癒的腸道疾病，現有治療往往效果有限，且面臨諸多挑戰。間質幹細胞（MSC）療法已成為極具潛力的治療策略，主要歸因於其強大的免疫調節與組織修復能力。自噬是一項維持細胞恆定的重要過程，與 IBD 的致病機轉及 MSC 的生物功能皆密切相關。本綜述彙整目前對自噬在 IBD 之 MSC 治療模式中所扮演關鍵角色的認識。我們探討 MSC 及其衍生的細胞外囊泡（EVs）如何減輕腸道發炎，以及自噬反過來如何調控 MSC 的重要特性，例如細胞存活、分化潛能與免疫調節活性。更深入理解這種雙向交互作用，可為提升 MSC 的治療效能提供創新見解。總而言之，策略性調控自噬並結合 MSC 療法，是開發新型有效 IBD 治療方式的一項重要且具潛力的前沿方向。不適用。",
+   "evidence_level": "綜述",
+   "score": 4,
+   "score_reason": "屬機轉導向綜述，摘要未提供臨床比較、效益數值或文獻品質評估，無法據此判定療效。對關注 IBD 再生醫療研究者有閱讀價值，但對台灣大腸直腸外科當下決策的實用性有限。",
+   "relevance": "中度相關",
+   "relevance_why": "主題涉及 IBD 治療與腸道修復，但重點為 MSC 與自噬機轉，未直接回答手術或術後照護問題。",
+   "novelty": "仍屬早期",
+   "one_liner": "本文綜述自噬與MSC治療IBD的雙向作用，未提供病人人數、對照或療效數值。",
+   "action": "目前不需改變做法；勿據此為IBD病人常規加用自噬調控治療，摘要未提供臨床效益證據。",
+   "pico": {
+    "P": "IBD 相關研究；摘要未提供納入研究數或病人人數",
+    "I": "MSC 及其衍生 EVs，並探討自噬調控與 MSC 功能的交互作用",
+    "C": "摘要未提供直接比較組",
+    "O": "討論腸道發炎、MSC 存活、分化潛能與免疫調節活性；未界定主要或次要臨床終點"
+   },
+   "effects": [],
+   "key_numbers": [
+    "病人人數與納入研究數：摘要均未提供",
+    "臨床緩解、復發及手術率：未提供絕對數值",
+    "安全性與陰性結果：摘要均未報告"
+   ],
+   "cautions": [
+    "機轉與細胞功能不等於臨床緩解，勿直接推論病人獲益。",
+    "未提供兩組絕對療效、效應量或信賴區間，無法量化效益。",
+    "摘要未交代證據來自細胞、動物或人體，臨床可轉譯性不明。"
+   ],
+   "unassessable": [
+    "文獻搜尋策略、納入排除標準與搜尋完整性",
+    "納入研究數、研究設計及人體研究所占比例",
+    "納入研究的偏誤風險與證據確定性",
+    "若納入臨床試驗，其分派隱匿、盲法、ITT、失訪率與試驗註冊",
+    "IBD 類型、疾病嚴重度及病人選擇條件",
+    "MSC 來源、劑量、給藥途徑與自噬調控方式",
+    "臨床療效、安全性、長期追蹤與成本效益",
+    "資金來源與利益衝突"
+   ],
+   "context_verdict": "延伸前作",
+   "context": "相較於前兩篇廣泛討論 IBD 幹細胞及其衍生物的綜述，本篇進一步聚焦自噬與 MSC 存活、分化及免疫調節的雙向作用，屬機轉主題的延伸。摘要仍未提供直接臨床比較或效益數值，並未補上病人層級療效證據的缺口。",
+   "summary_provider": "openai",
+   "summary_model": "gpt-6.1-sol",
+   "summary_usage": {
+    "input_tokens": 3000,
+    "input_tokens_details": {
+     "cache_write_tokens": 2997,
+     "cache_write_tokens_details": {
+      "ttl_12h_tokens": 0,
+      "ttl_30m_tokens": 2997
+     },
+     "cached_tokens": 0
+    },
+    "output_tokens": 1286,
+    "output_tokens_details": {
+     "reasoning_tokens": 117
+    },
+    "total_tokens": 4286
+   },
+   "added_at": "2026-12-25T10:16:55+08:00"
+  },
+  {
+   "pmid": "43236649",
+   "title": "STING signaling in intestinal health and disease: context-dependent mechanisms from barrier defense to inflammatory bowel disease and colorectal cancer",
+   "journal": "Front Immunol",
+   "journal_full": "Frontiers in immunology",
+   "issn": "1664-3224",
+   "issn_linking": "1664-3224",
+   "impact_factor": 7.0,
+   "if_year": "2026",
+   "year": "2026",
+   "month": "",
+   "doi": "10.1038/s41419-024-06598-6",
+   "ptype": "Review",
+   "ptype_list": [
+    "Review"
+   ],
+   "authors": "Bian Y, Wang H, Xin S, Liu X, Shi W, Yin H",
+   "abstract": "BACKGROUND: Intestinal stimulator of interferon genes (STING) is the dominant cytosolic DNA sensor at the body's largest environmental interface. It integrates cytosolic DNA sensing with barrier defense, inflammation, and tumor immunity, yet its activation can protect or injure the gut.\nMAIN TEXT: We examine how cellular origin, signal intensity and duration, subcellular trafficking, and local metabolites shape these context-dependent outcomes and why intestinal STING is neither universally protective nor uniformly pathogenic in intestinal homeostasis, inflammatory bowel disease, and colorectal cancer. Transient signaling can support antimicrobial defense, epithelial repair, and immune surveillance, whereas sustained or poorly terminated signaling can exacerbate epithelial injury, myeloid inflammation, and, in some tumor contexts, immunosuppression.\nCONCLUSIONS: Because much of the mechanistic evidence remains preclinical, clinical translation will require functional and spatial biomarkers that distinguish protective from pathogenic STING states and guide context-specific agonist or inhibitor strategies.",
+   "watched": [],
+   "related": [
+    {
+     "pmid": "42979187",
+     "date": "2026-11-05",
+     "title_zh": "發炎性腸道疾病中依情境而異的 cGAS-STING 訊號：細胞特異性、病灶狀態與治療時機窗",
+     "score": 2,
+     "one_liner": "在IBD文獻（人數未報）中，整理STING致病與保護作用，無直接療效比較或量化效果。",
+     "sim": 0.354
+    },
+    {
+     "pmid": "42979187",
+     "date": "2026-11-06",
+     "title_zh": "發炎性腸道疾病中依情境而異的 cGAS-STING 訊號：細胞特異性、病灶狀態與治療時機窗",
+     "score": 2,
+     "one_liner": "在IBD文獻（人數未報）中，整理STING致病與保護作用，無直接療效比較或量化效果。",
+     "sim": 0.354
+    },
+    {
+     "pmid": "42973860",
+     "date": "2026-11-04",
+     "title_zh": "實體腫瘤中依情境而異的 cGAS-STING 訊號：生物學決定因子、臨床意涵與生物標記導向治療策略",
+     "score": 2,
+     "one_liner": "在實體腫瘤文獻中（人數未報），整理STING活化與抑制策略；無直接比較或量化療效。",
+     "sim": 0.216
+    }
+   ],
+   "title_zh": "腸道健康與疾病中的 STING 訊號：從屏障防禦到發炎性腸道疾病及大腸直腸癌的情境依賴性機制",
+   "abstract_zh": "背景：腸道中的干擾素基因刺激因子（STING）是人體最大環境接觸介面上主要的細胞質 DNA 感測器。它將細胞質 DNA 感測與屏障防禦、發炎及腫瘤免疫整合在一起，但其活化既可能保護腸道，也可能造成傷害。\n主文：我們探討細胞來源、訊號強度與持續時間、次細胞內運輸，以及局部代謝物如何形塑這些依情境而異的結果，並說明為何在腸道恆定、發炎性腸道疾病及大腸直腸癌中，腸道 STING 既非一概具有保護作用，也非一律具有致病性。短暫的訊號傳遞可支持抗微生物防禦、上皮修復及免疫監視；相反地，持續或未能妥善終止的訊號傳遞，可能加劇上皮損傷、骨髓系細胞介導的發炎，並在某些腫瘤情境下加劇免疫抑制。\n結論：由於多數機制性證據仍處於臨床前階段，臨床轉譯將需要功能性與空間性生物標記，以區分具保護性與致病性的 STING 狀態，並引導依特定情境採用致效劑或抑制劑的策略。",
+   "evidence_level": "綜述",
+   "score": 2,
+   "score_reason": "屬機制導向綜述，摘要未提供系統性搜尋方法或臨床療效數據，無法據此判定治療效益。對台灣大腸直腸外科的即時決策幫助有限，較適合有轉譯研究需求者讀全文。",
+   "relevance": "低度相關",
+   "relevance_why": "雖涵蓋 IBD 與大腸直腸癌，但內容以臨床前機制為主，未提供可直接改變外科處置的證據。",
+   "novelty": "仍屬早期",
+   "one_liner": "在腸道健康、IBD與大腸直腸癌文獻中（人數未報），整理STING雙向作用，無直接療效比較。",
+   "action": "目前不需改變做法；勿據此為IBD或大腸直腸癌病人選用STING致效劑或抑制劑。",
+   "pico": {
+    "P": "腸道恆定、發炎性腸道疾病與大腸直腸癌相關文獻；納入研究數及人數未報，多數機制性證據仍屬臨床前研究。",
+    "I": "STING 訊號活化及其細胞來源、強度、持續時間、次細胞內運輸與局部代謝物等調節因素。",
+    "C": "無對照組；敘述性對照短暫與持續或終止不良的訊號狀態。",
+    "O": "未指定主要或次要 outcome；討論屏障防禦、上皮修復、免疫監視、上皮損傷、骨髓系發炎與腫瘤免疫抑制。"
+   },
+   "effects": [],
+   "key_numbers": [
+    "納入研究數與總樣本數：摘要未報",
+    "兩組絕對事件數或發生率：摘要未提供",
+    "臨床效應量、信賴區間及p值：摘要未提供"
+   ],
+   "cautions": [
+    "多數機制證據屬臨床前，不能直接推論病人療效。",
+    "STING作用依細胞與訊號時程而異，不能一概活化或抑制。",
+    "未報樣本數、絕對事件率或效應區間，無法量化臨床效益。"
+   ],
+   "unassessable": [
+    "文獻搜尋策略、資料庫、搜尋期間與納入排除標準",
+    "是否進行系統性研究篩選、品質評讀及偏誤風險評估",
+    "納入研究數、樣本數，以及人體與動物研究所占比例",
+    "原始研究的方法學品質及結果一致性",
+    "功能性與空間性生物標記的臨床驗證程度",
+    "STING 致效劑或抑制劑的人體療效、安全性與長期結果",
+    "綜述計畫註冊、資金來源及利益衝突"
+   ],
+   "context_verdict": "延伸前作",
+   "context": "前兩篇 IBD 綜述已整理 STING 的保護與致病作用，以及細胞特異性與治療時機；本篇將討論範圍延伸至腸道屏障防禦及大腸直腸癌，並納入訊號運輸與局部代謝物。相較先前實體腫瘤綜述，本篇聚焦腸道情境，同樣強調以生物標記區分適合活化或抑制的狀態；摘要未提供新增臨床療效證據。",
+   "summary_provider": "openai",
+   "summary_model": "gpt-6.1-sol",
+   "summary_usage": {
+    "input_tokens": 2996,
+    "input_tokens_details": {
+     "cache_write_tokens": 2993,
+     "cache_write_tokens_details": {
+      "ttl_12h_tokens": 0,
+      "ttl_30m_tokens": 2993
+     },
+     "cached_tokens": 0
+    },
+    "output_tokens": 1558,
+    "output_tokens_details": {
+     "reasoning_tokens": 212
+    },
+    "total_tokens": 4554
+   },
+   "added_at": "2026-12-25T10:16:55+08:00"
+  },
+  {
+   "pmid": "43236558",
+   "title": "From ulcerative colitis to colorectal cancer: the brain-gut-microbiota axis as a driver of inflammation-to-cancer transition",
+   "journal": "Front Immunol",
+   "journal_full": "Frontiers in immunology",
+   "issn": "1664-3224",
+   "issn_linking": "1664-3224",
+   "impact_factor": 7.0,
+   "if_year": "2026",
+   "year": "2026",
+   "month": "",
+   "doi": "10.1038/s41575-021-00440-6",
+   "ptype": "Review",
+   "ptype_list": [
+    "Review"
+   ],
+   "authors": "Gao H, Yu M, Li N, Wu S, Ma L, Wang Q",
+   "abstract": "Ulcerative colitis (UC) carries a cumulative risk of colitis-associated colorectal cancer (CAC) approaching 18% over 30 years, representing a 2-3-fold increase relative to the general population. The classical \"inflammation-dysplasia-carcinoma\" paradigm, centered on local oxidative DNA damage and sustained NF-κB/STAT3 activation, inadequately explains the marked inter-individual variability in cancer susceptibility among patients with comparable inflammatory burdens. Here we reframe UC-to-CAC progression through the brain-gut-microbiota axis, integrating neural, microbial, immunological, and epigenetic dimensions. At the microbial level, enrichment of tumorigenic species (Fusobacterium nucleatum, enterotoxigenic Bacteroides fragilis, pks+ Escherichia coli) and depletion of butyrate-producing commensals (Faecalibacterium prausnitzii, Roseburia spp., Akkermansia muciniphila) synergistically amplify mucosal inflammation and epithelial carcinogenesis via biofilm-mediated metabolic reprogramming. At the neuroimmune level, impaired vagal cholinergic anti-inflammatory signaling (α7nAChR-JAK2-STAT3) and inflammatory remodeling of the enteric nervous system jointly foster a pro-tumorigenic neuroinflammatory microenvironment. At the psychoneuroimmunological level, chronic stress activates the HPA axis and sympathetic β-adrenergic pathways, suppressing CD8+ T cell infiltration while expanding myeloid-derived suppressor cells and M2-polarized tumor-associated macrophages, thereby driving tumor immune evasion. These converging insults imprint durable yet reversible \"epigenetic scars\"-aberrant DNA methylation, histone modifications, and non-coding RNA dysregulation-that sustain carcinogenic risk beyond the resolution of inflammation. We further propose precision prevention strategies encompassing multi-omics risk stratification (microbiome, metabolome, and psychometric profiling; AUC estimates of approximately 0.75-0.85 are derived mainly from sporadic CRC classifiers and represent provisional benchmarks requiring prospective validation in dedicated UC-CAC cohorts), next-generation probiotics and fecal microbiota transplantation, vagus nerve stimulation, cognitive behavioral therapy/mindfulness-based stress reduction, and microbiota-augmented immune checkpoint inhibitor therapy. This framework advocates a paradigm shift from reductionist models toward systems-level, individualized cancer prevention in UC.",
+   "watched": [],
+   "related": [
+    {
+     "pmid": "42879037",
+     "date": "2026-10-17",
+     "title_zh": "大腸炎相關大腸直腸癌生成：分子機轉與治療潛力",
+     "score": 3,
+     "one_liner": "本文綜述CAC的發炎癌化機轉與治療潛力，非病人組間比較，未提供人數或效益數據。",
+     "sim": 0.196
+    }
+   ],
+   "title_zh": "從潰瘍性結腸炎到大腸直腸癌：腦－腸－微生物相軸作為發炎轉變為癌症的驅動因素",
+   "abstract_zh": "潰瘍性結腸炎（UC）患者在30年間發生結腸炎相關大腸直腸癌（CAC）的累積風險接近18%，為一般族群的2–3倍。傳統的「發炎－異生－癌症」典範，以局部氧化性DNA損傷及持續的NF-κB／STAT3活化為核心，卻不足以解釋發炎負荷相近的患者之間，癌症易感性為何存在顯著個體差異。本文透過腦－腸－微生物相軸，整合神經、微生物、免疫及表觀遺傳層面，重新建構UC進展至CAC的概念。在微生物層面，促腫瘤菌種（具核梭桿菌〔Fusobacterium nucleatum〕、產腸毒素脆弱擬桿菌〔enterotoxigenic Bacteroides fragilis〕、pks+大腸桿菌〔Escherichia coli〕）增加，以及產丁酸共生菌（普拉梭菌〔Faecalibacterium prausnitzii〕、羅氏菌屬〔Roseburia spp.〕、嗜黏蛋白阿克曼氏菌〔Akkermansia muciniphila〕）減少，透過生物膜介導的代謝重編程，協同加劇黏膜發炎與上皮癌化。在神經免疫層面，迷走神經膽鹼性抗發炎訊號（α7nAChR-JAK2-STAT3）受損，以及腸神經系統的發炎性重塑，共同促成有利腫瘤生成的神經發炎微環境。在心理神經免疫層面，慢性壓力活化下視丘－腦下垂體－腎上腺（HPA）軸及交感神經β腎上腺素能路徑，抑制CD8+ T細胞浸潤，同時擴增髓源性抑制細胞及M2極化的腫瘤相關巨噬細胞，進而驅動腫瘤免疫逃脫。這些匯聚的損傷留下持久但可逆的「表觀遺傳疤痕」——異常DNA甲基化、組蛋白修飾及非編碼RNA失調——使致癌風險在發炎消退後仍持續存在。我們進一步提出精準預防策略，包括多體學風險分層（微生物相、代謝體及心理計量特徵分析；約0.75–0.85的AUC估計值主要來自散發性大腸直腸癌分類模型，僅代表暫定基準，仍須在專門的UC-CAC世代中進行前瞻性驗證）、次世代益生菌與糞便微生物相移植、迷走神經刺激、認知行為治療／正念減壓，以及微生物相增強的免疫檢查點抑制劑治療。此架構倡議由化約式模型轉向系統層級、個人化的UC癌症預防典範。",
+   "evidence_level": "綜述",
+   "score": 3,
+   "score_reason": "提供UC癌化機轉的整合觀點，但摘要未呈現臨床介入比較，風險模型效能也主要外推自散發性CRC。適合有研究或機轉閱讀需求者，對台灣大腸直腸外科當前決策的直接幫助有限。",
+   "relevance": "中度相關",
+   "relevance_why": "UC相關癌症預防與外科照護相關，但本文重點為機轉與待驗證策略，而非手術或監測決策的直接證據。",
+   "novelty": "仍屬早期",
+   "one_liner": "本文為綜述，無病人組間比較；整合腦腸菌軸與UC癌化機轉，所引AUC約0.75–0.85仍待驗證。",
+   "action": "目前不需改變做法；對UC患者，勿僅憑本文將菌相或神經調控介入用於癌症預防，臨床效益尚未確立。",
+   "pico": {
+    "P": "UC及UC進展至CAC的相關文獻；摘要未提供納入研究數或總人數。",
+    "I": "腦－腸－微生物相軸相關機轉，以及多體學、菌相、神經與心理介入等提議策略。",
+    "C": "無對照組；本文為綜述，未呈現統一的臨床介入比較。",
+    "O": "探討UC至CAC的發炎癌化機轉與預防構想；未指定主要或次要臨床結局。"
+   },
+   "effects": [],
+   "key_numbers": [
+    "背景估計：UC患者30年CAC累積風險接近18%",
+    "相對一般族群風險為2–3倍；一般族群絕對值未報",
+    "AUC約0.75–0.85，主要來自散發性CRC分類模型"
+   ],
+   "cautions": [
+    "機轉整合與預防構想，不能視為降低CAC發生率的臨床證據",
+    "AUC主要來自散發性CRC，尚未於專門UC-CAC世代前瞻驗證",
+    "未報介入組間絕對效益及信賴區間，無法估計ARR或NNT"
+   ],
+   "unassessable": [
+    "文獻搜尋策略、納入排除標準及文獻涵蓋完整性",
+    "納入研究的設計分布、樣本數與偏誤風險",
+    "30年CAC風險估計的來源、適用族群與治療年代",
+    "各項機轉的人體因果證據強度",
+    "所提介入對CAC發生、死亡及不良事件的臨床效果",
+    "風險模型的校準度、外部驗證及臨床淨效益",
+    "利益衝突、經費來源及成本效益"
+   ],
+   "context_verdict": "延伸前作",
+   "context": "前作《大腸炎相關大腸直腸癌生成：分子機轉與治療潛力》同樣探討CAC的發炎癌化機轉與治療構想。本篇將焦點延伸至腦－腸－微生物相軸，納入神經、壓力與表觀遺傳層面的整合，但摘要未提供足以改變臨床做法的介入比較證據。",
+   "summary_provider": "openai",
+   "summary_model": "gpt-6.1-sol",
+   "summary_usage": {
+    "input_tokens": 3096,
+    "input_tokens_details": {
+     "cache_write_tokens": 3093,
+     "cache_write_tokens_details": {
+      "ttl_12h_tokens": 0,
+      "ttl_30m_tokens": 3093
+     },
+     "cached_tokens": 0
+    },
+    "output_tokens": 1977,
+    "output_tokens_details": {
+     "reasoning_tokens": 259
+    },
+    "total_tokens": 5073
+   },
+   "added_at": "2026-12-25T10:16:55+08:00"
+  },
+  {
+   "pmid": "43239028",
+   "title": "Sea Cucumber-Derived Frondoside A for Colorectal Cancer Therapy: Production, Functionalization, and Colon-Targeted Delivery Using pH-Responsive Microcapsules",
+   "journal": "Mar Drugs",
+   "journal_full": "Marine drugs",
+   "issn": "1660-3397",
+   "issn_linking": "1660-3397",
+   "impact_factor": 5.7,
+   "if_year": "2026",
+   "year": "2026",
+   "month": "Nov",
+   "doi": "10.3390/md24120430",
+   "ptype": "Review",
+   "ptype_list": [
+    "Review"
+   ],
+   "authors": "Rahman A, Dey D, Choudhry Z, Masnadiyazdinejad E, Javier A, Islam N",
+   "abstract": "This review examines a marine-biopolymer-enabled strategy for the colon-targeted oral delivery of Frondoside A, a sulfated triterpene glycoside obtained from Cucumaria frondosa, for colorectal cancer (CRC) therapy. Particular attention is given to marine and naturally derived polysaccharides-including chitin, chitosan, alginate, carrageenan, and fucoidan-as functional carriers for protecting Frondoside A during upper gastrointestinal transit and controlling its release in the colon. Current preclinical evidence indicates that Frondoside A induces mitochondrial and caspase-dependent apoptosis, inhibits proliferation, migration, and invasion, modulates innate immune responses (including natural killer cell interferon-γ preservation and macrophage activation), and enhances the activity of 5-fluorouracil and oxaliplatin in human CRC cell lines in vitro, with broader in vivo efficacy demonstrated in non-CRC solid tumour models. However, oral translation remains constrained by acidic glycosidic hydrolysis, inter-individual gastrointestinal pH and transit variability, premature absorption, and potential off-target toxicity. Chitosan-alginate polyelectrolyte complexes and ligand-functionalized polysaccharide microcapsules offer a plausible formulation platform because polymer charge, molecular weight, degree of deacetylation, and crosslinking density can be tuned to regulate gastric protection, mucoadhesion, and colonic release, alongside active receptor-mediated tumour uptake. Because direct in vivo data from Frondoside A-loaded colon-targeted formulations remain limited, this production-to-functionalization-to-application framework defines the key physicochemical, pharmacokinetic, and translational benchmarks required to advance marine-biopolymer microcapsules toward preclinical validation.",
+   "watched": [],
+   "related": [],
+   "title_zh": "海參來源 Frondoside A 用於大腸直腸癌治療：製備、功能化與利用 pH 反應型微膠囊進行結腸標靶遞送",
+   "abstract_zh": "本綜述探討以海洋生物聚合物為基礎的策略，將取自海參 Cucumaria frondosa 的硫酸化三萜配糖體 Frondoside A，以口服方式標靶遞送至結腸，用於大腸直腸癌（CRC）治療。本文特別關注海洋及天然來源的多醣，包括幾丁質、幾丁聚醣、海藻酸鹽、鹿角菜膠與褐藻醣膠，作為功能性載體，在 Frondoside A 通過上消化道時提供保護，並控制其於結腸釋放。目前的臨床前證據顯示，Frondoside A 可誘導粒線體及 caspase 依賴性細胞凋亡，抑制增殖、遷移與侵襲，調節先天免疫反應（包括維持自然殺手細胞的干擾素-γ及活化巨噬細胞），並在體外人類 CRC 細胞株中增強 5-fluorouracil 與 oxaliplatin 的作用；較廣泛的體內療效則已於非 CRC 的實體腫瘤模型中獲得證實。然而，口服應用的轉譯仍受限於酸性環境下的糖苷鍵水解、個體間胃腸道 pH 與通過時間的差異、過早吸收，以及潛在的非標的毒性。幾丁聚醣－海藻酸鹽聚電解質複合物與配體功能化多醣微膠囊，提供了合理可行的製劑平台，因為可藉由調整聚合物電荷、分子量、去乙醯化程度及交聯密度，調控胃內保護、黏膜黏附與結腸釋放，並結合受體介導的主動腫瘤攝取。由於載有 Frondoside A 的結腸標靶製劑之直接體內資料仍有限，此一涵蓋製備、功能化至應用的架構，界定了推動海洋生物聚合物微膠囊進入臨床前驗證所需的關鍵物理化學、藥物動力學及轉譯基準。",
+   "evidence_level": "綜述",
+   "score": 2,
+   "score_reason": "摘要提出製劑開發架構，但未提供人體療效或安全性資料，且直接針對結腸標靶製劑的體內證據有限。對台灣大腸直腸外科日常決策幫助低，較適合藥物遞送研究者閱讀全文。",
+   "relevance": "低度相關",
+   "relevance_why": "雖以 CRC 為目標，內容主要是細胞機轉與載體設計，尚無可直接應用於外科照護的人體證據。",
+   "novelty": "仍屬早期",
+   "one_liner": "本綜述無病人人數或組間比較，整合海參成分結腸遞送策略，直接體內證據仍有限。",
+   "action": "目前不需改變做法；勿將 Frondoside A 用於 CRC 常規治療，摘要未提供人體療效與安全性證據。",
+   "pico": {
+    "P": "CRC 臨床前研究，包含人類 CRC 細胞株及非 CRC 實體腫瘤動物模型；研究數與樣本數未提供。",
+    "I": "Frondoside A，以及以海洋／天然多醣製成的 pH 反應型結腸標靶口服微膠囊策略。",
+    "C": "本綜述無統一對照組；所引原始研究的對照條件未交代。",
+    "O": "探討細胞凋亡、增殖、遷移、侵襲、免疫調節、化療藥物活性及製劑遞送特性；未指定主要與次要結果。"
+   },
+   "effects": [],
+   "key_numbers": [
+    "納入研究數、細胞或動物樣本數：摘要未提供。",
+    "療效絕對值、組間差異與信賴區間：摘要未提供。",
+    "人體療效、安全性數據及陰性結果：摘要未報告。"
+   ],
+   "cautions": [
+    "細胞作用與非 CRC 動物療效，不能外推為人體 CRC 治療有效。",
+    "標靶微膠囊直接體內資料有限，載體可調控不等於已證實有效。",
+    "未提供樣本數、效應量或信賴區間，無法判斷效益大小與精確度。"
+   ],
+   "unassessable": [
+    "文獻搜尋策略、檢索期間、納入排除標準與是否完整涵蓋證據",
+    "納入研究數、樣本數及原始研究偏誤風險",
+    "原始研究的隨機分派、分派隱蔽與盲法（若適用）",
+    "綜述計畫註冊、資金來源及利益衝突",
+    "結腸標靶製劑的體內藥物動力學、有效劑量與毒性範圍",
+    "人體療效、安全性、與標準治療的比較及成本效益"
+   ],
+   "context_verdict": "無相關前作",
+   "context": "無相關前作",
+   "summary_provider": "openai",
+   "summary_model": "gpt-6.1-sol",
+   "summary_usage": {
+    "input_tokens": 2871,
+    "input_tokens_details": {
+     "cache_write_tokens": 2868,
+     "cache_write_tokens_details": {
+      "ttl_12h_tokens": 0,
+      "ttl_30m_tokens": 2868
+     },
+     "cached_tokens": 0
+    },
+    "output_tokens": 1576,
+    "output_tokens_details": {
+     "reasoning_tokens": 151
+    },
+    "total_tokens": 4447
+   },
+   "added_at": "2026-12-25T10:16:55+08:00"
+  },
+  {
+   "pmid": "43238009",
+   "title": "Circulating Tumour DNA-Based Minimal Residual Disease Testing in Colorectal Cancer: Expert Opinion from the Asia, Middle East, and Africa (AMEA) Region on Clinical Application Across Disease Stages",
+   "journal": "Curr Oncol",
+   "journal_full": "Current oncology (Toronto, Ont.)",
+   "issn": "1718-7729",
+   "issn_linking": "1198-0052",
+   "impact_factor": 3.6,
+   "if_year": "2026",
+   "year": "2026",
+   "month": "Nov",
+   "doi": "10.3390/curroncol33120737",
+   "ptype": "Review",
+   "ptype_list": [
+    "Review"
+   ],
+   "authors": "Bahl A, M V C, Chen C, Cornelio G, Jennetisin V, Lavingia V",
+   "abstract": "Circulating tumour DNA (ctDNA)-based minimal residual disease (MRD) testing is a prognostic biomarker in resected colorectal cancer (CRC); however, standardised guidance on timing, frequency, interpretation, and clinical integration remains limited. This expert opinion paper presents multidisciplinary recommendations for its application. A PubMed/MEDLINE literature review (January 2021-January 2026), including trials, informed a two-phase process. Two expert panels, comprising nine clinicians from India and ten from the Asia-Middle East-Africa region, discussed four domains in stage II/III CRC after resection: comparative test performance, single versus serial testing, optimal timing and frequency, and management implications. Postoperative ctDNA-positivity predicted recurrence risk and poorer survival, with greater sensitivity than carcinoembryonic antigen and a 5-10-month lead time over radiological recurrence. A 4-6-week postoperative window allows surgery-related cell-free DNA to clear, while serial testing improves sensitivity. In low-risk stage II disease, ctDNA positivity was uncommon but reclassified patients into a higher-risk category. In high-risk stage II/III disease, serial monitoring discriminated recurrence; however, optimal frequency and actionable tumour-fraction thresholds remain undefined. Integrating ctDNA with clinicopathological factors and mismatch repair/microsatellite instability status is essential for risk stratification. ctDNA-based MRD testing can inform surveillance and de-escalation decisions, while treatment escalation remains investigational, pending prospective trial data.",
+   "watched": [],
+   "related": [
+    {
+     "pmid": "42930172",
+     "date": "2026-10-27",
+     "title_zh": "循環腫瘤DNA（ctDNA）用於大腸直腸癌（CRC）微小殘留疾病（MRD）偵測：現有證據、臨床應用與未來方向",
+     "score": 6,
+     "one_liner": "94篇CRC文獻比較ctDNA陽性與陰性：陽性與高復發相關，較常規早2.5–11.5月示警。",
+     "sim": 0.311
+    },
+    {
+     "pmid": "42791456",
+     "date": "2026-09-27",
+     "title_zh": "可切除胃癌與胃食道交界腺癌之圍術期循環腫瘤DNA：分子殘留病灶、復發預測，以及治療調整之可試驗框架",
+     "score": 3,
+     "one_liner": "綜述文章整理可切除胃癌／胃食道交界癌圍術期ctDNA證據，指出術後陽性與復發相關，但缺乏隨機證據支持治療調整。",
+     "sim": 0.228
+    },
+    {
+     "pmid": "42791456",
+     "date": "2026-09-28",
+     "title_zh": "可切除胃癌與胃食道交界腺癌之圍手術期循環腫瘤DNA：分子殘留疾病、復發預測與治療調整之試驗準備框架",
+     "score": 3,
+     "one_liner": "此篇綜述整理胃癌／胃食道交界癌圍手術期ctDNA證據，指出術後陽性與復發相關，但治療導引之隨機證據仍缺乏。",
+     "sim": 0.228
+    }
+   ],
+   "title_zh": "以循環腫瘤DNA為基礎的大腸直腸癌微小殘留疾病檢測：亞洲、中東與非洲（AMEA）地區對各疾病分期臨床應用的專家意見",
+   "abstract_zh": "以循環腫瘤DNA（ctDNA）為基礎的微小殘留疾病（MRD）檢測，是已切除大腸直腸癌（CRC）的預後生物標記；然而，關於檢測時機、頻率、結果判讀及臨床整合的標準化指引仍有限。本專家意見文章提出其應用的多專科建議。\n一項PubMed／MEDLINE文獻回顧（2021年1月至2026年1月），納入臨床試驗，作為兩階段流程的依據。兩個專家小組分別由9位印度臨床醫師及10位亞洲、中東與非洲地區臨床醫師組成，針對切除後第II／III期CRC討論四個面向：不同檢測的效能比較、單次與連續檢測、最佳檢測時機與頻率，以及對臨床處置的意涵。\n術後ctDNA陽性可預測復發風險與較差存活，其敏感度高於癌胚抗原，且較影像學發現復發提前5–10個月。術後4–6週的檢測時間窗可讓手術相關的游離DNA清除，而連續檢測可提高敏感度。在低風險第II期疾病中，ctDNA陽性並不常見，但會將患者重新歸類為較高風險。在高風險第II期／第III期疾病中，連續監測可區辨復發風險；然而，最佳檢測頻率及可據以採取臨床行動的腫瘤DNA比例閾值仍未確立。將ctDNA與臨床病理因子及錯配修復／微衛星不穩定性狀態整合，對風險分層至關重要。\n以ctDNA為基礎的MRD檢測可為追蹤監測與治療降階決策提供參考；治療升階則仍屬研究性質，尚待前瞻性試驗數據。",
+   "evidence_level": "綜述",
+   "score": 6,
+   "score_reason": "針對術後第II／III期CRC提供實用的區域專家建議，值得閱讀全文了解檢測時機與判讀框架。但並非原始比較研究，摘要缺乏量化效益與證據分級，不能據此確認ctDNA導引治療能改善結局。",
+   "relevance": "高度相關",
+   "relevance_why": "直接涉及台灣大腸直腸外科常見的第II／III期CRC術後風險分層、追蹤及輔助治療討論。",
+   "novelty": "再確認已知",
+   "one_liner": "19位專家彙整切除後II／III期CRC證據：ctDNA較影像早5–10個月示警復發。",
+   "action": "對術後II／III期CRC，將ctDNA與病理及MMR／MSI整合討論，勿僅憑本篇決定治療升降階。",
+   "pico": {
+    "P": "切除後第II／III期CRC患者；摘要未提供納入研究的患者總數。專家小組共19位臨床醫師。",
+    "I": "術後ctDNA-MRD檢測，包括單次與連續檢測、檢測時機與頻率，以及臨床整合。",
+    "C": "無統一對照組；文獻層面比較癌胚抗原、影像學及單次與連續ctDNA檢測。",
+    "O": "未指定單一主要終點；討論復發預測、存活、檢測敏感度、復發預警提前時間及治療決策意涵。"
+   },
+   "effects": [],
+   "key_numbers": [
+    "ctDNA較影像學發現復發提前5–10個月。",
+    "建議術後4–6週檢測，以待手術相關游離DNA清除。",
+    "專家共19位：印度9位、AMEA地區10位。"
+   ],
+   "cautions": [
+    "預後分層不等於治療導引有效；不能由提早示警推論存活改善。",
+    "未報兩組絕對事件率、效應量或信賴區間，無法量化臨床效益。",
+    "最佳監測頻率與可採取行動的腫瘤DNA比例閾值尚未確立。"
+   ],
+   "unassessable": [
+    "完整檢索策略、納入排除條件及文獻篩選流程",
+    "納入研究數、患者總數、研究異質性及證據品質評估",
+    "專家遴選方式、共識形成方法及建議強度",
+    "所引用試驗的分派隱蔽、盲法、ITT分析、失訪率及試驗註冊",
+    "不同ctDNA平台的偵測極限、陽性定義與結果可互換性",
+    "治療降階與升階的個別試驗結果及長期安全性",
+    "利益衝突、資助來源、成本效益及台灣可近性"
+   ],
+   "context_verdict": "延伸前作",
+   "context": "相較先前整理94篇CRC文獻的綜述，本篇再確認術後ctDNA陽性與復發及較差預後相關；其較影像提前5–10個月示警，與前作2.5–11.5個月的範圍相容。延伸之處在於聚焦切除後第II／III期CRC，提出術後4–6週檢測、連續監測及整合MMR／MSI的專家應用框架，但並未以新的隨機比較結果證明治療調整效益。",
+   "summary_provider": "openai",
+   "summary_model": "gpt-6.1-sol",
+   "summary_usage": {
+    "input_tokens": 3187,
+    "input_tokens_details": {
+     "cache_write_tokens": 3184,
+     "cache_write_tokens_details": {
+      "ttl_12h_tokens": 0,
+      "ttl_30m_tokens": 3184
+     },
+     "cached_tokens": 0
+    },
+    "output_tokens": 1771,
+    "output_tokens_details": {
+     "reasoning_tokens": 254
+    },
+    "total_tokens": 4958
+   },
+   "added_at": "2026-12-25T10:16:55+08:00"
+  }
+ ]
+}
