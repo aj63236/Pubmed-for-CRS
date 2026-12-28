@@ -1,53 +1,53 @@
 {
- "batch_id": "batch_6b30671ca28c8190b13ef53f3d022e6c",
+ "batch_id": "batch_6b31c25ef0c08190a0163decba16f304",
  "provider": "openai",
- "retrieved_at": "2026-12-27T09:19:19+08:00",
+ "retrieved_at": "2026-12-28T10:03:27+08:00",
  "status": {
-  "id": "batch_6b30671ca28c8190b13ef53f3d022e6c",
+  "id": "batch_6b31c25ef0c08190a0163decba16f304",
   "object": "batch",
   "endpoint": "/v1/responses",
   "model": "gpt-6.1-sol",
   "errors": null,
-  "input_file_id": "file-EUoCGXrFLGALtkG1mm3z2i",
+  "input_file_id": "file-Tv9spnq8oDrW5kTgK7fGYt",
   "completion_window": "24h",
   "status": "completed",
-  "output_file_id": "file-HcmXfSYeynoizwmaqybDi8",
+  "output_file_id": "file-QJDG1V935ajXb4oUxZPvgE",
   "error_file_id": null,
-  "created_at": 1798334236,
-  "in_progress_at": 1798334238,
-  "expires_at": 1798420636,
-  "finalizing_at": 1798334334,
-  "completed_at": 1798334335,
+  "created_at": 1798423134,
+  "in_progress_at": 1798423137,
+  "expires_at": 1798509534,
+  "finalizing_at": 1798423384,
+  "completed_at": 1798423385,
   "failed_at": null,
   "expired_at": null,
   "cancelling_at": null,
   "cancelled_at": null,
   "request_counts": {
-   "total": 1,
-   "completed": 1,
+   "total": 2,
+   "completed": 2,
    "failed": 0
   },
   "usage": {
-   "input_tokens": 3203,
-   "output_tokens": 1876,
-   "total_tokens": 5079,
+   "input_tokens": 6050,
+   "output_tokens": 3799,
+   "total_tokens": 9849,
    "input_tokens_details": {
     "cached_tokens": 0
    },
    "output_tokens_details": {
-    "reasoning_tokens": 278
+    "reasoning_tokens": 451
    }
   },
   "metadata": {
    "app": "pubmed-for-crs",
-   "submission_id": "70a47024409d4219945b55da2ffccd72"
+   "submission_id": "119d54d883834414b10bb6c859732e4f"
   }
  },
  "messages": {
-  "43242398": {
-   "id": "resp_06fe2c4250b730ad016b306747fd1887d2b3d69b452e96dad3",
+  "43243571": {
+   "id": "resp_07044bd47eddac78016b31c33fea7c87d2a67751d755b24145",
    "object": "response",
-   "created_at": 1798334280,
+   "created_at": 1798423359,
    "status": "completed",
    "access_programs": {
     "cyber": "standard"
@@ -56,7 +56,7 @@
    "billing": {
     "payer": "developer"
    },
-   "completed_at": 1798334304,
+   "completed_at": 1798423382,
    "error": null,
    "frequency_penalty": 0.0,
    "image": {
@@ -71,14 +71,14 @@
    "moderation": null,
    "output": [
     {
-     "id": "rs_06fe2c4250b730ad016b30674969cc87d2984123a5ad7082ab",
+     "id": "rs_07044bd47eddac78016b31c340c34c87d2aff5d4ca4f5d2caf",
      "type": "reasoning",
      "content": [],
-     "encrypted_content": "gAAAAABrMGdg8ic8SjrLI9ZmauX9ows5ZQSRB0-NdTdtovzfQggSCBjybLQO_3ruLgAeCV-NvA5oj26uaCGp4FX8SEw2J7DkvwZl-ALLfCXIIHMylowt9W6jmgk-dlM8WFJBF_p6BnMoQZbWpfxle8n7ywFVtml1emCQdwIBLat_bL455YGoEtTuJdXdc9cFdp5gA_hvqL7O8iK2vAKjJVKV0UsM2Cnfa582tOIDA0N9Bto4JmumxbxBPPjX1pVjRsAGoBf_vpZLuh7D-waDa1bDXPHVWFDQSrV7mpJQ87mFKVkZMRaWDL9xGYu2O3__6BpdIHPdbclIGVZ_NfhptuA2wiTLIrQsP62FAUK9SD-TxplKvsCqpxUkBtCqOjYLDnTDFxD0Ld8DnwbLLlseHN9K18STtZjOsNXxoheYqQtHAyBtXJZ29ZsaD1HU2XXpPJbRQwba4x5PwvEIjojW6DXW8Hnnk2xMJMnnnBrXIdYd5VQkMpyu-SnMc_VsG8gZXs6Z3kzdM-j67ONfnIXfo-IuOe0HbLNHC75RXa7A-G-gV7zZI2aUVrJ1t8nKBISxTeYIeW95dAZxNRh-vbQepvjiGa9VWcuhhk-XpVCC7IHwXnlj4a0dUHmwBO1Jm-9TsrAUT0VOTA0DJP9uekHb8wle8Eog0CJkggAp3meDazUYbadXw-7OZz-FvooOSdnMT6MbL_jWc7xG_UmNzT0erMWGSCzV1kvUdrxLVBoNaz67qcjSJsvCF0emf00tuubugYXF7e_TGWgcAvpiFChCp67zsnKTwUPL1wFinxFrQ0M12Q_2zf0pdgB2D4aZLjrZxsDZcUgwCTeoL2sgbRIu1mlRK_ldE7HjRPDJj4AcVZ1TiTnnljJDRuq3g0xmrBPgaL7RFR8QVaq6Z0tPaaknXza0XAN4tMcUqypDW3kdGWBGNLcV0ks_R1X4dJYOsWLqEKyBz-30zeUo0Nsg4K45BtKwQKgLPruNucD7BgG2uIqW4a0Z_bDtozHRVWrqZDj5j7Y3hDHfaJTBI5a2irmTTW0s0qt9q23OZFelDu9BH4bEP5dvPqGQGdI6G9LVaHyqXBcvie_khhiVR6sODEk1BD08js5kXpfNUXKTwM82v1rBfRvdu7UYsYdP3E-h_10IggJSE2xzexsBT74Ih8Numy6vIq0nGjzmV5fCMPeItMHjbV6JBAS_9lmtmhy4jk0rw0gyrZZM0JRpnxghNEOqwHhh3jJV_ASWyQMAvbAqrEz0q4reYU7I5UYJgdJGcxuAlyTgcTAbCfYIGA9yRexdmPYb4KPoGyL4qBQIUQYQU7ofQMSiAtJDQ_I-dpviTXjHZsj-XvOUMdUNw6FBq1QkY1YFPhrII78mDLDo_5TDzH75ekvnI2s8gdm2WXFoR9OKDzJUYuqPnjNN7xkblXWtlniLXVLc-TDoLmppAeu3HGksYSZbjv4o5Ucp88vxOywnFlE3IRwPCCc8YVSJSJ2YfNfoh33UNwHT8fHys2CskkSS0sJiEzyKu-IlYqQtbn1Z4pqxoHdtyOPUp4u4x5h48RsT_B8x1hIbMH2k4AjfGWyj7yu8e2uh5RXO23Hj6uBfR-KWqrfgVpbqIvI3kQ87qVM70zXNpgnyCIevkzeWFBdytdpaeh9DRdmUOW67IaSdRJ1cdjwASOuSCfd-zVxFlA1OqCvNf4CwKiSR5oVTqvjaB_ZGFDFd04oVQiFdqxsgMnETwmlnB9zr5DxFS_Fr2_Q7PWwnWothciP21wy-6i6n6GS0kekaR6xJYO4FgarI7qcFvU32jmpD2rIVhAm2VrKzYA1ivUSPFDOFYibeIgGx9UDVU0nww3ia93e3z6KT77-Bo346fdQBswOXxUKiIDAPLQZZw35bDMtvOdYSa5zTwTcFtIOzmgpjw80PMeQRRe5vIFPPW7FnYuVjVQd7Ztk5HYcssfZZMnJ9xYd-YFQb-4ItEo4ln1dkjpx8yDQYSPWkgzqOuVb9T1De4PI6hHl6RLoJjicBVtVfIf42HRpgbI_zoFIqZE2S-bF6jAlspQnLRXjWItS7Hne1UTCRU4rCNP__aZGL2XTuuVbkfqqw2hwNDdVlTWtzBN3fZHE9SYLRzd_UoIDCJbSvTbVVwKmhp5n6z_RDSe1MqkUQ5xqA1D-hKTYTMMgh8WdV9lmxMzbsumKmxh-zzD416skvwREXVAo2JTI8GH7BkY8rVKTXkH2ugy8HfPLvK4mRsUQfWCtHWVFu7TIRqCLAqyg1Aj3X7sfDFfjTksvWoEcMaF1cWailWaAYyZBfspD_5vw77yCQA2U2DLC1S8N4oWUCjyJEHVwxQeLTQMPhhQA_Hi2YJo3IgJM9ghlZt-ViSYwOI6S8wstGITFBac0T3B_lROOxiDtepjtQml8u631g7rk6n-lCnjHGAKgrgSzM1LAvXWeqrCsLnAeMWwvCJyaGKuHrCBWD9jLYDuQRRSrzLLQUTx2h0XS4ppuC5pMTGKaGyGRrpp3ANkIiEySN3uxgMKPcV_ATi8gO1Kqu9UvqAjKX-JZiQSO_c0Lqia3RlrXaysB7JarwZznWMBzB72Cx5whIY_eQ6QiRF2ynJX2bv_QbGotBNrbpiW_9g8QybLYg7nGnfx_hq9Kr9EwcdPSOGNtXxWQAHM1_C-qMyehqjB6fdoBw0FPOfgJLXGMncs0CpYp3DYgkHrL1k1LmHMSeyOpBHgUQZZnDTCzyepp249bRoaF-D-pIQ3BWBgcHqs7IUUCbvnCaI9J4xPqXS8V0YV6xuW8KkhPxsQ8ajU9HTQt-XwDpJWPpUd8WqtaRiQgaROJX6gl51F0TCNoEZ_xS_o4jY-dm80RLy7a0uJ9bbmhOxMBD53f4e5Gd5aj4JiGG9tXwc-kdHqhdALUMQY_r6nKCOzSs0eIvgHDBWPf4Sx-9HSIWg6O-oDgAOQS3S2hoA3tHkFujK5cJpGhNQClnPdgjkZDpL0iAPn-6D_B5X_jvLeFiNIPGWL2ejF9WuIgcFiJicmTqfHbLTIg_n7qpuRIK-hOKgeucrGS2erZVFN-S0zrtUE9IgWc4hW7VWWBN671z9aAcYfQf05MkwvG6p4x6Jqt3hgtxOlWNPP1vXFIvY00DtkGVMzFAY5DgqQVz9TNNtqhmsKHbgcO1-4uX03ZvMVq4tomv2g5OLYsQUYoD8Bnknk0WXMtyilG7ndwxqOcAHIHPtxnsA-o8A-u15W568HhnXgtahsU_TghiqkO3l9hrw346P1G6Myg21aeAfbBFJIxxrz34w3qjjgonuL698rNyws_gT_oefpG2SzdL-17QUuVVgT5uMHbfUPoUWUPHgkpEBKDR7IFbKMEMA0RYvp0ucVUfQUxef0xDc4YocuL1-7Hn7yjQ3VMJIHTLfFDxNH9Q5m7JRs17wXVTcRWiWyxdxT24ZR9FS_8GMaRBVmJeHgwOnwpUzZaDMfdXuiNYMFOUse8xdmnZIjNso0-gEgZyn8jwqSYt3tuEHE5zD6vOnsj41L6A7qqEz-CTeBaVHtxFTzBBUKMJ3NGWyZjfiIJon5E0C0soNCu-PCvRzdRs-YDxAxgXa4oIUbtzFcbq92sqwT9ytG1gieQXTXid67s8AsVMQQl-Jdzd1V-nQeywENTxGtHfgU3magVz3pMmT50ZOmHKH0IL34I2fK6yLVAxhkjvzwRvxGZqWFEHbJp2NgX4mOK-oH610frCvyVJmIbbjbNG_PzlRrppYr9WQDy9omFBMi9vXNdZRKFWprpeUPqGlWI3bIE9iul7gFbmE5PO2ZqyfjkLMWHx3qknI57PS2Qsx9kyuUZ4yBaLtj2LecctB3QwzMFLdQBhVe4IoCy6lvAqawnn9h3oHLKPs2AQikEWzb0V9cjmcHcXR8USSLH1L0JPFrVVN1CFwvTQmDXoB6w0I_ns_1Hvslz-aK0W3XD1e6tLmgZ77cwwBcnTl0-96T-DYIsm4Dgrs1OJMPJKHOJ8Jm_n1VjXMfTXYfrlocQbL3Za6VMOaAif-UDWnIPB6ezHYYntmVwbdyoiOX1t8VxxJYLuk6d2MO36x4PHa4471suwP85z-W1YsAUvLNEfhbnvZ6Q9XxQuaAtJRvsgShgRGzL3hnhXXDcr_lp39McBn_wtEx2OtvsyEu2xqOKH26_pO--0y6-E-4GcoZjkdMlh8JhkOC-18JIfcu6ElXqNX9ntxLyk21olcK5Qd7ZFRlO4DOIGT7hA7_fcNbFRjQy3DurZ3TgbPDBpvj_EsD4OCtF98EGfSOuGdILRKk7fPUjdo31mVyHPDYILgG3YD2w1wKmCmMCeaRHdxs22iJPJ6gismLEAfuaJ1b2qM4ek2hqGRceDJAzIYJcNv4U4y1BHRnmEUz-lFIqCCQlWAaRckhIqDvk1DRU-kz2OdOn68i2wU0vtTiY8XL4wLFgl4cjGM3mlsAv7RAbu3Zrp-_rWfTB9bHgA7ovZoShYvZkFVgkFXQgtA5EBE295D6i7nCuHzOquo6QgoUChTNm6eC5fNK3zxIlarImuUdKZcNNfBw29Et_o7R6OmMLGgUatftrgKTWCV_RmU778zPt3lrlUosqknF4_fUVZk16dFSeWaDkhyTfMFLwnk5CFfyASqVfgkBdlbgkMOWQNLUdEZYaiBR7hxa923FPFVxqt1W_-IydI0H3HDTlY7y1St0jZNB-n8PmdNJIqnGi1tXfBWYw_d7lCsrR4lriHhTyNMtf2umTavC6SugRtoyo2cdGYVowQraSzFz2wEryjhYchdV-VQGfTR8lWbmWYSTSrZxlV6irmZifGWZOvxp2WXi70Jrt0GBjIhsc67RuyilL7MJ-gRIzhyaOnSP6Kp7vZzeTa4RB-WGjwA57ys7cp5PBnSIp1Mwe8PP49TRkUlBhP6LSiObcwX7Rynp1KoDhjqwhpR2RhI3UcELCEc2E9iKX7LO4i3CjCX8utNaCLHns_g692EL_jq9Y8Kl4VZI2xb2FKr1ItVzseaxajEJed1BS9EHOxfFuZMFQPHAi80fNalId-GEIwGl8ymSxCYkVnt2CgxGYq2naXB5dO7MGMBy4shHyxAZPlxa1yk9cL0tdynE0kzXY4ypUlF2TW8SEoYPsnfLMEOu3lqgzpchccNNTF2F1zEjMyBFh8NOVU_CzH13_PhJ8G76XZOWKym81JNTRrGfazx4BrofJ4A16F-pgMfnyItHBfB-ZXsPyUtyvIexPUT0CRcrMSKwGFTHoonL9xAvPBLY6STfhz2DNWUHi4zQF_3npstGZA8J4ydw0X-_aXiKBOmDBIZxsDRcPZvAcDYZbOfReQbCrbZSveYXxxsdO3uCOp4Ju4WelGmm8Z4SP910Xk_hz15bNYd9FhUOJuME6Km_LQGRsGHb0EhdEcGwebs-eMYbdXAWtq8tgXrIJaQUZmepbrgvmO1M9AX9NbrD_6X4uB0FmwoiFiPFdSvtuDz000x_-CywbniN-bpymxPxWO-JTLX-9yKwJMKBxSS0zvf6YKInw68j3DucGPYc4_ieLz82XBynoMiTfR5Xkz01OXycWtldBBYQYe2GKIQYKNNVw4yI3qoORB4hlomijLgf5EviRAEbip7RDdF52s-SNWZRwaJfCt-IzhHO1YnVU1xGqsCFGlP1s7z9Vxz9R3L9Z8oX0h19anwL5u__S41lie0TLUSOdeJxB_m9_6om4Z8lADRVDmMdMphzV7r0cdRNIcpa57wkRU2nWXYnOlUpMGqGGpBR6qr_2MpMeS1Q3EHZ7b9oep6HazfZhTXaKlG3sJ_LhWc1yNQsU-PBm9dVicrChJpbVs1YCIKKU5Z0lmIZ_hrVy9Ma1QmWdAgPQIytZ4Dlz2dNUdbNi-FhQnMpkeMV1bcHIncsgZ44hnjVZQ4t5NqLnuB1JmQy0fNOkIBeOs9l6hwhho5c13x3v_uB_4b6cTG-TX4hFsE5l5r2ocwuvvKdn9umMLU-M5q-6_MUT0O9jCNYgO-CUuWEtFTmRa1NJ1WL3a-g5BuoQua8PRCl95AqSdLmX18ZyvH5WyCDKuH-kwN8zcGtnelNvkQhTsuR1TAaH-4dNbWY4BDJwnWut8SuXFO6PdPppmRUP7",
+     "encrypted_content": "gAAAAABrMcNWVGl-OaJIk3SYsUoS_oziP9PIWTjZXjdf_KlBDfyyx2fqF5z5fQTUTva0HTVLH5Pf3l8vhpS5_nvDEBcZrSLhqvOzmAeJQ2I6C5gqc8M1f8pqXkBHaJk5Tqv-svABQxWHVTQfT7pc3jJK4MU3pCt7hTMo8-YkNSH84rFg2hr9z18Jmdug91yeHaqVrQFlRZsw7UuFXpwv_PCsXQchm697ig2Fbgnj0Tl6vNaetmUiNxj26uRGPIDS9V5eNEXSnfyu8uXHILpVvswmJZ8pEgf1qWh-GrqqZ7oRJPzsz4FpyUS24vUBsbFptwED4FVrGdaTbQZJ1Qnks_FsjYDulI7CcE6yCQxJZpV1n8AAh4eznUAkiZLR1sOZ4jNidqpRfT2Vn4W2xPF95jLbFRgydLLU0LTAQi8lSHOb9TU6O1kyPWFYl3d_U2bxnDaYi5q0qbxv03nU1WNS-xJcmwTtbgfB9BqAlNqwIzH9e2tMIC0bGsJ5A0xlJKo8aV9cYalDXpFBVRNOLpf6xaBFfbX7TkmeYhrzuW7r_UPWFhzRbojsZDnOZ69jlrn5MvaVF0V7R1hEBhbQAqYYuxUDM3_PKibhQ9uBO1igaSMHwpnhnxoKUOxwg3UICmuQcw-piMDA55WvzaT7fjGcZjtrgIZ4q8scz7glKurvCha_9DlA-X11vR4ZSQmdZz_vFCaQyIVet3M8NHu06ZIfLIfjLj9R6aqyFcuxUrS-A9FzESBtuZ8wZ6NxGuW8ASLd1PhJpFeLfIq1CNCh515ebzvekKVCdiyK5xvsXtIpkeftUaJXat2uIJjpm4FasWVzgERYyhIbh6KkGkRPVJ63I_YCkvAeA0tOy60O8MqPYB7yUlYJ9Bzhp47wVZF0qU5k7jh0lrpcXS6-kvtXs363mrlw0doc6lrFc3osqgFgkHTohPdOI_xmnSO8CV1jgNnKRt8HY9_bm--rseJY_1foCvU3tgqjADcu8_dq8v3U-VMoFIL7B-rxnCqayzYVjSpYft-Drd7clCpmwDnfOkF0FdWGCf30_dtdx-HApYqSkgzDI1v4UvMVcKywSNoyvUtTK3Ypavf65QblYt90WDtUBvqcJOLnMa4TSbLR11X5l0e7c-trh59nbc-6AmWnH9vR1JA3uyK_rb8pn47zlmMungEIYPZvfxr8NC3D4b00cuGB9kDg9yA2ZKrY5EhZv2Mqw3JP4qe5thOSbALgV4RWJdw5JH_Ymusbwvbk4lI4xqhWwy10sfTRWViUjntIs5dE269WSBJGcn5LIw__fvbXD4NspqKGueegrUy33V14_uxtueEImfYAZf6GjpIkS4Q6V5Lk6Kl0xZ0RenD-4tcVxIb_IBK-sQub4Zx6yY5r9WCDuY7UXux_NRj6nEVTKi9tZZgIwMqTl1eSKIQbsemelmILsA9A2pdQserPsWesuZ3AaSYnw4GzPjBMM7tnuK6l-M23PpoN4l7VZq5cB9NXRnESjy26yZIuszWNxvY3skEkfIOv_pbfGO3ZKzSILo_jpM_Tq8JXSXvrZtLvFM--Pp-uPOqAQKC7Dq5rOofevs_G1Ezte0NDK6lEdHQ3qsEEyoOAAyFOFg7NRRhM2As2zmQIRCir49ASmouZNludCy2x3rIOkmn_62pPkcM1_K8O7Yeu2wUX-qBOUVhPym33dTRpG8zm1QGFdExVN5bEqRfdw1q6FqW3biWiRCfK5dZ_LKgPJZapHKZv8Dl0Wh6dw8LLvAAgWJ9MDw9QLXSa1up1Y-JMyOasFALBTz2gixUr78S9tcM29sGgZ6z3cDMa5N__bKQ1bgir4gXeTUOpbkaGmFRQN3cvmGNVPXN6S84poMUdfDdbr1RjWUkVCMGrU05IGLGyUB9gm2w8U4-xtm4pxw3wo8Egq5KzQTXv2vuUWRCzMkMbyqmUsPrKjjM-52rJGhOhG4PFtNLBgYgxW1O2C9GuM3TLbmErZNBcAQTfJuew6JXEWqtnfg4ACSwTVRX9qVlY9_BgeZtFwTESkOeSNO9xJvEAAzFo4bcamScx4e59kTBPNtRRzPM_IiDyQcu6vSlSdciekfr-tbWmFX7li6vBfhPuyzep6RrLWhDlzjwIhpGpesYvrK9ykf77Z9g7nPdWgIuyoxNXhlXW1vdW2M4FbgO2S2C9MWtSZSl8OPEKSioRga5F6lIDboPYB2kMPjep2bJT-ath2fWSrNWHqfbD0R0qNuDorl63J88xayN2h6SZEntslhUD_TbZr_VRMuniGaqa7LVhhXclu7j3dS4JnL4i9gU4ZNuK0HXCLIiRJoa26-6urRuxUil74NC_7jp_O-O2UOgJOWaSQPYy2hyAJIsuPrJN-in20wmP742pJlTDnfSv2B5myraPdTgRGowcbPoDSI7CX7s6ngo9xR3XZUzBH6B8YlssHT30hK_us-kfiBCogxX2SQ_Z9_-quq4kDWmKnIGU9EK88RNHnuHnQXQ11qGGzPIxh7S6ENRcF5xySaWlU2Qc1GVY8W0bAwgWFSR6o3nRDJMdhzpESFl17E9uJyUAPDA3HzC-0f6Z29nCOFe1lz8RR5Huwoni6Rw1diiRSJJDt1CQH1qsxUfsMvgcjl89tn6Ad01FXMD0SUezoBcIxlKZFK7Ns3xGJANMcLDQxcOXxBSQ0KcqMYujeUDgWRxmJ3ZUQMIH-ucSM3kTE9c7YtpEVqp6uvbXAvCee3OQNTpUo8VJ-e3JQrr6YbfziJb7fp1SafvHrYbsVROQKvinitJYBEGqOT49T0ubElXIj9D8OWC7WNccPNnnKI7DqjNvXc9zSXLmrUmMOhiqQ4JIHXOe3G4QPrPM9nsm-67EjB45yxJ9R_i2Yx3JHpV7xMtx3nGjx3bCanzNgKp2bY1HqGQaSotIv7oZ10LQbbdGnulT8MX1DWP1jEmJc5PR8hDSCEmOU8mToM7Rt86f8ELRaEkXerae3zV51l-FVMTbf1quhllvpx9dwys1RAkuYDUOlQ-gmqnobQ2-JwKt6fAK2NTCoSH2aJw8OSslphoJOV8LxpiqvG1GylJ3KFjw4mqO-nVnlq0Hrm-aRN1yMZhkJHyRlMb2ASTiPtVhuJQFw4mxWu2wgsrEOOkqfo-mp202LX6pJBH231L904nKMBWXocOyIhwSNwGniPPTBvL8cZjFrnU79kJg0hsriJVhXUNaGg9xaTnMNuscCmVIMp0wtVvQHp_VC4faqrBKls5RN9HQrM3D92xvHp1PDafEjEvCtXfoAS3RUnl_9Rb-AVRtkcxUnr58ZMnwqKSk0bq_SpuwvvcmhXyHzeUJZLfhLtCe-JbDVyXl9O4V6RhfD1hErLABeZMqaXhZALr_A41Zbdw10hL9ngw8h_k3qmHlFbUIB1o08ABjQfVC7XkfNsJIScG2q19rRzPYwgafmCSAvx2QkKvSHS-wUzAKSXEb63zg-qjJYA4HBaCj-clFjwcDn7cYk1Po1MGc0KjHXz7dW3cjRWQZesi4aiVOhoiqRXUFhiIbVhyNDxz4Vpf4Jlbrocztdrn9SDLpSB5dEFkxAR3y2WcscvUFX81nr-8aJ0M8eLBYvhiTR5KNqbCKjgLc0XSeNuSXXccxG2t260faPr1HhQRVsjKCp72dvHlFpb31Szrt5uM4PJGNvwsT7hB7I4l3LCA4inxZkVTPEGmbd8YWnkEFJtYuEM3RmxhgT2yBhHfIY6n3IV6KBhYwZKZzGymIr1gTdFSUBBzCbrW2Yq8zs1UrbSNO2LqqDrw5NURpUK_Gx6da7ZZwgyzYWxcZoX5PoZXg6Nq7dGzRBvWSTzIh7sUbnlBlJpvreZyuW3WZ4qTsYUOP2vII79AhrVNpW9tIg2mQiZjzEsJ3mnJ00WplnoHWvM9y16iCPOuYPk9nljZUYisRWoSjwythjlFMHQpFjwo-5VD8w9ZVKaVs39bbcMlXtH6yN7pPOMCAS7luQ0TuQJJJ28tid7aTjSdUMsMV-xmzOvWpFa9PSACQiBNuo3baU3qQLyGc4lNLJt8HAFJdjJMsh4D83dRUuSepV5akm9Wgo-WmYDsvun21-6zTnGEXeKYjt5gXpRTy3GueocSca8goZ5iop3c7-VBkG-hCAgb1FbNfLOjjINlBh7NNKviUC8GrFKgDvSvCSE6Y_C3OpDAMUEnc5d8IiJtwOqJ5ouMPUb0lug7U2HZdoTCXeyv_ta4s8jWK4S-cxQcWoMjvuE3Js-AKKLDWuAXTOy9MwLtgal6gKQBYsJJHI41XPIKCWXJKjM557cBQRyRSwU3uiXwlvhX_kilOaUvcnM_83ID6F8p1z4DpcsG5rAdkngeUyVNy1D9uEcjqUVqQ9Te6en2_HzAYTynd37hxoO9r-ubrjDJExYQg_8Bjxdm-JbBSQqWfyMZX1lO87lkWSaJ85Cq15F4DHLlOF45VsupYcfmODt9_h8i4r8Jo1AQ7UUzoBPNUsZWB-5gS1XpZ0V5vRpfm25wYPkNMNZTCnEeBfXaICsdICbctAvik9swM9J5Lg5HgC1Bdp_KwpOH26QsUVG0mCQoQI4v1aVrtxExxejpSUznjrh8b0ouCLBaZpbGWkLXztFE_yriPgl3x7hlDo9FqPsjrIC1nophXha-CjUSWpWBpN3Mo7uPm_kJUKAbk9j5CFXXTBCk3eeHWQsMrdOHq3mJD7VDUIMW_RZOFbeYemL5tvPx6oVIi_G2flBjlvMP4k4yHN-_6D6eaCrOuC9_Od5NpIUhY3JMDcwXisF_kRpjZp_qwNres6M3KYQOltZskBOQdfmAvBrHwA_I46r5hXJlSKNAxlxp_Zf2lzBJ8cZUnVjYzoxGNPphRUzmZCbiRijAV2IaIyn717aqDVfq8sobu9MI9Kwgcqn5ht4n_KkDScxKzRDCS7dI8TINIIuQ4bTk4mWsfUxGT7yU3exF7GEmK9_ikysRFg6YSoPwqzvW168cnUV0Wq3QUItpRpwV1dx9oUVKJ2_Tf-1Q-kM_-_VcR6Q6iLiP0kvd3SblTD24Zu8cjpxhAN-NKAraTSleBBJ-PBVsC8qaPh9ZjvcNIS2W4pmlu_SmSbQJGCG73e7B3o-Kxr2_JvZz4bleiiquM4KuMwg3WrDbvG3h1xp5lD6BmAoxnHLTnYGTRxWYhLSzbJo3XjjGQztBIUMDBToumhSmTfF1tHMa-Ld7_iOOM_fN1DYH8I0XYli3UV9EiBwrRj7E2-laaD9pE_BGhLTvRDFkb4vlYdXpsnxWWqAJbIJX04-OOV-_VwIwuCNga0NZqCZfZXLP3V5t02uCX5-vG2WoUXVg0dKSwIO9sxEOPU3lDzdgCcPlqeGTFWD5ql_q4vQNd5Zsi9QGD6_xTgG9CJMMHbH76vuQP2NlGrF5RxTlCfuSeJRzjzUgPYc9Gw3O3qbYNBfLD84gnzoddZKwfVG6tkzEF1nKAh_VJifEbPEGfzK_CfqgaO9yBNJqyUuobQBbXKjCENLvuxtBuDSLIxdIysgxlK4dfc7lEmHY3xPXS_wcRaP4vrSRqJFC4aEP1_H-_D0l3_1xZjWpNIsLb5briHe4OMH4LpCIcaxggbM7iWfl7liGPiTF0NVqMpocaFeVahdv9d2pdu4D2bflDTAGeESDmlHKSAYBkaQY2E2JeuRk1sWDKF7nWAeFWA5Uz0ez2wDkLWHFeTVutnfWsi8P-nZxijFIpKrc19bMhJWJUPryQSRXACFrGUwt1gb4i7-ITaGBaDRRLXPD3_CAYaaFZAJY3UFmIVoN7S06DJh2fldBdFApv3rrrdllKWJeQG_lNHTRQzOlVmKkmdB10ol2p_Dqdgc66Kk5zIvTbxUIr52KR0JhyMS59sXaC9yb2YRp-QI4dtg5hCwhCEQOXAuq5cGNS9PFfxInfgQs9pHZKCRSRaJykJp22OXInaq0qmhvdylf_TgFzjkLRkT-AE1HQgDR1k4E=",
      "summary": []
     },
     {
-     "id": "msg_06fe2c4250b730ad016b306750365087d29738da81582a8d71",
+     "id": "msg_07044bd47eddac78016b31c345e8b087d2819bbe19434d4c38",
      "type": "message",
      "status": "completed",
      "content": [
@@ -86,7 +86,7 @@
        "type": "output_text",
        "annotations": [],
        "logprobs": [],
-       "text": "{\n  \"title_zh\": \"血脂部分中介發炎性腸道疾病與新發代謝疾病之間的關聯\",\n  \"abstract_zh\": \"目的：發炎性腸道疾病與血脂異常相關，但其與新發代謝疾病的因果關係仍不清楚。我們旨在探討發炎性腸道疾病、血脂指標與代謝疾病之間的關聯。\\n方法：我們分析了281,064名UK Biobank參與者（2376名患有發炎性腸道疾病；278,688名為對照者）。我們評估橫斷面的血脂差異，並使用Cox迴歸分析新發高血壓、第2型糖尿病、代謝功能障礙相關脂肪性肝病、冠心病及中風。透過孟德爾隨機化與中介分析評估因果關係，並量化血脂的中介作用。\\n結果：相較於對照組，克隆氏症與潰瘍性結腸炎患者呈現不同的血脂濃度，其中克隆氏症的差異更為明顯（p < 0.001）。中位追蹤8.18年期間，克隆氏症患者發生第2型糖尿病的風險增加（HR = 1.638，p = 0.013），而潰瘍性結腸炎則與高血壓（HR = 1.293，p = 0.002）及第2型糖尿病（HR = 1.551，p = 0.007）相關。孟德爾隨機化分析指出，克隆氏症是第2型糖尿病的因果因素（OR = 1.068，p = 0.035）。中介分析顯示，高密度脂蛋白膽固醇降低中介了此糖尿病風險增幅的16%。\\n結論：發炎性腸道疾病，尤其是克隆氏症，與血脂異常及代謝疾病相關。較低的高密度脂蛋白膽固醇部分中介其與第2型糖尿病因果連結的證據，凸顯血脂監測對克隆氏症早期預防的重要性。\",\n  \"evidence_level\": \"前瞻性世代\",\n  \"score\": 5,\n  \"score_reason\": \"大型UK Biobank追蹤資料結合孟德爾隨機化與中介分析，值得關注IBD共病者閱讀；但摘要缺乏絕對事件率與信賴區間，且不能據此推論調升HDL可預防糖尿病，對外科處置的直接影響有限。\",\n  \"relevance\": \"中度相關\",\n  \"relevance_why\": \"與IBD病人的長期代謝共病照護相關，但未評估手術決策、圍手術期風險或外科結局。\",\n  \"novelty\": \"仍屬早期\",\n  \"one_liner\": \"281,064人比較IBD與非IBD者，克隆氏症新發糖尿病HR為1.638。\",\n  \"action\": \"目前不需改變做法；克隆氏症患者維持常規代謝風險評估，勿據此以升高HDL為治療目標。\",\n  \"pico\": {\n    \"P\": \"UK Biobank共281,064人，其中2376人患有IBD，278,688人為對照；中位追蹤8.18年。\",\n    \"I\": \"IBD、克隆氏症或潰瘍性結腸炎之疾病暴露，以及血脂指標；另以孟德爾隨機化與中介分析探討因果及中介關係。\",\n    \"C\": \"非IBD對照者；孟德爾隨機化分析的具體資料來源與比較設定未交代。\",\n    \"O\": \"評估血脂差異與新發高血壓、第2型糖尿病、代謝功能障礙相關脂肪性肝病、冠心病及中風，並估計血脂中介比例；摘要未區分主要與次要結局。\"\n  },\n  \"effect_data\": [],\n  \"key_numbers\": [\n    \"281,064人：IBD 2376人、對照278,688人\",\n    \"追蹤中位8.18年；克隆氏症糖尿病HR 1.638\",\n    \"潰瘍性結腸炎：高血壓HR 1.293、糖尿病HR 1.551\"\n  ],\n  \"cautions\": [\n    \"僅報HR、OR與p值，無絕對事件率及信賴區間，無法估計絕對效益。\",\n    \"觀察性與孟德爾隨機化結果仍受混雜及工具變項假設限制，非介入因果確證。\",\n    \"HDL中介16%不代表升高HDL能預防糖尿病，亦未證明監測策略有效。\"\n  ],\n  \"unassessable\": [\n    \"世代分析的完整納入排除條件、基線疾病排除方式與結局判定方法\",\n    \"IBD疾病活動度、類固醇及其他藥物使用、肥胖等混雜因子的調整情形\",\n    \"各疾病亞組人數、各結局事件數、絕對發生率及效應量信賴區間\",\n    \"脂肪性肝病、冠心病及中風的分析結果；摘要未報告，不能視為陰性\",\n    \"失訪率、缺失資料比例及處理方法\",\n    \"孟德爾隨機化工具變項強度、多效性、樣本重疊及敏感度分析\",\n    \"中介分析的時間順序、模型假設與16%估計值的不確定性\",\n    \"多重比較處理、預先指定分析及研究註冊情形\",\n    \"研究族群的族裔組成及對台灣IBD患者的可推廣性\",\n    \"資金來源與利益衝突\"\n  ],\n  \"context_verdict\": \"延伸前作\",\n  \"context\": \"相較於前述「發炎性腸道疾病之心血管風險：聚焦於血脂與內臟脂肪組織」綜述，本研究補上大型世代追蹤、孟德爾隨機化及HDL中介分析，將討論延伸至新發糖尿病。這些結果尚未證明改變HDL或加強血脂監測可改善臨床結局；另外兩篇癌症風險研究並非本篇直接對照。\"\n}"
+       "text": "{\n  \"title_zh\": \"CDR2L 促進大腸直腸腫瘤生長，伴隨 CD8+ T 細胞浸潤減少與 HMGB1–NF-κB 訊息傳遞改變\",\n  \"abstract_zh\": \"背景：CD8+ T 細胞浸潤不足可能削弱大腸直腸癌（CRC）的抗腫瘤免疫。我們探討小腦退化相關蛋白 2 樣蛋白（CDR2L）在 CRC 進展及 CD8+ T 細胞募集中的作用。\\n方法：研究使用公開資料集、單細胞資料集、臨床檢體，以及改變 CDR2L 表現的人類與小鼠 CRC 模型。透過分子與功能性試驗，評估高移動性族蛋白 B1（HMGB1）、NF-κB 活化、趨化激素生成及 CD8+ T 細胞遷移。利用 HMGB1 敲低、CCL4 中和、CD8+ T 細胞耗竭，以及 MC38 模型的抗 PD-1 治療（每組 n＝6），檢驗其功能性貢獻。統計分析包括 Cox 迴歸、t 檢定與變異數分析。\\n結果：CDR2L 在 CRC 中表現上調，且與患者不良預後相關。CDR2L 促進 CRC 生長，並與腫瘤內 CD8+ T 細胞浸潤呈負相關。CDR2L 負向調控 NF-κB 活化及 CCL4、CXCL10 的生成，並伴隨 CD8+ T 細胞遷移的相應反向變化。研究鑑定出 HMGB1 為與 CDR2L 相關聯的蛋白質，且 CDR2L 缺失後，HMGB1 蛋白量增加。在 HCT116 細胞中，去除 CDR2L 使估計的 HMGB1 半衰期由約 4.6 小時延長至 14.1 小時；共同表現 CDR2L 則使 HMGB1 免疫沉澱物中的泛素化相關訊號增加。HMGB1 敲低減弱了 CDR2L 缺失所引起的 NF-κB 活化增強、CCL4 分泌增加及人類 CD8+ T 細胞遷移增加；CXCL10 分泌則僅部分下降，且未達統計顯著。體外實驗中，CCL4 中和可部分減弱 CD8+ T 細胞遷移增加的現象。體內實驗中，CD8+ T 細胞耗竭部分逆轉了腫瘤控制表型；HMGB1 敲低則部分逆轉腫瘤生長抑制，並顯著減少與 CDR2L 缺失相關的腫瘤內 CD8+ 細胞數。CDR2L 缺失的 MC38 腫瘤在 PD-1 阻斷治療期間呈現較佳的腫瘤控制。\\n結論：CDR2L 促進 CRC 生長，並與腫瘤內 CD8+ T 細胞浸潤減少及 HMGB1–NF-κB 訊息傳遞改變相關。CDR2L 缺失後的腫瘤抑制作用部分依賴 CD8+ T 細胞。CDR2L 缺失的 MC38 腫瘤在 PD-1 阻斷治療期間呈現較佳的腫瘤控制。\",\n  \"evidence_level\": \"其他\",\n  \"score\": 3,\n  \"score_reason\": \"多種功能干預支持機轉，但主要證據來自細胞與小鼠，且摘要未報腫瘤控制效應量與信賴區間。對日常手術或用藥決策幫助有限，有 CRC 免疫轉譯研究需求者較值得讀全文。\",\n  \"relevance\": \"低度相關\",\n  \"relevance_why\": \"主軸為 CRC 免疫微環境的臨床前機轉，尚未提供可直接指導外科或免疫治療選擇的人體介入證據。\",\n  \"novelty\": \"仍屬早期\",\n  \"one_liner\": \"在CRC細胞與小鼠（PD-1試驗每組6隻）中，比較CDR2L缺失與對照，腫瘤控制改善，幅度未報。\",\n  \"action\": \"目前不需改變做法；勿依CDR2L表現替CRC病人選擇PD-1治療，尚無人體療效驗證。\",\n  \"pico\": {\n    \"P\": \"公開及單細胞資料集、CRC 臨床檢體、人類 CRC 細胞與小鼠模型；人體樣本數未報，MC38 抗 PD-1 實驗每組6隻。\",\n    \"I\": \"改變或去除 CDR2L 表現，搭配 HMGB1 敲低、CCL4 中和、CD8+ T 細胞耗竭及抗 PD-1 治療。\",\n    \"C\": \"相應對照組；各實驗對照設定與組數未詳述。\",\n    \"O\": \"摘要未指定主要與次要結果；評估腫瘤生長、患者預後關聯、CD8+ T 細胞浸潤與遷移、HMGB1 穩定性、NF-κB 活化、趨化激素生成及 PD-1 阻斷期間的腫瘤控制。\"\n  },\n  \"effect_data\": [],\n  \"key_numbers\": [\n    \"HCT116細胞HMGB1半衰期：約4.6→14.1小時\",\n    \"MC38抗PD-1實驗每組6隻；腫瘤控制幅度未報\",\n    \"HMGB1敲低後CXCL10僅部分下降，未達顯著；p值未報\"\n  ],\n  \"cautions\": [\n    \"細胞半衰期與小鼠腫瘤控制，不能直接推論人體療效。\",\n    \"抗PD-1實驗每組僅6隻，未報效應量及信賴區間。\",\n    \"人體預後僅為相關性，不能據此認定CDR2L具治療預測力。\"\n  ],\n  \"unassessable\": [\n    \"動物實驗隨機分組、分派隱蔽及盲法\",\n    \"樣本數估算、生物重複次數及各實驗完整組數\",\n    \"動物或檢體排除、缺失資料及是否納入全部分組個體分析\",\n    \"臨床檢體數、患者特徵、治療背景及追蹤完整性\",\n    \"Cox模型調整變項、HR、信賴區間及具體預後終點\",\n    \"各結果確切p值、多重比較校正及完整效應量\",\n    \"試驗或研究預先註冊、利益衝突及資金來源\",\n    \"CDR2L檢測界值、人體治療安全性及臨床可行性\"\n  ],\n  \"context_verdict\": \"延伸前作\",\n  \"context\": \"前作探討2-MBTL透過ENO1與花生四烯酸代謝影響CRC抗腫瘤免疫及PD-1治療增效；本篇則從CDR2L–HMGB1–NF-κB與趨化激素路徑，補充另一種調控CD8+ T細胞及PD-1治療反應的臨床前機轉。兩篇介入與分子路徑不同，不能視為彼此驗證，也都不足以改變臨床治療選擇。\"\n}"
       }
      ],
      "phase": "final_answer",
@@ -383,20 +383,377 @@
    "top_p": 0.98,
    "truncation": "disabled",
    "usage": {
-    "input_tokens": 3203,
+    "input_tokens": 3159,
     "input_tokens_details": {
-     "cache_write_tokens": 3200,
+     "cache_write_tokens": 3156,
      "cache_write_tokens_details": {
       "ttl_12h_tokens": 0,
-      "ttl_30m_tokens": 3200
+      "ttl_30m_tokens": 3156
      },
      "cached_tokens": 0
     },
-    "output_tokens": 1876,
+    "output_tokens": 2156,
     "output_tokens_details": {
-     "reasoning_tokens": 278
+     "reasoning_tokens": 276
     },
-    "total_tokens": 5079
+    "total_tokens": 5315
+   },
+   "user": null,
+   "metadata": {}
+  },
+  "43243345": {
+   "id": "resp_0d524b9d33cb97b3016b31c342b38487d2950ff54466ee30c5",
+   "object": "response",
+   "created_at": 1798423362,
+   "status": "completed",
+   "access_programs": {
+    "cyber": "standard"
+   },
+   "background": false,
+   "billing": {
+    "payer": "developer"
+   },
+   "completed_at": 1798423379,
+   "error": null,
+   "frequency_penalty": 0.0,
+   "image": {
+    "context_compression": "disabled"
+   },
+   "incomplete_details": null,
+   "input_transformations": [],
+   "instructions": null,
+   "max_output_tokens": 12000,
+   "max_tool_calls": null,
+   "model": "gpt-6.1-sol",
+   "moderation": null,
+   "output": [
+    {
+     "id": "rs_0d524b9d33cb97b3016b31c343983887d2bbeb81bf3b16e428",
+     "type": "reasoning",
+     "content": [],
+     "encrypted_content": "gAAAAABrMcNTlqEHtgPKQz3UTmZBOARueQkii3qcIGfBYvtEGoe-BPuJ1jU0HTTc0vaMMEB2trfWnqZZUOwj0ghp8VXjvHSt2fnIEaPAnBK0VbqpEVuGpUAu80ARjkuuQ4zINy_YXoq_XiAlAuet8ZDR29-T3iAC8Xi8ZYDK7KNF22Oqv6FvCi0oVkAvArNiF5LXauTslq2HneKJmCtPL4sOPpag2QUZfdayJGaeWJfl3kxqf0yIGATrxdMku4nHb3q6dYR9n-ZM3vCKbA4IlUyCSha01wnpgsGfXOME4Zcrs5gtNItrNUClJbsJWa5qsC7mmvcj4BHaGgK6eja3mApy3pvq2d7pPeggTRI6hjVmFha_AnLcZfw6XAexGOLAMJDJN9LYQQLMeuabJJhqaK6uUIOYD5KIol2YkJaqo68dA8UnDymQeFTvzGO8HPCdXKRB8RllcCRQayv0w_2_B6Nr-eJGPBb5_VNn1GmZiZtzSte0NXOkKVYMkpvzLv7dt99GUC6pS70uaU-b3VBvzaliDQJ4qJpWQ8_KM49ZhICraOMdsShbO4ywmSM7EYMrLkiefkHB3qtbbUxOFbX4PyhrMmPFtVvChP1oaWe2_HRCcTiqVXAzJvmyIMY2ZH93RDLJ8frvnUONcF1TeEmXLaqxixYdLABRlMn0SKdoZiM6G0Hw78jQEXEjI8RiAPY0LzAGPQJ_0BbwrcFa6nRpy9FMxL5stMHPFjz4_aZsVMIGHnkCjbTmBHGRDJrCV7EOah05MtGBkEhNZzge-9n4Gr93KIaZuS5NDA8RbmcrW78vYsJeK3WjbD7_n_TutAGWaX9oUaulkoeGRX3ii8E_1VnYXdX0MqkclCY5lp4Xm2fgsnUSI8JEcydYs-pM8KHrFyCrph44YFd4iTTcZ2pgV08a8kddbA0qeaT5b_J7BFfZuyE3boJ7GhnO4oPmOsUK2LX8DRq3Puh_K0i6KMiEkOkJzSBc84YFm6yf262c7VVT4aRDqMkEQ-vr4MMrpxBsQmUIl4cyGP9wB0rvYI8ohT68HOzHXGo2AtObiy2QxksduEpKcMXfrRLVJoWEtHWreFG2KicyLbjBn5OftErz-yvoAbiAvzmdorBoWmvB5EUPhooD0r5xb5MGl-JsCr8MAZ_2Oh2JQJZJxR1X56FfNY8CHEDEIfV__HzaS3m0-f7p7couJFg0HenfWzmTgf8eXmOd8AhYTIgI1mDlxi-iO6o5K-CayZ1stFzfUNP7kd9kWCk-G4MLqXajuARpV2n8FdC5_-omp4QE7lIB23uHotHw_B_fzF3X3l3OdecXBtyc7U-mFCcJ7uCVt_Fs1C68arZ1MqkhaKQsoEqQvEIKuSB8p7jg7FPI1IFshn-n-tDVydOzlbQAZZC-HOjb0ByDbJt53pKFJ8ZsRDYltoAQ2Rx021QXnYWTv622e12NCEHK_nZgvNDXUyiFujSh0qomlmwgeoOeSeWUIIPTi3wWDjH_g2CHZ4xHylfbWr0OoaTMcX_NLUWW3rKwr1vZBWtNUpmECLEHlNsm1XBXlkiytBi9ccM36rFPr1gMu-rJqUKsM5LAKmAwxGcUTL0irSg1GY7e7hHbg8P4Fd5c7GZ7HsSgxNX6vjkasrNPD7KympQqS-7U-qt9mnxJt2qojCkuPX3Ku-8MT2DkJ_vC9NxrIJYgYciyf4SkXzo7i2TNceAs-nHsjvoezRWo_6K8Zo2LTj8DOdYBdbFbgw2hDH5kUILZHMJxair3-7jBdPfomm4uxWC5QJxxl9_-N9TMuGqhltdB0CJmSlJgbwIXILDtwGF2LH7hcnJYvF5MvUPJ5r43rd-AqusjUzHlrgOLFdxuamZI_5Uavr9tqz84ZnPxaG81DC6Y7JwLjI7aruNGZPLBZS_8PbJfr8F05Wn6ZY92lx6rD9qGUjayqwA3OqK6v6Xf-RfEVFa5VCUj0l9DboMqQuYQtpqWsFs1lI7K3TIVx53mNkA3TbzZjQRnijUYmmI98uwX3sFTpwFtI2b6RRPbel8csXo19YS_IwQiW590-MqotjlgOpzezrWD7sv52CEQXjYG6kzPkZXrbeoCu5OOaBO6JnmyhuE9MdAMvHz1BBPqUXEiuLzGHEPIz3r79xwTGZMS6m3vcYoze4bcc7Qk7blzy11JWfZKqVLZ6KhqiU14ucZrjtVo4bs4e8Lzw3kVnjQbfAPRtZuAlSfv3LbnJn-OJyuTa3eUS0AnEY8C3qRidObn4le0zQUqE-SE_129rQCSmFZaDJEzm23U1ZBOp7CoBTKt639H60j0zhn0exVm1Flq2G9WY6b40-Lw1zUn9XNsolP3J8nuqkH_K9tRwhrV-07Wg3D-HUmIqdtNWubFdfkf03OQ7Rt-VjfuMD19bFH0VE8l9ui3F319ew8Madj9-U5W6-62DOcE-JTxEKpwecvN0ziFnrA4Tf20nKm4IHvIDitYf1EexgIHA_tWKgGsVt9LfJeVBYwWih2STg3HQDwNsRIn9WihStsN2pTtrGiSXlremNtUnFdfPR5wvV00b8I03qaBFTgiHSFPzpeSGE-W2esFcSsqs8UPngflCDtVhjJYixlFG6CPp1Uz5VUBN--keX7Eb0osd05440diCnXNXTvAZrSr6Ef-cU1eIL3tCGhc4oFr_o6RHoBw7XCSetHEHCgBlaDdg5TaKHAhfEbOGvhZNsvcp2KJgQYtn0wSCLOIJlKxS5hl0hd1c7ScB2nq97PsiHnUxtLNwVRv3ndIRy7ZfHK7oRRHWy9agTqvSYwsxJNqIIR4bBOecSFPgcRgVNUGlGR_tmn9JFl-BK6DpY61SwLUyFEOLkHdFK9Ux2eWIVRC5Me1KbUovaa7ylyZVpEOSfj-NreVB7GtJDpRD7q2vxZwACAWcwzS-tsZ7rJU2BfLyJkC-SzJiKGmrg3Q2bpId_l7AWMB04cz2ei4nplCnqxjOQHw3XB3lnzHL4vg8UVMkChSr54NgpYLikr3txZYY-Kk-6hHJVC8l-TgTSdPQrfSiUDcN4pSBS21n998PAVmnZsfCkCB-zAFtH2Xk2bbolFhUzJwFnXg8aIid13Ud1m-E1TuuYX0mW6vdiK_TDl_iU1_OR-B0scAgVpS4CQIB-mpTIepS6XU6NV_gze4-oWf6CHUx90548uPjH5WVK_wpYRBinU8tHgkpcnJZuec0Fpb62fLGoNgGhfoWnc3DBb5coXzaoq0ZD7v-faZ_sx_58Wr7Ez_0yL6dVuG7HZhaCm3inHDnpgVZhGNSMz3XNE2CL5wCt_U_vQl4hD5p8xamQBMhkMuh6ql9wiFRUAHjGxNi2ttq7Lz5fgwK3S2CoufeAMG2XyR7oObRHAh7jb5yBG-4ElgKCtpEWwC6Vbr5ftxmVbOJOVjT9sps2pjzr9oqVlB8qJoWl91JfDK6lOYxgrchPcR7RsUmzUx8hs4gtWJ8r3WIZYxPzYSXi3sOV6Tp3DyChnfpVyM_LEdHld8Ef9w4YEcNfwl2c98b30FC61Axr7MIDIw0ICpQ0aS-AXQjE9JEpUR7tW-Nkh1wMZTOX1Vhay9D7_J9Q10WtqE3ArNb9rZo_t4Fms25QKp-i7judee492loNrc3MhhPsamrPwQBCbm9sbXyQTxDQP5tp4EvPM1wV-SwBdUidH5NTU1TOVyME6Bw5SqU4DQQRY6VvO4CKofJxx1ktO2EV0tIr0VyCrE_djUV4tiZ0B-gHIkB4ZTdIwntM1iu5IJlxLjJAXx1rjGvQ6br4nQLssH-SdYq2U1pFpbJN0-UD81-zqyRxCAQMgM1MPR0f86x8bP4qDpqM0G5uxyRaiizwH08QNYFRvfAKjErYNiHFacE1pJlIJek-sTbQ-5Rc9iRBuWnurtOAizv7L-eAPQL2PxSUG76sn-_sVa50Nq91bnQa5KIkJcdJRbhkcOWBBGjDGANBuDELHmFuVBNQ0XEKHKK5vTGojRuGPvps25RJtdQ1ic0Sc33QkCVre4KUJDVExcqU8QS0WKYFc7dl-n4dH0IADmPvPeHuB2jig9DJRdpcHXICCdk6xlN7XcvOBZ586lj2IJoHguPGnjzN9acAX3LqV5Olu_SMtdkbCW3635m1HH2KqNHiVw72ZfY9WdiN4vtb_8T_RnyXKFcO2K5Fxlq_9B0MmJIkzDta8DlEzu8NAF5kc6-DWRFMmqE0EX_FCaLdNpqgwTou52RjiEj7GUz6Jeq8ZIcRJe9VFqlajJa7eNaala7zO3euUy5RVINKKLoPD46Hp-tBTeK3aX3bYk0kqw4gkGNSxltPsqB8diyfz76iLZGpjCzusdsIAIfb9TNWjnZTBb10ge5ywaj3Uxg99uYxC2risZ09QShGEuRnB9Rzg5AQZHm3IBAZshGR2EHyoOr2uHSNGt_SVi1h_UeQRc0OOkoFWAPpSc35T6XnMKMIn_VXx8wJ3UgoNMXlaHx0mmCl_i7oV5XO0DN_6JIniWas7vzpxuzpFGZCnchoEK-iZcsZ-xxPJ3VysAbXp3sgBxKjwp37Ma7zSM6hxmL7_Z1Lf2OMprLA9wTxPxW_Ojfl21r3I3dD-wcjEv-GSslTiaSxfDS567MEnRux1LAJZEiLpFnhQc6fCLC8LuPtgr0oa78MtjsNr_lAYSGw==",
+     "summary": []
+    },
+    {
+     "id": "msg_0d524b9d33cb97b3016b31c347809087d29227321d9ed83fb7",
+     "type": "message",
+     "status": "completed",
+     "content": [
+      {
+       "type": "output_text",
+       "annotations": [],
+       "logprobs": [],
+       "text": "{\n  \"title_zh\": \"用於發炎性腸道疾病影像的級聯活化螢光探針\",\n  \"abstract_zh\": \"發炎性腸道疾病（IBD）是一種主要以慢性腸道發炎為特徵的自體免疫疾病，嚴重影響病人的生活品質，並增加併發症風險。相較於傳統影像，螢光（FL）影像可在分子層次揭示發炎的發生與發展過程，並提供有關 IBD 的重要資訊。級聯活化分子探針透過多種生物標記的串聯反應啟動訊號，適合用於複雜生物系統的精準影像。據我們所知，用於 IBD 影像的級聯活化螢光探針鮮少見諸報告。在此，我們開發了一種以鹼性磷酸酶（ALP）與黏度為基礎的級聯活化螢光探針（P-Cy-RGD），用於 IBD 的精準影像。不含 RGD 基團的 P-Cy 為對照探針。在體外，P-Cy-RGD 或 P-Cy 經 ALP 活化、恢復分子內電荷轉移（ICT）效應後，螢光強度分別顯著增加 4.8 倍或 4.3 倍；之後經黏度活化、抑制扭轉分子內電荷轉移（TICT）效應後，螢光強度再分別增強 2.2 倍或 2.3 倍。此外，藉由 RGD 標靶基團的協助，P-Cy-RGD 在活細胞及活體中的影像靈敏度優於 P-Cy。在脂多醣（LPS）刺激的發炎細胞模型中，P-Cy-RGD 或 P-Cy 的平均螢光強度分別增加 5.8 倍或 3.9 倍。在葡聚糖硫酸鈉（DSS）誘導的 IBD 小鼠模型中，P-Cy-RGD 或 P-Cy 的平均螢光強度分別增強 4.1 倍或 3.0 倍。因此，P-Cy-RGD 可靈敏地監測活細胞及活體中的發炎變化。我們預期，級聯活化策略將成為臨床精準疾病診斷的潛力工具。\",\n  \"evidence_level\": \"其他\",\n  \"score\": 3,\n  \"score_reason\": \"有體外、細胞及小鼠模型的概念驗證與對照探針，但摘要未提供樣本數或估計精確度，也無人體診斷效能資料。對台灣大腸直腸外科即時決策的實用性低，較值得從事分子影像轉譯研究者閱讀全文。\",\n  \"relevance\": \"低度相關\",\n  \"relevance_why\": \"雖以 IBD 為應用目標，但屬探針開發與前臨床模型研究，未評估病人的診斷或手術決策。\",\n  \"novelty\": \"仍屬早期\",\n  \"one_liner\": \"在發炎細胞與IBD小鼠（數量未報）中，比較兩探針，小鼠螢光增強4.1倍對3.0倍。\",\n  \"action\": \"目前不需改變做法；對疑似或確診IBD病人，尚無人體證據支持以此探針取代既有評估。\",\n  \"pico\": {\n    \"P\": \"體外試驗、LPS刺激的發炎細胞模型，以及DSS誘導的IBD小鼠模型；細胞與動物數量未報告。\",\n    \"I\": \"具RGD標靶基團、由ALP與黏度級聯活化的螢光探針P-Cy-RGD。\",\n    \"C\": \"不含RGD基團的對照探針P-Cy。\",\n    \"O\": \"摘要未區分主要與次要結果；評估ALP及黏度活化後的螢光強度變化，以及細胞與小鼠模型中的螢光影像表現。\"\n  },\n  \"effect_data\": [],\n  \"key_numbers\": [\n    \"ALP活化：P-Cy-RGD增強4.8倍，P-Cy為4.3倍\",\n    \"發炎細胞：P-Cy-RGD增強5.8倍，P-Cy為3.9倍\",\n    \"IBD小鼠：P-Cy-RGD增強4.1倍，P-Cy為3.0倍\"\n  ],\n  \"cautions\": [\n    \"螢光強度屬替代指標，不能等同人體診斷準確度或臨床效益。\",\n    \"僅有細胞與DSS小鼠模型，推論臨床精準診斷仍過早。\",\n    \"僅報增強倍數，未報原始強度、樣本數、信賴區間或p值。\"\n  ],\n  \"unassessable\": [\n    \"細胞實驗的獨立重複次數、動物樣本數與樣本數估算\",\n    \"動物分組隨機化、分派隱蔽與影像判讀盲法\",\n    \"動物排除、死亡及缺失資料的處理方式\",\n    \"研究預先註冊與預設分析計畫\",\n    \"螢光增強倍數的參照基準、變異程度及組間統計檢定\",\n    \"對非IBD發炎或其他腸道病變的辨識特異性\",\n    \"人體診斷敏感度、特異度及與既有檢查的比較\",\n    \"探針毒性、藥物動力學與人體安全性\",\n    \"利益衝突、資金來源與成本分析\"\n  ],\n  \"context_verdict\": \"無相關前作\",\n  \"context\": \"無相關前作\"\n}"
+      }
+     ],
+     "phase": "final_answer",
+     "role": "assistant"
+    }
+   ],
+   "parallel_tool_calls": true,
+   "presence_penalty": 0.0,
+   "previous_response_id": null,
+   "prompt_cache_key": null,
+   "prompt_cache_retention": "24h",
+   "reasoning": {
+    "context": "all_turns",
+    "effort": "medium",
+    "mode": "standard",
+    "summary": null
+   },
+   "safety_identifier": null,
+   "service_tier": "default",
+   "store": false,
+   "temperature": 1.0,
+   "text": {
+    "format": {
+     "type": "json_schema",
+     "description": null,
+     "name": "clinical_summary",
+     "schema": {
+      "type": "object",
+      "properties": {
+       "title_zh": {
+        "type": "string",
+        "minLength": 1
+       },
+       "abstract_zh": {
+        "type": "string",
+        "minLength": 1
+       },
+       "evidence_level": {
+        "type": "string",
+        "enum": [
+         "RCT",
+         "系統性回顧",
+         "統合分析",
+         "前瞻性世代",
+         "回溯性研究",
+         "病例對照",
+         "橫斷面",
+         "診斷性研究",
+         "病例系列",
+         "綜述",
+         "其他"
+        ]
+       },
+       "score": {
+        "type": "integer",
+        "minimum": 0,
+        "maximum": 10
+       },
+       "score_reason": {
+        "type": "string",
+        "minLength": 1
+       },
+       "relevance": {
+        "type": "string",
+        "enum": [
+         "高度相關",
+         "中度相關",
+         "低度相關"
+        ]
+       },
+       "relevance_why": {
+        "type": "string",
+        "minLength": 1
+       },
+       "novelty": {
+        "type": "string",
+        "enum": [
+         "可能改變實務",
+         "再確認已知",
+         "仍屬早期",
+         "結果為陰性"
+        ]
+       },
+       "one_liner": {
+        "type": "string",
+        "minLength": 1
+       },
+       "action": {
+        "type": "string",
+        "minLength": 1
+       },
+       "pico": {
+        "type": "object",
+        "properties": {
+         "P": {
+          "type": "string",
+          "minLength": 1
+         },
+         "I": {
+          "type": "string",
+          "minLength": 1
+         },
+         "C": {
+          "type": "string",
+          "minLength": 1
+         },
+         "O": {
+          "type": "string",
+          "minLength": 1
+         }
+        },
+        "required": [
+         "P",
+         "I",
+         "C",
+         "O"
+        ],
+        "additionalProperties": false
+       },
+       "effect_data": {
+        "type": "array",
+        "maxItems": 3,
+        "items": {
+         "type": "object",
+         "properties": {
+          "outcome": {
+           "type": "string",
+           "minLength": 1
+          },
+          "event_is_bad": {
+           "type": "boolean"
+          },
+          "intervention": {
+           "type": "object",
+           "properties": {
+            "label": {
+             "type": "string",
+             "minLength": 1
+            },
+            "events": {
+             "type": [
+              "number",
+              "null"
+             ]
+            },
+            "total": {
+             "type": [
+              "number",
+              "null"
+             ]
+            },
+            "rate": {
+             "type": [
+              "number",
+              "null"
+             ]
+            }
+           },
+           "required": [
+            "label",
+            "events",
+            "total",
+            "rate"
+           ],
+           "additionalProperties": false
+          },
+          "control": {
+           "type": "object",
+           "properties": {
+            "label": {
+             "type": "string",
+             "minLength": 1
+            },
+            "events": {
+             "type": [
+              "number",
+              "null"
+             ]
+            },
+            "total": {
+             "type": [
+              "number",
+              "null"
+             ]
+            },
+            "rate": {
+             "type": [
+              "number",
+              "null"
+             ]
+            }
+           },
+           "required": [
+            "label",
+            "events",
+            "total",
+            "rate"
+           ],
+           "additionalProperties": false
+          }
+         },
+         "required": [
+          "outcome",
+          "event_is_bad",
+          "intervention",
+          "control"
+         ],
+         "additionalProperties": false
+        }
+       },
+       "key_numbers": {
+        "type": "array",
+        "items": {
+         "type": "string",
+         "minLength": 1
+        }
+       },
+       "cautions": {
+        "type": "array",
+        "items": {
+         "type": "string",
+         "minLength": 1
+        },
+        "minItems": 3,
+        "maxItems": 3
+       },
+       "unassessable": {
+        "type": "array",
+        "items": {
+         "type": "string",
+         "minLength": 1
+        }
+       },
+       "context_verdict": {
+        "type": "string",
+        "enum": [
+         "再確認",
+         "與前作矛盾",
+         "延伸前作",
+         "無相關前作"
+        ]
+       },
+       "context": {
+        "type": "string",
+        "minLength": 1
+       }
+      },
+      "required": [
+       "title_zh",
+       "abstract_zh",
+       "evidence_level",
+       "score",
+       "score_reason",
+       "relevance",
+       "relevance_why",
+       "novelty",
+       "one_liner",
+       "action",
+       "pico",
+       "effect_data",
+       "key_numbers",
+       "cautions",
+       "unassessable",
+       "context_verdict",
+       "context"
+      ],
+      "additionalProperties": false
+     },
+     "strict": true
+    },
+    "verbosity": "medium"
+   },
+   "tool_choice": "auto",
+   "tool_usage": {
+    "image_gen": {
+     "input_tokens": 0,
+     "input_tokens_details": {
+      "image_tokens": 0,
+      "text_tokens": 0
+     },
+     "output_tokens": 0,
+     "output_tokens_details": {
+      "image_tokens": 0,
+      "text_tokens": 0
+     },
+     "total_tokens": 0
+    },
+    "web_search": {
+     "num_requests": 0
+    }
+   },
+   "tools": [],
+   "top_logprobs": 0,
+   "top_p": 0.98,
+   "truncation": "disabled",
+   "usage": {
+    "input_tokens": 2891,
+    "input_tokens_details": {
+     "cache_write_tokens": 2888,
+     "cache_write_tokens_details": {
+      "ttl_12h_tokens": 0,
+      "ttl_30m_tokens": 2888
+     },
+     "cached_tokens": 0
+    },
+    "output_tokens": 1643,
+    "output_tokens_details": {
+     "reasoning_tokens": 175
+    },
+    "total_tokens": 4534
    },
    "user": null,
    "metadata": {}
@@ -406,7 +763,8 @@
   "errored": 0,
   "expired": 0,
   "_seen_ids": [
-   "43242398"
+   "43243571",
+   "43243345"
   ]
  }
 }
