@@ -1,0 +1,374 @@
+{
+ "batch_id": null,
+ "date": "2026-12-29",
+ "submitted_at": "2026-12-29T12:09:33+08:00",
+ "provider": "openai",
+ "model": "gpt-6.1-sol",
+ "papers": [
+  {
+   "pmid": "43243991",
+   "title": "Development and Validation of a Foundation Model-Based System for Neoplasia Detection in Ulcerative Colitis Patients: A Multicenter Study",
+   "journal": "Dig Endosc",
+   "journal_full": "Digestive endoscopy : official journal of the Japan Gastroenterological Endoscopy Society",
+   "issn": "1443-1661",
+   "issn_linking": "0915-5635",
+   "impact_factor": 3.6,
+   "if_year": "2026",
+   "year": "2027",
+   "month": "Jan",
+   "doi": "10.1111/den.70357",
+   "ptype": "Multicenter Study, Validation Study",
+   "ptype_list": [
+    "Multicenter Study",
+    "Validation Study"
+   ],
+   "authors": "Zhang L, Zhang Z, Ye L, Yang H, Sun Y, Tu L",
+   "abstract": "OBJECTIVES: Patients with ulcerative colitis (UC) face an elevated risk of colorectal cancer, yet colonoscopic surveillance for neoplasia remains challenging. We developed and validated a foundation-model-based system for neoplasia detection in UC patients.\nMETHODS: This multi-center retrospective study included data from five IBD centers in China. We developed UC-SCAN (Ulcerative Colitis Screening and Classification by AI Network), comprising a YOLO-based lesion detection model and a neoplasia classification model fine-tuned from a pre-trained endoscopy foundation model. The system was validated in independent internal and external cohorts and benchmarked against 10 endoscopists. The effect of AI assistance was evaluated using McNemar's test.\nRESULTS: The study included 44,988 images from 1669 patients for lesion detection and 8870 images (1472 patients, 3131 lesions) for neoplasia classification. On internal testing, the per-lesion sensitivity, specificity, and accuracy were 91.53% (95% CI 81.65-96.33), 84.79% (80.94-87.97), and 85.65% (82.15-88.56). In the independent external validation cohort, the sensitivity, specificity, and accuracy were 92.73% (82.74-97.14), 71.16% (67.18-74.84), and 73.17% (69.46-76.59). In the head-to-head comparison, UC-SCAN achieved significantly higher sensitivity than 6 of 10 endoscopists (p < 0.05), with differences ranging from -27.27% to +3.64% at the lesion level. With UC-SCAN assistance, the sensitivity, specificity, and accuracy improved in a majority of endoscopists.\nCONCLUSIONS: UC-SCAN exceeded the sensitivity of a majority of endoscopists and improved their diagnostic performance when used as an assistant, supporting its potential as a clinical decision-support tool for neoplasia surveillance in UC.",
+   "watched": [],
+   "related": [
+    {
+     "pmid": "42905971",
+     "date": "2026-10-24",
+     "title_zh": "開發新型即時電腦輔助大腸鏡診斷工具，以辨識大腸直腸腫瘤性病變與癌症並實現個人化病人管理：多中心概念驗證研究計畫",
+     "score": 3,
+     "one_liner": "擬以250張病灶影像驗證五分類CADx，尚無病人人數、比較結果或實測準確度。",
+     "sim": 0.199
+    }
+   ]
+  },
+  {
+   "pmid": "43245185",
+   "title": "Mixed infusion versus sequential administration of levofolinic acid sodium (Na-LV) and 5-Fluorouracil in treating metastatic colorectal cancer: A single-center, retrospective cohort study",
+   "journal": "Medicine (Baltimore)",
+   "journal_full": "Medicine",
+   "issn": "1536-5964",
+   "issn_linking": "0025-7974",
+   "impact_factor": 2.0,
+   "if_year": "2026",
+   "year": "2026",
+   "month": "Dec",
+   "doi": "10.1097/MD.0000000000051606",
+   "ptype": "Comparative Study",
+   "ptype_list": [
+    "Comparative Study"
+   ],
+   "authors": "Feng F, Xu Q, Lin X, Wang W",
+   "abstract": "Levofolinic acid sodium (Na-LV) biochemically modulates 5-fluorouracil (5-FU) to enhance its cytotoxic effects in colorectal cancer (CRC). However, the optimal administration schedule remains controversial. This study aimed to compare the efficacy and safety of Na-LV and 5-FU mixed infusion versus sequential administration in patients with metastatic colorectal cancer (mCRC). In this single-center, retrospective cohort study, we analyzed data from patients with pathologically confirmed mCRC who received Na-LV + 5-FU-containing regimens between January 2020 and March 2025. Patients were classified based on the Na-LV/5-FU administration method: mixed infusion (concurrent administration of both agents through the same infusion line) or sequential administration (Na-LV followed by 5-FU). After propensity score matching, objective response rate, disease control rate, progression-free survival, tumor burden reduction, and adverse events were compared between groups. Among 169 eligible patients (85 in the mixed infusion group, 84 in the sequential administration group), PSM yielded 72 matched pairs. The objective response rate was significantly higher in the mixed infusion group (36.1% vs 22.2%, P = .027), as was the DCR (77.8% vs 61.1%, P = .019). Median PFS was 8.3 months in the mixed infusion group versus 6.1 months in the sequential group (hazard ratio = 0.68, 95% confidence interval: 0.47-0.96, P = .031). The mean tumor burden reduction was greater in the mixed infusion group (31.5% vs 22.7%, P = .012). While hematological toxicities were comparable, the sequential group exhibited higher rates of grade 3 to 4 gastrointestinal toxicities (25.0% vs 13.9%, P = .044). In this single-center retrospective cohort study, mixed infusion of Na-LV and 5-FU was associated with improved efficacy and a more favorable safety profile compared with sequential administration in patients with mCRC. Given the retrospective design and the inherent risk of residual confounding, these findings should be considered hypothesis-generating and warrant validation in prospective randomized controlled trials.",
+   "watched": [],
+   "related": [
+    {
+     "pmid": "42630712",
+     "date": "2026-08-24",
+     "title_zh": "難治性轉移性大腸直腸癌之化療再挑戰合併或不合併標靶治療：第二期臨床試驗",
+     "score": 3,
+     "one_liner": "在43名難治性mCRC病人中，化療再挑戰合併標靶治療 vs 化療單獨，DCR達80%（bevacizumab組）vs 18.2%，PFS 4.17 vs 1.57個月。",
+     "sim": 0.175
+    }
+   ]
+  },
+  {
+   "pmid": "43247781",
+   "title": "Unconventional T cells, immune-mediated inflammatory diseases and the risk of cancer",
+   "journal": "Front Immunol",
+   "journal_full": "Frontiers in immunology",
+   "issn": "1664-3224",
+   "issn_linking": "1664-3224",
+   "impact_factor": 7.0,
+   "if_year": "2026",
+   "year": "2026",
+   "month": "",
+   "doi": "10.3389/fimmu.2026.1954251",
+   "ptype": "Review",
+   "ptype_list": [
+    "Review"
+   ],
+   "authors": "Mahdy A, ElAbd H, Franke A",
+   "abstract": "Unconventional T cells, including mucosal-associated invariant T (MAIT) cells, γδ T cells, and CD1-restricted populations such as natural killer T (NKT) cells, recognize microbial, metabolic, lipid, and stress-associated signals through nonclassical antigen-recognition pathways. Their functions depend on cellular state, tissue localization, antigen exposure, and interactions with neighboring immune and stromal populations rather than a shared protective or pathogenic program. This context dependence is particularly relevant in immune-mediated inflammatory diseases (IMIDs), where chronic inflammation, recurrent tissue injury, and repair may reshape unconventional T-cell responses over time. Inflammatory bowel disease (IBD) and primary sclerosing cholangitis (PSC), associated with increased risks of colorectal and hepatobiliary malignancies, provide informative settings for examining these processes. Human studies reveal altered MAIT-cell distribution and activation, disruption of epithelial butyrophilin-like (BTNL)-dependent γδ T-cell homeostasis, and IL-17-associated inflammatory responses. In cancer, unconventional T cells exhibit opposing cytotoxic and immunosuppressive programs, including γδT17-mediated myeloid suppression and context-dependent MAIT-NK-cell interactions demonstrated in experimental models. However, direct evidence linking these populations to malignant transformation in patients with IMIDs remains limited. This Mini Review integrates evidence from IMIDs and cancer to highlight how antigen recognition, functional state, spatial organization, and disease stage shape unconventional T-cell responses, while identifying priorities for longitudinal investigation and therapeutic translation.",
+   "watched": [],
+   "related": [
+    {
+     "pmid": "43022576",
+     "date": "2026-11-14",
+     "title_zh": "結腸癌中的駐留黏膜調控程式：器官相關免疫微環境的形成與重塑",
+     "score": 3,
+     "one_liner": "本綜述無病人人數或介入比較，提出結腸癌可能挪用既有黏膜免疫機制，尚無臨床效應數據。",
+     "sim": 0.158
+    },
+    {
+     "pmid": "43022576",
+     "date": "2026-11-15",
+     "title_zh": "結腸癌中的駐留黏膜調控程式：器官相關免疫微環境的形成與重塑",
+     "score": 3,
+     "one_liner": "本綜述無病人人數或介入比較，提出結腸癌可能挪用既有黏膜免疫機制，尚無臨床效應數據。",
+     "sim": 0.158
+    },
+    {
+     "pmid": "43151522",
+     "date": "2026-12-09",
+     "title_zh": "蒙古黃耆用於自體免疫疾病及相關免疫介導發炎性疾病：藥理作用、共同機轉與轉譯挑戰",
+     "score": 2,
+     "one_liner": "在自體免疫與相關發炎疾病模型（數量未報）中，整理黃耆藥效，無直接比較或臨床效益數據。",
+     "sim": 0.157
+    }
+   ]
+  },
+  {
+   "pmid": "43247749",
+   "title": "The IL-21 response niche in colorectal cancer: from cellular sources to therapeutic engineering",
+   "journal": "Front Immunol",
+   "journal_full": "Frontiers in immunology",
+   "issn": "1664-3224",
+   "issn_linking": "1664-3224",
+   "impact_factor": 7.0,
+   "if_year": "2026",
+   "year": "2026",
+   "month": "",
+   "doi": "10.3389/fimmu.2026.2011388",
+   "ptype": "Review",
+   "ptype_list": [
+    "Review"
+   ],
+   "authors": "Wu S, Lu P, Wu Y, Jiang J",
+   "abstract": "Interleukin-21 (IL-21) regulates lymphocyte function and shows antitumor activity in experimental models, but clinical benefit remains limited. This review examines IL-21 biology in colorectal cancer (CRC) through the \"IL-21 response niche\", comprising four core dimensions: ligand source and availability, functional IL-21 receptor (IL-21R) competence, spatiotemporal accessibility, and responder-cell state. Human CRC single-cell data show enrichment of IL21 transcripts in CD4+ T cells expressing C-X-C motif chemokine ligand 13 (CXCL13), with IL21R transcripts across several T-cell subsets. Experimental studies show that IL-21 supports CD8+ T-cell maintenance, clonal expansion, and effector differentiation during persistent antigen stimulation. In melanoma models, IL-21 conditioning enhances effector T-cell motility through a mitochondrial pathway involving signal transducer and activator of transcription 3 (STAT3) and Ca2+. IL-21 directly regulates B-cell differentiation in experimental systems, while evidence for its role in human CRC tertiary lymphoid structures is largely associative. Dendritic-cell and macrophage changes after IL-21-containing treatments may reflect direct signaling or secondary effects of lymphocyte activation. IL-21 can sustain tumor-promoting inflammation during intestinal tumorigenesis, yet support antitumor responses when administered therapeutically in established tumors. Checkpoint blockade, local therapies, and engineered IL-21 platforms alter cytokine exposure, immune-cell states, and tissue distribution. An early CRC trial of recombinant IL-21 plus cetuximab reported stable disease as the best response in nine patients. We discuss the evidence and limitations of these approaches, including differences between CRC and other tumor models. Assessment of IL-21-producing cells, surface IL-21R, inducible STAT signaling, and spatial organization may help guide the development of IL-21-based combinations and patient selection.",
+   "watched": [],
+   "related": [
+    {
+     "pmid": "42527030",
+     "date": "2026-07-31",
+     "title_zh": "IL-27 塑造大腸直腸癌中NK細胞的異質性與功能",
+     "score": 2,
+     "one_liner": "在AKPS小鼠CRC腫瘤模型中，IL-27阻斷降低NK細胞浸潤、IFN-γ產生與未成熟亞群比例，人類CRC單細胞資料佐證IL-27訊號上升。",
+     "sim": 0.195
+    },
+    {
+     "pmid": "42527030",
+     "date": "2026-08-01",
+     "title_zh": "IL-27如何塑造大腸直腸癌中NK細胞的異質性與功能",
+     "score": 2,
+     "one_liner": "在CRC小鼠腫瘤模型與人類單細胞資料中，比較IL-27阻斷與否，發現IL-27維持腫瘤內NK細胞浸潤、IFN-γ產生及未成熟亞群比例。",
+     "sim": 0.195
+    },
+    {
+     "pmid": "42525172",
+     "date": "2026-07-31",
+     "title_zh": "SOCS3在大腸直腸癌中的多面向角色：分子機轉與臨床意涵",
+     "score": 2,
+     "one_liner": "本文綜述SOCS3在CRC中透過IL-6/JAK/STAT3等路徑調控腫瘤發生、轉移與預後的分子機轉，未提供臨床試驗數據。",
+     "sim": 0.189
+    }
+   ]
+  },
+  {
+   "pmid": "43247709",
+   "title": "Beyond metastatic status: cellular and clonal immune architecture in colorectal cancer-associated lymph nodes",
+   "journal": "Front Immunol",
+   "journal_full": "Frontiers in immunology",
+   "issn": "1664-3224",
+   "issn_linking": "1664-3224",
+   "impact_factor": 7.0,
+   "if_year": "2026",
+   "year": "2026",
+   "month": "",
+   "doi": "10.3389/fimmu.2026.2025377",
+   "ptype": "Review",
+   "ptype_list": [
+    "Review"
+   ],
+   "authors": "Li L, Zhao Z, Li F, Zhang J, Wang G",
+   "abstract": "Pathological staging identifies nodal metastasis in colorectal cancer. This narrative review compares nodal immunity across five axes covering pathological involvement, anatomical location and drainage, morphology, molecular evidence of tumor involvement, and treatment exposure. Tumor mismatch repair status is considered a molecular modifier. We synthesize two complementary lines of evidence on T-cell states and clonality and on myeloid-regulatory remodeling. Selected enlarged pathology-negative nodes showed effector-associated profiles. One cohort linked nodal metastasis to lower T-cell receptor diversity and more frequent clonotype sharing with primary tumors. Separate studies identified stromal remodeling and a secreted phosphoprotein 1 (SPP1)-associated macrophage-regulatory T cell (Treg) interaction. Human studies associated immune checkpoint inhibition with selected T-cell and follicular features, and neoadjuvant radiotherapy with differences in nodal morphology. These findings motivate paired functional studies to test whether progenitor-like CD8+ cells predict tumor reactivity in pathology-negative nodes and whether shifts in T-cell composition explain clonal concentration in metastatic nodes.",
+   "watched": [],
+   "related": []
+  },
+  {
+   "pmid": "43247325",
+   "title": "Warburg effect-driven immunometabolic remodeling in colorectal cancer: mechanisms of immune escape and therapeutic opportunities",
+   "journal": "Front Immunol",
+   "journal_full": "Frontiers in immunology",
+   "issn": "1664-3224",
+   "issn_linking": "1664-3224",
+   "impact_factor": 7.0,
+   "if_year": "2026",
+   "year": "2026",
+   "month": "",
+   "doi": "10.3389/fimmu.2026.2049975",
+   "ptype": "Review",
+   "ptype_list": [
+    "Review"
+   ],
+   "authors": "Wang G, Zhang J, Zhang H, Ji Y, Bai Y, Du K",
+   "abstract": "Metabolic reprogramming is a major driver of colorectal cancer (CRC) initiation, progression, and therapeutic resistance. Among the metabolic alterations involved, the Warburg effect, characterized by enhanced aerobic glycolysis, is increasingly recognized as a central hub linking tumor-intrinsic signaling, metabolic adaptation, and immune microenvironment remodeling. However, the molecular drivers, immune-regulatory functions, and translational potential of the Warburg effect in CRC remain incompletely integrated. To address these issues, the molecular basis and functional consequences of the Warburg effect in CRC are systematically summarized in this review. Specifically, the molecular basis and signaling networks driving the Warburg effect in CRC are synthesized, and glycolytic reprogramming-driven remodeling of the tumor microenvironment and immune evasion are discussed. Based on recent advances, particular emphasis is placed on therapeutic strategies targeting glycolytic reprogramming to enhance CRC sensitivity to immunotherapy. These strategies include targeting glucose uptake, glycolytic enzymes, and lactate production and transport, as well as nanomaterial-mediated metabolic reprogramming, dietary interventions, and gut microbiota modulation. Finally, key challenges in clinical translation, including metabolic plasticity, tumor heterogeneity, limited selectivity, and delivery barriers, are discussed, and future directions are proposed. Through the integration of multi-omics analyses, patient-derived models, and precision delivery technologies, subtype-specific metabolic vulnerabilities may be defined and metabolism-immunotherapy combinations may be personalized.",
+   "watched": [],
+   "related": [
+    {
+     "pmid": "42879037",
+     "date": "2026-10-17",
+     "title_zh": "大腸炎相關大腸直腸癌生成：分子機轉與治療潛力",
+     "score": 3,
+     "one_liner": "本文綜述CAC的發炎癌化機轉與治療潛力，非病人組間比較，未提供人數或效益數據。",
+     "sim": 0.214
+    },
+    {
+     "pmid": "42732402",
+     "date": "2026-09-14",
+     "title_zh": "奈米藥物標靶脂質代謝重編程用於大腸直腸癌治療之研究進展",
+     "score": 2,
+     "one_liner": "本綜述整理奈米藥物標靶CRC脂質代謝重編程（合成、攝取、儲存、膽固醇代謝）之研究進展與臨床轉譯挑戰。",
+     "sim": 0.209
+    },
+    {
+     "pmid": "42732402",
+     "date": "2026-09-15",
+     "title_zh": "標靶脂質代謝重編程之奈米藥物於大腸直腸癌治療的研究進展",
+     "score": 2,
+     "one_liner": "本文綜述標靶CRC脂質代謝重編程之奈米藥物遞送策略與機制，屬臨床前概念整理，無臨床試驗數據。",
+     "sim": 0.209
+    }
+   ]
+  },
+  {
+   "pmid": "43247220",
+   "title": "Immune-matrix crosstalk in slow transit constipation: colonic ECM remodelling and impaired motility",
+   "journal": "Front Immunol",
+   "journal_full": "Frontiers in immunology",
+   "issn": "1664-3224",
+   "issn_linking": "1664-3224",
+   "impact_factor": 7.0,
+   "if_year": "2026",
+   "year": "2026",
+   "month": "",
+   "doi": "10.3389/fimmu.2026.1961565",
+   "ptype": "Review",
+   "ptype_list": [
+    "Review"
+   ],
+   "authors": "Yin Y, Li M, Li X, Han X, Ma Y, Yu P",
+   "abstract": "Slow transit constipation (STC) is a chronic colonic dysmotility disorder in which colonic transit is markedly delayed and conventional treatment frequently fails. Research has long centred on enteric neurons, interstitial cells of Cajal (ICCs), and smooth muscle cells. The colonic extracellular matrix (ECM) has received much less attention. Recent direct evidence from human STC tissue is beginning to change this picture. Mast cell and macrophage numbers are increased in the colonic wall in STC. Spatial proteomics identified BIN1 and ALDH1B1 deficiency in colonic smooth muscle, which links mitochondrial dysfunction, oxidative stress, and matrix deposition within the muscular layer. Tenascin-X has also been implicated in STC through TGF-β/Smad signalling. In this Hypothesis and Theory article, we adopt an active matrix framework, in which the colonic ECM is treated as a regulator of cell behaviour rather than a passive scaffold. We restrict the discussion to idiopathic STC and summarise what is known about ECM architecture, turnover, and stiffness in the colon. We then assess the evidence for matrix remodelling in STC. Direct STC data remain scarce. We therefore draw on empirical data from intestinal fibrosis in inflammatory bowel disease (IBD), mechanotransduction research, and the microbiota-metabolite axis. We treat those data as potentially relevant to STC, not as established STC biology, and we mark where they may and may not be proposed to apply. On this basis, we propose a closed-loop model in which matrix deposition and fibrotic remodelling impair the function of ICCs, enteric nerves, and smooth muscle, and in which immune-stromal crosstalk is an input to remodelling. Impaired motility is sustained as a result. We state three core hypotheses (H1-H3, where H denotes hypothesis) with predictions, validation methods, and falsification conditions, together with one exploratory hypothesis (H4). We then outline how matrix assessment and anti-fibrotic-prokinetic combination strategies might be developed, and we discuss the limitations of the current evidence.",
+   "watched": [],
+   "related": [
+    {
+     "pmid": "42762326",
+     "date": "2026-09-21",
+     "title_zh": "腸胃道平滑肌細胞的表型轉換及巨噬細胞的調控角色：文獻回顧",
+     "score": 3,
+     "one_liner": "文獻回顧探討腸道慢性發炎中平滑肌細胞表型轉換與巨噬細胞調控機轉的關聯，聚焦IBD相關腸道纖維化的病理生理機轉。",
+     "sim": 0.178
+    }
+   ]
+  },
+  {
+   "pmid": "43246884",
+   "title": "Mechanisms and translational potential of gut bacteria-derived extracellular vesicles in inflammatory bowel disease",
+   "journal": "Front Immunol",
+   "journal_full": "Frontiers in immunology",
+   "issn": "1664-3224",
+   "issn_linking": "1664-3224",
+   "impact_factor": 7.0,
+   "if_year": "2026",
+   "year": "2026",
+   "month": "",
+   "doi": "10.3389/fimmu.2026.2018327",
+   "ptype": "Review",
+   "ptype_list": [
+    "Review"
+   ],
+   "authors": "Wu S, Deng S",
+   "abstract": "Inflammatory bowel disease (IBD) comprises a group of chronic, relapsing inflammatory disorders of the gastrointestinal tract involving multiple factors, including genetic susceptibility, environmental exposures, gut microbiota dysbiosis, impaired intestinal mucosal barrier function, and dysregulated immune responses. Extracellular vesicles (EVs) are nanoscale, membrane-bound vesicles released by bacteria. They include outer membrane vesicles produced by Gram-negative bacteria and membrane vesicles released by Gram-positive bacteria. EVs can carry lipopolysaccharides, lipoproteins, proteins, nucleic acids, and metabolism-related molecules, thereby mediating communication between the gut microbiota and the host. Recent studies indicate that the effects of gut bacteria-derived EVs on IBD are strongly dependent on their bacterial source, cargo, and host context. EVs from pathogenic or opportunistic bacteria can promote inflammation and impair the intestinal mucosal barrier through pathways involving lipopolysaccharide/Toll-like receptor 4 (TLR4)/nuclear factor kappa B (NF-κB) signaling and the NLRP3 inflammasome. By contrast, EVs from some commensal or probiotic bacteria may ameliorate experimental colitis by modulating macrophage and dendritic cell functions, promoting tight-junction formation, enhancing immune tolerance, and regulating tryptophan metabolism and aryl hydrocarbon receptor (AhR) signaling. This review outlines the classification and biological properties of gut bacteria-derived EVs, summarizes the principal mechanisms through which they contribute to IBD pathogenesis and progression, and discusses their potential applications as biomarkers, immunomodulatory agents, and drug-delivery vehicles. It also examines key challenges, including the lack of standardized methods for EV isolation and characterization, insufficient assessment of sample purity and biological potency, limited understanding of in vivo distribution and targeting, and incomplete safety data. Further studies integrating standardized production, multi-omics analyses, organoid systems, defined microbiota models, and clinical cohorts are needed to clarify the functional characteristics of EVs from different bacterial sources and establish their translational potential.",
+   "watched": [],
+   "related": [
+    {
+     "pmid": "42735920",
+     "date": "2026-09-16",
+     "title_zh": "細菌胞外囊泡作為腸道微菌叢-生理時鐘軸線調節者：在發炎與代謝疾病中的角色",
+     "score": 1,
+     "one_liner": "本文綜述細菌胞外囊泡如何調節腸道微菌叢與生理時鐘軸線，探討其在發炎與代謝疾病中的機轉角色，無原創數據。",
+     "sim": 0.272
+    },
+    {
+     "pmid": "42735920",
+     "date": "2026-09-17",
+     "title_zh": "細菌胞外囊泡作為腸道微菌叢—生理時鐘軸在發炎性與代謝性疾病中的調節者",
+     "score": 2,
+     "one_liner": "本綜述整合細菌胞外囊泡調控腸道微菌叢與生理時鐘軸的機轉，探討其在發炎與代謝疾病中的潛在角色。",
+     "sim": 0.272
+    },
+    {
+     "pmid": "42712961",
+     "date": "2026-09-10",
+     "title_zh": "益生菌衍生胞外囊泡作為發炎性腸道疾病潛在奈米免疫治療平台：臨床醫師觀點",
+     "score": 2,
+     "one_liner": "本文綜述益生菌衍生胞外囊泡於IBD中調節腸屏障與免疫的機轉及治療潛力，屬機制性文獻回顧，無原創數據。",
+     "sim": 0.261
+    }
+   ]
+  },
+  {
+   "pmid": "43246823",
+   "title": "Sterol metabolism and tumor-associated macrophages in colorectal cancer: evidence, hypotheses, and therapeutic opportunities",
+   "journal": "Front Immunol",
+   "journal_full": "Frontiers in immunology",
+   "issn": "1664-3224",
+   "issn_linking": "1664-3224",
+   "impact_factor": 7.0,
+   "if_year": "2026",
+   "year": "2026",
+   "month": "",
+   "doi": "10.3389/fimmu.2026.2021855",
+   "ptype": "Review",
+   "ptype_list": [
+    "Review"
+   ],
+   "authors": "Piao Z, Wei P, Jin T, Pian G, Piao J, Lin Z",
+   "abstract": "Colorectal cancer (CRC), particularly microsatellite-stable (MSS) disease, is characterized by an immunosuppressive tumor microenvironment that limits the efficacy of immunotherapy. Cholesterol metabolism is increasingly recognized as an immunoregulatory process, but evidence at the CRC-TAM interface remains uneven across human CRC observations, CRC experimental perturbation studies, and mechanistic work in macrophages from other tumor or disease settings. In this Review, we explicitly separate these evidence levels while examining cholesterol biosynthesis, uptake, trafficking, esterification, efflux, and oxysterol signaling as candidate determinants of TAM state. The strongest CRC-specific sterol evidence currently comes from MSS CRC, in which asynchronous cholesterol biosynthesis and distal cholesterol precursor accumulation reshape the immune landscape; direct proof that these sterol changes reprogram defined CRC TAM subsets remains limited. We synthesize a three-dimensional framework in which sterol-pool identity and handling are interpreted together with macrophage lineage/developmental origin and spatial niche. Therapeutic opportunities are evaluated according to the directness of CRC-TAM evidence, with particular emphasis on target engagement, macrophage-intrinsic dependency, and separation of myeloid effects from tumor-cell or systemic effects. Finally, we outline an operational sequence combining single-cell discovery, spatial mapping, direct sterol measurement, myeloid-focused perturbation, and functional immune readouts to define clinically actionable TAM cholesterol states in CRC.",
+   "watched": [],
+   "related": []
+  },
+  {
+   "pmid": "43244885",
+   "title": "Loop Colostomy Rods and the Missing Outcome: Does the Stoma Divert?",
+   "journal": "Colorectal Dis",
+   "journal_full": "Colorectal disease : the official journal of the Association of Coloproctology of Great Britain and Ireland",
+   "issn": "1463-1318",
+   "issn_linking": "1462-8910",
+   "impact_factor": 2.3,
+   "if_year": "2026",
+   "year": "2027",
+   "month": "Jan",
+   "doi": "10.1111/codi.70735",
+   "ptype": "Review",
+   "ptype_list": [
+    "Review"
+   ],
+   "authors": "Tuech J, Pinson J, Bobba E, Morel A, Coget J, Bridoux V",
+   "abstract": "Support rods for loop colostomy have been largely abandoned after a randomised trial, several meta-analyses and national guidelines found no reduction in retraction and more local complications. We do not argue for their return. These studies did not, however, assess faecal diversion, which is the purpose of a loop colostomy. The available series, published mostly between 1978 and 1996, show that a loop colostomy usually diverts completely. Almost all of these stomas were constructed over a temporary rod and assessed within weeks or months. Failures were reported mainly at late assessment and after retraction. No study has compared diversion with and without a rod, and data on long-term diversion are scarce. Quantitative evidence linking retraction to loss of diversion, and loss of diversion to anastomotic complications, comes only from loop ileostomy and cannot be transferred directly to the colon. We suggest that diversion depends on the position of the spur, which may descend while the stoma remains at skin level. When complete or prolonged diversion is required, an end colostomy, an end-loop colostomy or closure of the distal limb are available; knowing how well a rodless loop colostomy diverts over time would help surgeons choose between them. We outline a prospective cohort, using CT scans already scheduled, to measure it.",
+   "watched": [],
+   "related": [
+    {
+     "pmid": "43040093",
+     "date": "2026-11-18",
+     "title_zh": "TNT後腹腔鏡低前位切除術採環狀結腸造口，相較環狀迴腸造口具有相近的短期手術結果及較少代謝併發症：開發中國家的觀點",
+     "score": 6,
+     "one_liner": "97例TNT後LAR，比較結腸與迴腸造口，AKI為2.5%對35.1%。",
+     "sim": 0.199
+    },
+    {
+     "pmid": "43040093",
+     "date": "2026-11-19",
+     "title_zh": "TNT後腹腔鏡低前位切除術採環狀結腸造口，相較環狀迴腸造口具有相近的短期手術結果及較少代謝併發症：開發中國家的觀點",
+     "score": 6,
+     "one_liner": "97例TNT後LAR，比較結腸與迴腸造口，AKI為2.5%對35.1%。",
+     "sim": 0.199
+    },
+    {
+     "pmid": "43055788",
+     "date": "2026-11-20",
+     "title_zh": "「讓他們做吧」：外科醫師熟練程度與造口關閉術後結果——單中心回溯性研究及統合分析",
+     "score": 6,
+     "one_liner": "在1,196名造口關閉病人中，比較住院與主治醫師，住院醫師組整體併發症勝算較低（OR 0.59）。",
+     "sim": 0.151
+    }
+   ]
+  }
+ ],
+ "submission_id": "f8ae236e6f8242b9a2f0aa4c62306099",
+ "state": "preparing"
+}
