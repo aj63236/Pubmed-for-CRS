@@ -1,6 +1,6 @@
 {
  "date": "2026-12-31",
- "generated_at": "2026-12-31T11:05:05+08:00",
+ "generated_at": "2027-01-01T10:31:55+08:00",
  "count": 19,
  "papers": [
   {
@@ -41,7 +41,117 @@
      "sim": 0.166
     }
    ],
-   "added_at": "2026-12-31T10:19:47+08:00"
+   "title_zh": "化膿性汗腺炎家族聚集模式的全球差異與臨床意涵：統合分析暨亞洲世代比較",
+   "abstract_zh": "背景：化膿性汗腺炎（HS）具有遺傳傾向，但家族史與臨床表型、共病及治療結果之間的相關證據仍相當零散，且存在明顯的區域異質性，亞洲資料亦十分有限。本研究旨在系統性整合全球HS病人家族史陽性（PFH）的盛行率，評估其與臨床特徵及治療反應的關聯，並比較亞洲與西方族群之間的差異。\n方法：我們系統性搜尋PubMed、Web of Science、Cochrane Library及EMBASE，納入自資料庫建置起至2025年12月31日止，報告HS病人家族史資料的臨床研究。另納入中國一個前瞻性單中心世代作為比較（n＝101，2025年1月至12月）。單組統合分析採用隨機效應模型及metaprop函數。使用I²統計量評估異質性，並報告95%信賴區間（CI）及預測區間（PI）。進行次群組分析與統合迴歸，以探討異質性來源。觀察性研究使用ROBINS-I評估偏誤風險，隨機對照試驗則使用RoB 2。本研究遵循PRISMA，並已於PROSPERO註冊。\n結果：統合分析納入103篇研究，共25,278名病人，涵蓋五大洲；HS整體家族史陽性率為28.0%（95% CI＝26.0%～31.0%）。依區域分析，亞洲的PFH最低，為8.0%（95% CI＝4.0%～16.0%），相較之下歐洲為32.0%，北美洲為26.0%（所有P值均＜0.05）。一等親家族史的PFH為35.0%，高於未明確界定親屬關係者。在單中心世代中，23.8%的病人有罹患HS的一等親。女性的PFH高於男性（31% vs. 20%，勝算比〔OR〕＝0.73），青少年起病者亦高於成人起病者（43% vs. 23%，OR＝2.62）。PFH與BMI或Hurley分期未發現關聯。該世代亦確認PFH陽性病人的發病年齡較早（P＜0.001）。合併發炎性腸道疾病與較低的PFH相關（OR＝0.57），但糖尿病則無此關聯；然而，該世代發現PFH陽性病人有較高比例的糖尿病家族史（P＝0.045）。PFH與不佳的治療反應相關（OR＝0.29），此關聯亦在該世代（P＝0.025）及合併分析中獲得確認。此外，本研究亦針對所有無法合併分析、與家族史相關的HS臨床特徵進行系統性回顧。\n結論：HS家族史呈現顯著的區域、性別及發病年齡差異，且是不佳治療反應的獨立預測因子。這些發現支持全球採取個人化照護、針對性家族篩檢，以及對高風險族群進行更密切監測。\n註冊：PROSPERO：CRD420261282626。",
+   "evidence_level": "統合分析",
+   "score": 5,
+   "score_reason": "納入103篇研究且有亞洲前瞻性世代補充，但摘要未呈現異質性數值、偏誤評估結果及療效定義，難以支持治療決策。對肛周HS有背景參考價值，尚無直接手術實務證據。",
+   "relevance": "中度相關",
+   "relevance_why": "肛周HS涉及大腸直腸外科鑑別與跨科照護，但本篇主要探討家族史，未直接比較手術策略或術後結果。",
+   "novelty": "仍屬早期",
+   "one_liner": "在25,278名HS病人中，比較亞洲與歐洲，家族史陽性率為8%與32%。",
+   "action": "目前不需改變做法；肛周HS病人勿僅因家族史陽性就升階治療。",
+   "pico": {
+    "P": "103篇研究、五大洲共25,278名HS病人；另納入中國前瞻性單中心世代101人作比較，其是否計入總人數未明。",
+    "I": "HS家族史陽性，以及亞洲地區、女性、青少年起病等分層特徵。",
+    "C": "家族史陰性；區域比較為歐洲及北美洲，其他分層比較為男性及成人起病。",
+    "O": "全球及區域家族史陽性率；家族史與臨床特徵、共病及治療反應的關聯。摘要未明確區分主要與次要終點。"
+   },
+   "effects": [
+    {
+     "outcome": "HS家族史陽性（亞洲與歐洲）",
+     "ok": true,
+     "i_label": "亞洲",
+     "c_label": "歐洲",
+     "i_rate": 8.0,
+     "c_rate": 32.0,
+     "i_raw": null,
+     "c_raw": null,
+     "arr": 24.0,
+     "benefit": true,
+     "event_bad": true,
+     "nnt": 4,
+     "kind": "NNT",
+     "note": ""
+    },
+    {
+     "outcome": "HS家族史陽性（女性與男性）",
+     "ok": true,
+     "i_label": "女性",
+     "c_label": "男性",
+     "i_rate": 31.0,
+     "c_rate": 20.0,
+     "i_raw": null,
+     "c_raw": null,
+     "arr": 11.0,
+     "benefit": false,
+     "event_bad": true,
+     "nnt": 9,
+     "kind": "NNH",
+     "note": ""
+    },
+    {
+     "outcome": "HS家族史陽性（青少年與成人起病）",
+     "ok": true,
+     "i_label": "青少年起病",
+     "c_label": "成人起病",
+     "i_rate": 43.0,
+     "c_rate": 23.0,
+     "i_raw": null,
+     "c_raw": null,
+     "arr": 20.0,
+     "benefit": false,
+     "event_bad": true,
+     "nnt": 5,
+     "kind": "NNH",
+     "note": ""
+    }
+   ],
+   "key_numbers": [
+    "103篇、25,278人；PFH 28%（95% CI 26–31%）",
+    "PFH：亞洲8%、歐洲32%、北美洲26%",
+    "BMI、Hurley分期與PFH無關；未提供效應量"
+   ],
+   "cautions": [
+    "家族史與療效僅為關聯，摘要未提供支持獨立預測的調整模型。",
+    "女性PFH較高但OR＝0.73，參照組與方向待查。",
+    "療效OR＝0.29未附CI或絕對率，無法估計臨床效益。"
+   ],
+   "unassessable": [
+    "各分析的納入研究數、樣本數及研究設計分布",
+    "I²與預測區間的實際數值，以及統合迴歸結果",
+    "ROBINS-I及RoB 2的實際評估結果",
+    "家族史的查證方式與各研究定義是否一致",
+    "治療種類、治療反應定義、追蹤期間及療效OR的事件編碼",
+    "獨立預測分析的調整變項、模型與殘餘混雜",
+    "性別比較OR的參照組，以及與陽性率方向不一致的原因",
+    "原始試驗的分派隱匿、盲法與ITT分析情形",
+    "中國世代及原始研究的失訪率與缺失資料處理",
+    "發表偏誤、敏感度分析及證據確定性",
+    "利益衝突、資金來源與成本效益",
+    "PROSPERO註冊時點及預先規劃內容是否與最終分析一致"
+   ],
+   "context_verdict": "無相關前作",
+   "context": "無相關前作",
+   "summary_provider": "openai",
+   "summary_model": "gpt-6.1-sol",
+   "summary_usage": {
+    "input_tokens": 3447,
+    "input_tokens_details": {
+     "cache_write_tokens": 3444,
+     "cache_write_tokens_details": {
+      "ttl_12h_tokens": 0,
+      "ttl_30m_tokens": 3444
+     },
+     "cached_tokens": 0
+    },
+    "output_tokens": 2574,
+    "output_tokens_details": {
+     "reasoning_tokens": 516
+    },
+    "total_tokens": 6021
+   },
+   "added_at": "2027-01-01T10:31:55+08:00"
   },
   {
    "pmid": "43254979",
@@ -88,7 +198,67 @@
      "sim": 0.177
     }
    ],
-   "added_at": "2026-12-31T10:19:47+08:00"
+   "title_zh": "運動對大腸直腸癌患者葡萄糖恆定與循環腫瘤 DNA 的影響：一項隨機試驗",
+   "abstract_zh": "背景：運動可降低大腸直腸癌患者的癌症復發與死亡風險。運動改變疾病結局的機轉仍不確定，但可能涉及葡萄糖恆定，因為糖尿病前期與糖尿病是此族群癌症復發與死亡的危險因子。\n方法：這項探索性次分析使用一項試驗的資料，該試驗將第 I–III 期大腸直腸癌患者隨機分派至為期 12 週的有氧運動組或對照組。以 120 分鐘、75 g 口服葡萄糖耐受試驗（OGTT）評估葡萄糖恆定，並計算濃度曲線下面積（AUC）及胰島素阻抗穩態模型評估指數（HOMA-IR）。使用超低深度全基因體定序定量循環腫瘤 DNA（ctDNA）。\n結果：本分析納入 52 名有可用資料的參與者。4 名參與者在收案時自述患有糖尿病。依基線空腹血糖判定，37 人（71%）血糖正常、9 人（17%）有糖尿病前期、6 人（12%）有糖尿病。基線血糖狀態會修飾運動的效果（p < 0.05）。在基線有糖尿病前期的參與者中，相較於對照組，運動降低了葡萄糖 AUC（p < 0.001）、胰島素 AUC（p < 0.001）及 HOMA-IR（p < 0.001）；在基線血糖正常或有糖尿病的參與者中，未觀察到這些效果。在基線有糖尿病前期的參與者中，相較於對照組，運動降低了 ctDNA（p = 0.038）；在基線血糖正常或有糖尿病的參與者中，未觀察到此效果。\n結論：糖尿病前期與糖尿病在大腸直腸癌患者中很常見，且經常未被診斷。這項探索性分析可能有助於理解運動降低大腸直腸癌患者癌症復發與死亡的機轉。\n試驗註冊：ClinicalTrials.gov 識別碼：NCT03975491。",
+   "evidence_level": "RCT",
+   "score": 4,
+   "score_reason": "源自隨機試驗，但屬僅 52 人的探索性次分析，陽性結果集中於 9 人的糖尿病前期次群組，且未提供效果量與信賴區間。可供關注運動與代謝機轉者閱讀，尚不足以改變大腸直腸癌術後照護。",
+   "relevance": "中度相關",
+   "relevance_why": "涉及第 I–III 期大腸直腸癌患者的運動與代謝照護，但未直接評估手術、復發或存活結局。",
+   "novelty": "仍屬早期",
+   "one_liner": "52名大腸直腸癌患者中，運動較對照僅在糖尿病前期9人降低ctDNA（p=0.038），幅度未報。",
+   "action": "目前不需改變做法；勿因本研究替糖尿病前期的大腸直腸癌患者調整腫瘤治療或追蹤。",
+   "pico": {
+    "P": "有可用資料的第 I–III 期大腸直腸癌患者 52 人；基線血糖正常 37 人、糖尿病前期 9 人、糖尿病 6 人。",
+    "I": "12 週有氧運動。",
+    "C": "對照組；具體照護內容摘要未交代。",
+    "O": "探索性評估葡萄糖 AUC、胰島素 AUC、HOMA-IR 與 ctDNA，並分析基線血糖狀態的效果修飾；摘要未交代主要與次要結局的排序。"
+   },
+   "effects": [],
+   "key_numbers": [
+    "共52人；4人收案時自述糖尿病，空腹血糖判定6人有糖尿病。",
+    "糖尿病前期9人（17%）：ctDNA下降，p=0.038；幅度未報。",
+    "血糖正常37人、糖尿病6人：均未觀察到代謝或ctDNA改善。"
+   ],
+   "cautions": [
+    "代謝指標與ctDNA屬替代指標，不能據此推論復發或死亡下降。",
+    "陽性結果集中於僅9人的次群組，未報兩組絕對值、效果量或信賴區間。",
+    "涉及多項指標與次群組比較，須警覺多重檢定造成偶然顯著。"
+   ],
+   "unassessable": [
+    "隨機序列產生方式與分派隱蔽",
+    "參與者、照護者與結果評估者的盲法",
+    "是否採 ITT 分析",
+    "原試驗總人數、失訪率及僅納入有資料者的選擇偏誤",
+    "次分析與血糖次群組是否預先指定，以及多重比較校正方式",
+    "各組及各血糖次群組的人數與基線平衡",
+    "運動強度、頻率、遵從性及對照組活動量",
+    "糖尿病用藥、飲食與癌症治療等共同介入",
+    "ctDNA量測的臨床效度、實際變化幅度與長期臨床意義",
+    "試驗註冊時點及登錄內容與本分析的一致性",
+    "利益衝突與資助來源"
+   ],
+   "context_verdict": "延伸前作",
+   "context": "前兩篇為 PHYSSURG-C 疲勞次分析，第三篇探討記憶與日常活動；本篇則將運動研究延伸至葡萄糖恆定與 ctDNA 等潛在機轉。本篇摘要未表明與 PHYSSURG-C 為同一試驗，且結局不同，不能將糖尿病前期次群組的陽性結果視為推翻前作的有限或陰性結果。",
+   "summary_provider": "openai",
+   "summary_model": "gpt-6.1-sol",
+   "summary_usage": {
+    "input_tokens": 3277,
+    "input_tokens_details": {
+     "cache_write_tokens": 3274,
+     "cache_write_tokens_details": {
+      "ttl_12h_tokens": 0,
+      "ttl_30m_tokens": 3274
+     },
+     "cached_tokens": 0
+    },
+    "output_tokens": 1807,
+    "output_tokens_details": {
+     "reasoning_tokens": 215
+    },
+    "total_tokens": 5084
+   },
+   "added_at": "2027-01-01T10:31:55+08:00"
   },
   {
    "pmid": "43257097",
@@ -139,7 +309,71 @@
      "sim": 0.16
     }
    ],
-   "added_at": "2026-12-31T10:19:47+08:00"
+   "title_zh": "以「疾病—中醫證候—臨床症狀」結合模式探討古代經典方涼血地黃湯治療I–III級出血性痔瘡：隨機、多中心、雙盲、雙模擬、活性藥物對照試驗",
+   "abstract_zh": "目的：評估涼血地黃湯（LXDHD）對具有中醫風傷腸絡證之I–III級出血性痔瘡患者的療效與安全性。\n方法：本隨機、多中心、雙盲、雙模擬、活性藥物對照試驗納入220名患者，以1：1分派接受LXDHD或地奧司明（diosmine），治療1週。主要結果為首次止血所需時間及24週內痔瘡切除術施行率。次要結果包括糞便性狀、出血嚴重程度、脫垂分級、生活品質及患者滿意度。安全性透過不良事件、生命徵象及實驗室檢驗結果評估。\n結果：相較於地奧司明，LXDHD使I級患者較快止血、降低II–III級患者的痔瘡切除術施行率，並改善糞便性狀（皆P < 0.05）。LXDHD組的患者滿意度較高。脫垂或生活品質評分未見顯著差異。未發生嚴重不良事件。\n結論：對具有風傷腸絡證的I–III級出血性痔瘡患者，LXDHD是安全且有效的治療，尤其適用於同時有糞便偏硬的患者。",
+   "evidence_level": "RCT",
+   "score": 5,
+   "score_reason": "隨機、多中心、雙盲及雙模擬設計具優勢，但摘要未提供主要結果的絕對值、效應量或信賴區間。對出血痔保守治療有參考性，對痔瘡術後照護及POUR研究則無直接證據。",
+   "relevance": "中度相關",
+   "relevance_why": "涉及常見出血性痔瘡的非手術治療與後續手術需求，但不評估術後尿滯留或周術期處置。",
+   "novelty": "仍屬早期",
+   "one_liner": "220名出血痔患者比較涼血地黃湯與diosmine，分級止血及手術率較佳（皆P<0.05）。",
+   "action": "目前不需改變做法：勿據此調整痔瘡術後導尿流程；研究未評估POUR，亦未報主要療效絕對值。",
+   "pico": {
+    "P": "220名I–III級出血性痔瘡且符合中醫風傷腸絡證的患者",
+    "I": "涼血地黃湯（LXDHD），治療1週",
+    "C": "地奧司明（diosmine），治療1週；採雙模擬設計",
+    "O": "主要結果：首次止血所需時間、24週內痔瘡切除術施行率；次要結果：糞便性狀、出血嚴重程度、脫垂分級、生活品質、患者滿意度；安全性：不良事件、生命徵象及實驗室檢驗"
+   },
+   "effects": [],
+   "key_numbers": [
+    "220人、1：1分派；治療1週，手術率追蹤24週",
+    "POUR未報告；手術率無絕對值，無法算ARR/NNT",
+    "脫垂及生活品質未見顯著差異；嚴重不良事件0例"
+   ],
+   "cautions": [
+    "主要療效無絕對值、效應量及信賴區間，臨床效益大小不明",
+    "療效依痔瘡分級呈現，未交代預先規劃與交互作用檢定",
+    "未評估POUR；不能推論誰需預防性導尿或可免導尿"
+   ],
+   "unassessable": [
+    "隨機序列產生方式與分派隱匿",
+    "雖標示雙盲、雙模擬，但未交代具體盲法執行及盲態維持情形",
+    "是否採意向治療分析（ITT）、失訪率及缺失資料處理",
+    "試驗註冊、研究計畫書、樣本數估算及利益衝突",
+    "各組實際人數、各痔瘡分級人數及基線平衡",
+    "首次止血時間的實際數值、定義與信賴區間",
+    "各組24週手術事件數、絕對風險、手術適應症與決策標準",
+    "分級分析是否預先規劃、多重比較處理及交互作用檢定",
+    "POUR定義、事件數、絕對風險及可供計算ARR／NNT／NNH的資料",
+    "是否存在可介入的POUR危險因子",
+    "麻醉方式、止痛策略（尤其NSAID／diclofenac）及導尿策略的比較",
+    "本研究POUR發生率相較既有文獻的高低及差異原因",
+    "方劑組成、劑量、品質管制、合併治療及用藥遵從性",
+    "非嚴重不良事件、各組實驗室檢驗變化及較長期安全性",
+    "成本效益與台灣臨床可近性"
+   ],
+   "context_verdict": "延伸前作",
+   "context": "相較於先前294名II–III級出血內痔患者的EPFS與RBL真實世界比較，本篇補上特定中醫證候族群的口服藥物隨機比較，但不能據此判定藥物與處置何者較佳。先前78名混合痔手術試驗曾報告尿滯留差異；本篇未報POUR，無法確認或反駁其結果。",
+   "summary_provider": "openai",
+   "summary_model": "gpt-6.1-sol",
+   "summary_usage": {
+    "input_tokens": 3363,
+    "input_tokens_details": {
+     "cache_write_tokens": 3360,
+     "cache_write_tokens_details": {
+      "ttl_12h_tokens": 0,
+      "ttl_30m_tokens": 3360
+     },
+     "cached_tokens": 0
+    },
+    "output_tokens": 2055,
+    "output_tokens_details": {
+     "reasoning_tokens": 516
+    },
+    "total_tokens": 5418
+   },
+   "added_at": "2027-01-01T10:31:55+08:00"
   },
   {
    "pmid": "43251631",
@@ -269,7 +503,64 @@
    "abstract": "BACKGROUND: Fidelity monitoring in behavioral clinical trials is crucial for ensuring treatment integrity. The gold standard for fidelity monitoring-direct observation or audio review-is time and resource-intensive. Machine learning can automate fidelity coding but typically requires training intervention-specific models. General-purpose AI tools may offer a more accessible approach by reducing reviewer burden without requiring specialized model development.\nOBJECTIVE: This study evaluated a general-purpose AI tool as an alternative to human review of audio-recorded intervention sessions for fidelity monitoring.\nMETHODS: This secondary method-comparison study was conducted within an ongoing randomized controlled trial of cognitive behavioral therapy for insomnia (CBT-I) vs education control among adults with Crohn's disease and insomnia. Participants were recruited using convenience sampling from United States inflammatory bowel disease (IBD) programs. Analyses included the first 35 participants (mean age 39.2 years, SD 12.4 years; 25/35, 71.4% women) with available fidelity data until the a priori sample size was met. Intervention sessions were audio recorded via the secure platform, WebEx, and automatically summarized using a general-purpose AI tool. Visit-specific fidelity checklists were applied to 144 AI-generated session summaries and 119 audio-reviewed sessions. The primary paired analysis included 113 sessions, contributing 678 paired fidelity-item observations (344 CBT-I and 334 education-control items). Analyses included percent agreement, diagnostic accuracy analyses, and mixed-effects modeling to account for clustering, with an α level of .05.\nRESULTS: Overall agreement between AI-summary and audio-based fidelity ratings was 87.9% (596/678; 95% CI 85.2%-90.2%), including 85.2% (293/344; 95% CI 80.9%-88.7%) for CBT-I and 90.7% (303/334; 95% CI 87.0%-93.5%) for education control. Cohen κ was 0.18 (95% CI 0.03-0.33), whereas the Gwet agreement coefficient 1 (AC1) was 0.86 (95% CI 0.81-0.90), reflecting the high prevalence of items rated present. Relative to audio review, AI-summary review demonstrated 89.4% sensitivity (95% CI 86.8%-91.6%), 48.0% specificity (95% CI 28.3%-68.2%), 97.8% positive predictive value (95% CI 96.2%-98.8%), and 14.8% negative predictive value (95% CI 8.2%-24.8%). Of 82 disagreements, 69 (84.1%) reflected AI undercounting. In mixed-effects models, AI summaries had lower odds of identifying an intervention component as present than audio review in both CBT-I (odds ratio [OR] 0.27, 95% CI 0.15-0.49; P<.001) and education control (OR 0.19, 95% CI 0.08-0.46; P<.001), with no significant method-by-group interaction (P=.52).\nCONCLUSIONS: Human review of general-purpose AI-generated session summaries demonstrated high observed agreement with gold-standard audio review but was more likely to omit intervention components than to overcount them. Unlike intervention-specific automated systems, this approach requires no additional model training and may provide a scalable, lower-burden method for monitoring explicit intervention content. However, absent components identified through AI summaries should be interpreted cautiously, and direct audio review remains important when accurate detection of fidelity failures or therapeutic-process characteristics is required.",
    "watched": [],
    "related": [],
-   "added_at": "2026-12-31T10:19:47+08:00"
+   "title_zh": "隨機對照試驗次級分析中的AI輔助忠實度監測：人工審閱AI產生的療程摘要與錄音審查之方法比較",
+   "abstract_zh": "背景：行為介入臨床試驗中的忠實度監測，對確保治療完整性至關重要。忠實度監測的黃金標準——直接觀察或錄音審查——相當耗費時間與資源。機器學習可自動進行忠實度編碼，但通常需要訓練介入措施專屬的模型。通用型AI工具不需開發專門模型，即可能減輕審查者負擔，提供更容易採用的方式。\n目的：本研究評估通用型AI工具，作為人工審查介入療程錄音以監測忠實度的替代方式。\n方法：這項次級方法比較研究，嵌套於一項進行中的隨機對照試驗；母試驗針對同時患有克隆氏症與失眠的成人，比較失眠認知行為治療（CBT-I）與衛教對照。參與者透過美國發炎性腸道疾病（IBD）照護計畫，以便利取樣方式招募。分析納入最先取得忠實度資料的35名參與者，直至達到事先訂定的樣本數；平均年齡39.2歲，標準差12.4歲，女性25/35人（71.4%）。介入療程透過安全平台WebEx錄音，並使用通用型AI工具自動產生摘要。研究以各次訪視專用的忠實度檢核表，評估144份AI產生的療程摘要與119次接受錄音審查的療程。主要配對分析納入113次療程，提供678筆配對忠實度項目觀察值，其中344筆為CBT-I項目，334筆為衛教對照項目。分析包括一致百分比、診斷準確度分析，以及用於處理群聚性的混合效應模型，α值設為0.05。\n結果：AI摘要與錄音忠實度評分的整體一致率為87.9%（596/678；95%信賴區間85.2%–90.2%）；其中CBT-I為85.2%（293/344；95%信賴區間80.9%–88.7%），衛教對照為90.7%（303/334；95%信賴區間87.0%–93.5%）。Cohen κ為0.18（95%信賴區間0.03–0.33），Gwet一致性係數1（AC1）則為0.86（95%信賴區間0.81–0.90），反映出被評為「存在」之項目的比例很高。相較於錄音審查，AI摘要審查的敏感度為89.4%（95%信賴區間86.8%–91.6%）、特異度為48.0%（95%信賴區間28.3%–68.2%）、陽性預測值為97.8%（95%信賴區間96.2%–98.8%），陰性預測值為14.8%（95%信賴區間8.2%–24.8%）。82筆不一致中，有69筆（84.1%）屬於AI漏計。在混合效應模型中，相較於錄音審查，AI摘要將介入組成項目辨識為「存在」的勝算較低，此現象同時見於CBT-I組（勝算比［OR］0.27，95%信賴區間0.15–0.49；P<0.001）及衛教對照組（OR 0.19，95%信賴區間0.08–0.46；P<0.001）；方法與組別之間的交互作用未達統計顯著（P=0.52）。\n結論：由人工審閱通用型AI產生的療程摘要，與黃金標準錄音審查具有高度觀察一致性，但較容易漏掉介入組成項目，而非多計。不同於介入措施專屬的自動化系統，此方式不需要額外模型訓練，可能提供一種可擴展且負擔較低的方法，用於監測明確的介入內容。然而，對於透過AI摘要判定為缺漏的組成項目，應審慎解讀；當需要準確偵測介入執行未達忠實度要求的情形，或評估治療歷程特徵時，直接審查錄音仍然重要。",
+   "evidence_level": "診斷性研究",
+   "score": 4,
+   "score_reason": "具配對方法比較、準確度指標與群聚調整，但僅35人，不能因母試驗為RCT就視為隨機比較證據。對台灣大腸直腸外科的直接臨床效用低，較適合參與行為介入試驗或AI研究品管者閱讀。",
+   "relevance": "低度相關",
+   "relevance_why": "研究評估克隆氏症患者失眠行為介入的研究品管方法，並非手術處置或病人臨床結局。",
+   "novelty": "仍屬早期",
+   "one_liner": "在35名克隆氏症合併失眠者中，比較AI摘要與錄音審查，忠實度評分一致率87.9%。",
+   "action": "若以AI摘要監測行為介入忠實度，請回聽被標示缺漏項目的錄音，勿直接判定未執行。",
+   "pico": {
+    "P": "美國IBD照護計畫招募的35名克隆氏症合併失眠成人；主要配對分析為113次療程、678筆忠實度項目。",
+    "I": "人工審閱通用型AI自動產生的療程摘要，依訪視專用檢核表評估介入忠實度。",
+    "C": "人工直接審查療程錄音，作為參考標準。",
+    "O": "主要配對分析評估忠實度項目評分一致性；另評估敏感度、特異度、預測值，以及混合效應模型中的項目辨識勝算。"
+   },
+   "effects": [],
+   "key_numbers": [
+    "整體一致率87.9%（596/678筆配對項目）",
+    "敏感度89.4%、特異度48.0%、陰性預測值14.8%",
+    "方法×組別交互作用不顯著（P=0.52）"
+   ],
+   "cautions": [
+    "高一致率受項目多被評為存在影響，不代表可安全取代錄音審查。",
+    "本篇非隨機方法比較；僅35人，678筆項目並非獨立受試者。",
+    "特異度僅48.0%，95%信賴區間28.3%–68.2%，估計不精確。"
+   ],
+   "unassessable": [
+    "審查者是否對另一方法的評分結果設盲，以及評分是否獨立進行",
+    "母試驗的分派隱匿、盲法與ITT分析",
+    "母試驗失訪率，以及療程資料缺漏的原因與處理方式",
+    "不同方法可用療程數不一致的原因，以及配對納入是否造成選擇偏差",
+    "試驗註冊與本次分析計畫是否事先公開",
+    "通用型AI工具的模型版本、提示詞與設定",
+    "實際節省的審查時間、成本與工作負擔",
+    "利益衝突與資助來源"
+   ],
+   "context_verdict": "無相關前作",
+   "context": "無相關前作",
+   "summary_provider": "openai",
+   "summary_model": "gpt-6.1-sol",
+   "summary_usage": {
+    "input_tokens": 3267,
+    "input_tokens_details": {
+     "cache_write_tokens": 3264,
+     "cache_write_tokens_details": {
+      "ttl_12h_tokens": 0,
+      "ttl_30m_tokens": 3264
+     },
+     "cached_tokens": 0
+    },
+    "output_tokens": 2468,
+    "output_tokens_details": {
+     "reasoning_tokens": 516
+    },
+    "total_tokens": 5735
+   },
+   "added_at": "2027-01-01T10:31:55+08:00"
   },
   {
    "pmid": "43256286",
@@ -298,7 +589,64 @@
      "sim": 0.165
     }
    ],
-   "added_at": "2026-12-31T10:19:47+08:00"
+   "title_zh": "透過空間多體學解析大腸直腸癌進展的雙重路徑",
+   "abstract_zh": "背景：大腸直腸癌（CRC）提供了一個有價值的模型，可用於研究組織學上不同區域之間的分子與細胞異質性，包括正常黏膜、腺瘤及癌。雖然先前研究已發現這些區域之間存在顯著異質性，但多數研究仰賴不同個體檢體之間的間接比較。我們旨在描述個別CRC內共存的正常黏膜、腺瘤與癌區域之間，基因表現與細胞組成的差異，並探討這些模式如何隨微衛星不穩定性（MSI）狀態而異。方法：我們使用GeoMx數位空間分析與CosMx空間分子影像系統進行空間轉錄體分析，並搭配PhenoCycler平台的多重免疫組織化學染色（mIHC），分析16例伴有鄰近癌前病灶之CRC的轉錄體與細胞變化。結果：以點位為基礎的空間轉錄體分析顯示，在上皮區室中，正常黏膜與腺瘤之間存在顯著的轉錄差異；而在間質區室中，腺瘤與侵襲性癌之間的差異更為明顯。在微衛星穩定型（MSS）CRC的上皮區室中，囊泡運輸相關基因的表現量由正常黏膜至腺瘤及癌逐漸下降，而上皮間質轉化相關基因的表現量則逐漸增加。MSS-CRC的間質區室在上述區域之間呈現免疫相關基因表現下降，以及細胞外基質相關基因表現增加。相較之下，MSI-CRC的上皮區室呈現脂質代謝相關基因表現下降，以及DNA複製與細胞週期調控相關基因表現增加。MSI-CRC的間質區室則呈現發育與形態發生相關基因表現下降，以及免疫相關基因表現增加。單細胞空間轉錄體分析與mIHC進一步顯示，MSS-CRC中富集了纖維母細胞相關空間群集，而MSI-CRC則呈現更明顯的免疫相關特徵。結論：MSS與MSI大腸直腸癌在共存的正常黏膜、腺瘤與癌區域中，呈現不同的上皮與間質分子程序；MSS-CRC以纖維化及細胞外基質相關特徵為主，MSI-CRC則以免疫相關特徵為主。",
+   "evidence_level": "橫斷面",
+   "score": 3,
+   "score_reason": "同一病例內跨區域比較並結合多種空間分析平台，具機轉探索價值；但僅16例，摘要未提供量化效應或臨床結局，對台灣大腸直腸外科即時決策的幫助有限。",
+   "relevance": "低度相關",
+   "relevance_why": "屬CRC腫瘤微環境的轉譯機轉研究，未直接評估手術、治療選擇或病人預後。",
+   "novelty": "仍屬早期",
+   "one_liner": "在16例CRC中，比較正常黏膜、腺瘤與癌區，發現MSS偏纖維化、MSI偏免疫特徵。",
+   "action": "目前不需改變做法；勿依此調整MSS或MSI病人的手術與用藥，尚無治療效益驗證。",
+   "pico": {
+    "P": "16例伴有鄰近癌前病灶的CRC，分析同一病例內共存的正常黏膜、腺瘤與癌區域；MSS與MSI各組人數未報。",
+    "I": "以GeoMx、CosMx空間轉錄體及PhenoCycler多重免疫組織化學，分析不同組織區域與MSI狀態的分子及細胞特徵。",
+    "C": "同一病例內正常黏膜、腺瘤與癌區域相互比較，並比較MSS與MSI病例。",
+    "O": "基因表現、細胞組成與空間群集差異；摘要未區分主要與次要結果，未報臨床結局。"
+   },
+   "effects": [],
+   "key_numbers": [
+    "共16例CRC，均伴鄰近癌前病灶。",
+    "比較正常黏膜、腺瘤、癌3類區域；各區域樣本數未報。",
+    "MSS／MSI各組人數、效應量與陰性結果均未報。"
+   ],
+   "cautions": [
+    "共存區域的橫斷面差異，不等於已證實時間上的癌化路徑。",
+    "僅16例且未報MSS／MSI各組人數，代表性與穩健性難判。",
+    "未報效應量、信賴區間或臨床結局，不能推論治療效益。"
+   ],
+   "unassessable": [
+    "病例來源、收案期間、連續收案與納入排除條件",
+    "MSS與MSI各組人數、分期、腫瘤位置及既往治療分布",
+    "MSI判定方法與各區域取樣數量",
+    "組織區域選取、影像判讀及分析是否採盲法",
+    "樣本數規劃、批次效應校正、多重比較校正與混雜因子控制",
+    "是否設有獨立外部驗證隊列",
+    "預先登錄、研究計畫與分析計畫",
+    "資金來源與利益衝突"
+   ],
+   "context_verdict": "延伸前作",
+   "context": "先前的NKT-Th1研究以單細胞與空間轉錄體探索CRC免疫景觀，並分析相關評分與存活及免疫治療反應的關聯。本篇在相近主題上補充同一病例內正常黏膜、腺瘤與癌的空間差異，以及MSS／MSI的上皮與間質特徵；並非對前作NTRG評分的直接驗證。",
+   "summary_provider": "openai",
+   "summary_model": "gpt-6.1-sol",
+   "summary_usage": {
+    "input_tokens": 3053,
+    "input_tokens_details": {
+     "cache_write_tokens": 3050,
+     "cache_write_tokens_details": {
+      "ttl_12h_tokens": 0,
+      "ttl_30m_tokens": 3050
+     },
+     "cached_tokens": 0
+    },
+    "output_tokens": 1870,
+    "output_tokens_details": {
+     "reasoning_tokens": 266
+    },
+    "total_tokens": 4923
+   },
+   "added_at": "2027-01-01T10:31:55+08:00"
   },
   {
    "pmid": "43253254",
@@ -613,7 +961,115 @@
      "sim": 0.178
     }
    ],
-   "added_at": "2026-12-31T10:19:47+08:00"
+   "title_zh": "腫瘤穿孔對第II–III期大腸直腸癌預後的影響：多中心傾向分數重疊加權分析",
+   "abstract_zh": "背景／目的：關於穿孔對第II–III期大腸直腸癌預後影響的臨床資料仍然有限。本多中心回溯性研究旨在評估穿孔對第II–III期大腸直腸癌病人術後預後的影響。\n病人與方法：我們分析了於2017–2019年接受切除手術的2,055名第II–III期大腸直腸癌病人。採用傾向分數重疊加權，以平衡基線特徵，包括美國麻醉醫學會身體狀況分級、發炎指標與腫瘤侵犯深度。\n結果：加權前，穿孔組（n=53）的5年整體存活率（OS）顯著較差（67.4% vs. 82.5%，p<0.001）、5年無復發存活率（RFS）顯著較差（57.5% vs. 71.8%，p=0.010），且5年腹膜復發率較高（13.9% vs. 5.1%，p=0.006）。然而，經重疊加權後，5年OS（65.4% vs. 75.0%，p=0.158）、5年RFS（59.2% vs. 61.3%，p=0.454）及5年腹膜復發率（11.4% vs. 6.6%，p=0.379）均不再有顯著差異。\n結論：穿孔可預測第II–III期大腸直腸癌的較差預後，主要透過腹膜復發。此外，以重疊加權校正病人與腫瘤因素後，穿孔與較差預後並無顯著關聯，儘管校正後的危險比估計值仍偏高，且信賴區間寬廣。這些發現顯示，雖然穿孔對大腸直腸癌手術後結果的影響可能有限，但仍無法排除其潛在的不良預後影響。",
+   "evidence_level": "回溯性研究",
+   "score": 6,
+   "score_reason": "多中心、2,055人且採重疊加權，對穿孔病人的術後風險評估有參考價值；但穿孔僅53例，校正後估計不精確，不能據此取消其臨床風險意義。",
+   "relevance": "高度相關",
+   "relevance_why": "直接涉及第II–III期大腸直腸癌穿孔病人的術後預後諮詢與風險分層。",
+   "novelty": "仍屬早期",
+   "one_liner": "在2055名II–III期CRC中，穿孔與否之加權5年OS為65.4%對75.0%，未達顯著。",
+   "action": "目前不需改變做法；勿據此降低穿孔之II–III期CRC病人的輔助治療或追蹤強度。",
+   "pico": {
+    "P": "2017–2019年接受切除手術的2,055名第II–III期大腸直腸癌病人，其中53名有穿孔。",
+    "I": "腫瘤穿孔；以傾向分數重疊加權平衡基線特徵。",
+    "C": "未穿孔病人。",
+    "O": "5年OS、5年RFS與5年腹膜復發率；摘要未區分主要與次要終點。"
+   },
+   "effects": [
+    {
+     "outcome": "重疊加權後5年整體存活",
+     "ok": true,
+     "i_label": "穿孔組（重疊加權後）",
+     "c_label": "未穿孔組（重疊加權後）",
+     "i_rate": 65.4,
+     "c_rate": 75.0,
+     "i_raw": null,
+     "c_raw": null,
+     "arr": 9.6,
+     "benefit": false,
+     "event_bad": false,
+     "nnt": 10,
+     "kind": "NNH",
+     "note": ""
+    },
+    {
+     "outcome": "重疊加權後5年無復發存活",
+     "ok": true,
+     "i_label": "穿孔組（重疊加權後）",
+     "c_label": "未穿孔組（重疊加權後）",
+     "i_rate": 59.2,
+     "c_rate": 61.3,
+     "i_raw": null,
+     "c_raw": null,
+     "arr": 2.1,
+     "benefit": false,
+     "event_bad": false,
+     "nnt": 48,
+     "kind": "NNH",
+     "note": ""
+    },
+    {
+     "outcome": "重疊加權後5年腹膜復發",
+     "ok": true,
+     "i_label": "穿孔組（重疊加權後）",
+     "c_label": "未穿孔組（重疊加權後）",
+     "i_rate": 11.4,
+     "c_rate": 6.6,
+     "i_raw": null,
+     "c_raw": null,
+     "arr": 4.8,
+     "benefit": false,
+     "event_bad": true,
+     "nnt": 21,
+     "kind": "NNH",
+     "note": ""
+    }
+   ],
+   "key_numbers": [
+    "加權5年OS：65.4% vs 75.0%，p=0.158",
+    "加權5年RFS：59.2% vs 61.3%，p=0.454",
+    "加權腹膜復發：11.4% vs 6.6%，p=0.379"
+   ],
+   "cautions": [
+    "穿孔僅53例；信賴區間稱寬但未列數值，未顯著不代表無害。",
+    "回溯性加權僅處理已測量混雜；不能認定穿孔無獨立影響。",
+    "「主要透過腹膜復發」未見中介分析支持，不能確立因果路徑。"
+   ],
+   "unassessable": [
+    "穿孔定義、部位，以及游離性或局限性穿孔的分布",
+    "各期別與結腸、直腸病人的分層結果",
+    "新輔助及術後輔助治療的使用與組間平衡",
+    "傾向分數模型完整變項、加權後平衡與有效樣本數",
+    "校正後危險比及其信賴區間的實際數值",
+    "追蹤時間、失訪率與缺失資料處理",
+    "腹膜復發的定義、判定方式與競爭風險處理",
+    "結局評估者是否盲於穿孔狀態",
+    "研究註冊、預先指定分析計畫與樣本數估算",
+    "利益衝突與資助來源"
+   ],
+   "context_verdict": "無相關前作",
+   "context": "無相關前作",
+   "summary_provider": "openai",
+   "summary_model": "gpt-6.1-sol",
+   "summary_usage": {
+    "input_tokens": 3272,
+    "input_tokens_details": {
+     "cache_write_tokens": 3269,
+     "cache_write_tokens_details": {
+      "ttl_12h_tokens": 0,
+      "ttl_30m_tokens": 3269
+     },
+     "cached_tokens": 0
+    },
+    "output_tokens": 2144,
+    "output_tokens_details": {
+     "reasoning_tokens": 425
+    },
+    "total_tokens": 5416
+   },
+   "added_at": "2027-01-01T10:31:55+08:00"
   },
   {
    "pmid": "43251280",
@@ -756,7 +1212,65 @@
    "abstract": "Colorectal cancer (CRC) remains the second leading cause of cancer-related deaths worldwide. Screening based on blood-based tests focused on the detection of molecular aberrations associated with cancer could improve compliance with recommended CRC screening. In our work, we evaluated the methylation levels of six genes (SEPT9, BCAT1, SOX21, SDC2, ITGA4 and IKZF1) in triple-matched plasma (1 ml), tumour and adjacent healthy tissue samples from 79 CRC patients across all disease stages using ddPCR. In tumour samples, we detected high methylation rates of all tested genes (78.5-94.9 % of patients). Higher frequency of methylation was observed in adjacent healthy tissue for SEPT9, BCAT1 and SOX21, suggesting a potential source of methylated gene shedding into the bloodstream. Moreover, correlation analysis revealed age-related frequency of methylation increases for these three genes. Plasma detection rates varied: SOX21 (48.1 %), BCAT1 (36.7 %), SEPT9 (32.9 %), SDC2 (20.3 %), ITGA4 (19.0 %) and IKZF1 (7.6 %). However, the sensitivity of plasma detection was dependent on the level of input material (ACTB control gene), suggesting that the limited input of 1 ml plasma was the main factor of the sensitivity. Successful clinical implementation requires rigorous technical standards, including sufficient plasma volume and proper handling, particularly given the DNA-degradative effect of the bisulphite conversion step that is required for methylation analysis. These results highlight the analytical and biological factors - particularly plasma input volume and age-associated background methylation - that must be controlled before the gene methylation assay can deliver consistent performance in clinical practice.",
    "watched": [],
    "related": [],
-   "added_at": "2026-12-31T10:19:47+08:00"
+   "title_zh": "以 ddPCR 比較79名大腸直腸癌病人配對血漿、腫瘤及鄰近正常組織中特定基因的 DNA 甲基化程度",
+   "abstract_zh": "大腸直腸癌（CRC）仍是全球癌症相關死亡的第二大原因。以血液檢測偵測癌症相關分子異常的篩檢方式，可能提高民眾遵循建議接受 CRC 篩檢的程度。本研究使用 ddPCR，評估79名涵蓋所有疾病分期的 CRC 病人，其三種配對檢體——血漿（1 ml）、腫瘤及鄰近健康組織——中六個基因（SEPT9、BCAT1、SOX21、SDC2、ITGA4及IKZF1）的甲基化程度。在腫瘤檢體中，所有受測基因皆呈現高甲基化檢出率（78.5–94.9%的病人）。鄰近健康組織中的 SEPT9、BCAT1及SOX21也呈現較高的甲基化頻率，提示這些組織可能是甲基化基因釋入血流的來源。此外，相關性分析顯示，這三個基因的甲基化頻率隨年齡增加而上升。血漿中的檢出率各異：SOX21為48.1%、BCAT1為36.7%、SEPT9為32.9%、SDC2為20.3%、ITGA4為19.0%、IKZF1為7.6%。然而，血漿檢測的敏感度取決於投入材料的量（以 ACTB 控制基因評估），提示僅投入1 ml血漿是影響敏感度的主要因素。若要成功應用於臨床，必須具備嚴謹的技術標準，包括足夠的血漿體積及適當的檢體處理，尤其甲基化分析所需的亞硫酸氫鹽轉換步驟具有使 DNA 降解的作用。這些結果凸顯，在基因甲基化檢測能於臨床實務中提供一致表現之前，必須控制分析與生物學因素，尤其是血漿投入體積及年齡相關的背景甲基化。",
+   "evidence_level": "橫斷面",
+   "score": 4,
+   "score_reason": "79名病人的三種配對檢體有助辨識甲基化檢測的分析與生物學限制，但未納入非癌症受試者，無法建立篩檢效能。對理解液態切片有參考價值，尚不足以改變台灣大腸直腸外科的篩檢或追蹤流程。",
+   "relevance": "中度相關",
+   "relevance_why": "涉及CRC血液篩檢與液態切片判讀，但屬檢測探索，未直接評估外科決策或病人臨床結局。",
+   "novelty": "仍屬早期",
+   "one_liner": "79名CRC病人配對比較血漿、腫瘤與鄰近組織甲基化，血漿SOX21檢出率48.1%。",
+   "action": "目前不需改變做法；勿據此替換CRC篩檢或術後追蹤，因尚無非癌症族群的特異度資料。",
+   "pico": {
+    "P": "79名涵蓋所有疾病分期的CRC病人，各提供配對血漿、腫瘤及鄰近健康組織。",
+    "I": "以ddPCR測量1 ml血漿中SEPT9、BCAT1、SOX21、SDC2、ITGA4及IKZF1的甲基化。",
+    "C": "同一病人的腫瘤及鄰近健康組織；無非癌症受試者對照組。",
+    "O": "各基因在三種檢體中的甲基化程度與檢出率，以及與年齡、投入材料量的關聯；摘要未指定主要及次要終點。"
+   },
+   "effects": [],
+   "key_numbers": [
+    "79名CRC病人；每人使用1 ml血漿及配對組織。",
+    "腫瘤各基因甲基化檢出率78.5–94.9%。",
+    "血漿檢出率：SOX21 48.1%、IKZF1 7.6%。"
+   ],
+   "cautions": [
+    "僅納入CRC病人，無法估計特異度或一般篩檢族群效能。",
+    "投入量與檢出相關，不足以證明1 ml是低敏感度主因。",
+    "未報檢出率信賴區間及各期結果，早期癌效能不明。"
+   ],
+   "unassessable": [
+    "病人收案方式、是否連續收案及排除條件",
+    "各疾病分期人數、年齡分布及治療前後採樣時點",
+    "檢測人員是否對臨床資料與檢體類別設盲",
+    "甲基化陽性閾值是否預先設定",
+    "採血、保存、處理流程及檢測失敗或缺失資料比例",
+    "完整效能估計、信賴區間及多重比較處理",
+    "增加血漿體積能否改善敏感度的直接比較資料",
+    "試驗或研究註冊、利益衝突及資金來源",
+    "成本效益與臨床結局"
+   ],
+   "context_verdict": "無相關前作",
+   "context": "無相關前作",
+   "summary_provider": "openai",
+   "summary_model": "gpt-6.1-sol",
+   "summary_usage": {
+    "input_tokens": 2882,
+    "input_tokens_details": {
+     "cache_write_tokens": 2879,
+     "cache_write_tokens_details": {
+      "ttl_12h_tokens": 0,
+      "ttl_30m_tokens": 2879
+     },
+     "cached_tokens": 0
+    },
+    "output_tokens": 1718,
+    "output_tokens_details": {
+     "reasoning_tokens": 312
+    },
+    "total_tokens": 4600
+   },
+   "added_at": "2027-01-01T10:31:55+08:00"
   },
   {
    "pmid": "43256059",
@@ -803,7 +1317,63 @@
      "sim": 0.209
     }
    ],
-   "added_at": "2026-12-31T10:19:47+08:00"
+   "title_zh": "飲食與發炎性腸道疾病：營養素與免疫之間機轉連結的全面性綜述",
+   "abstract_zh": "發炎性腸道疾病（IBD）泛指一系列慢性腸道疾病，主要類型為克隆氏症（CD）與潰瘍性結腸炎（UC），這些疾病的特徵為免疫系統功能失調。IBD 的確切病因與機轉仍未明瞭，但免疫系統功能失調與腸道微生物群紊亂顯然扮演關鍵角色。隨著全球 IBD 發生率上升，地中海飲食（MD）、特定碳水化合物飲食（SCD）、全腸道營養（EEN）等飲食介入，作為潛在治療策略而受到關注。目前已確立的是，這些飲食療法的益處可歸因於飲食營養素與免疫微環境之間的交互作用。近期研究已開始釐清 IBD 中飲食成分與免疫系統之間複雜的交互作用，重點在於這些營養素如何影響 IBD 病人腸道免疫細胞的類型、作用方式與功能。本綜述探討目前用於 IBD 管理的飲食方法，以及關鍵營養素調節免疫細胞反應的機轉，全面概述 IBD 中飲食與免疫系統之間的交互作用。",
+   "evidence_level": "綜述",
+   "score": 2,
+   "score_reason": "摘要提供機轉與飲食策略概述，但未交代文獻搜尋、品質評讀或量化臨床效益，無法判斷結論的證據強度。對台灣大腸直腸外科的直接決策價值有限，主要適合作為 IBD 營養免疫背景閱讀。",
+   "relevance": "中度相關",
+   "relevance_why": "主題涉及 IBD 病人的營養照護，但未提供手術、術後復發或併發症相關證據。",
+   "novelty": "再確認已知",
+   "one_liner": "本篇綜述整理IBD飲食與免疫機轉，未提供直接組間比較、人數或量化療效。",
+   "action": "目前不需改變做法；勿僅憑本篇替IBD病人更換飲食療法，因摘要未提供比較療效。",
+   "pico": {
+    "P": "IBD 病人，包含 CD 與 UC；摘要未提供納入研究數或總人數。",
+    "I": "MD、SCD、EEN 等飲食方法，以及關鍵營養素對腸道免疫細胞的調節。",
+    "C": "未提供直接比較組；本篇為綜述，非單一介入研究。",
+    "O": "整理飲食與免疫系統的交互作用及免疫細胞反應機轉；未指定主要、次要臨床結局。"
+   },
+   "effects": [],
+   "key_numbers": [
+    "納入研究數與總人數：摘要未提供。",
+    "各飲食療法的絕對緩解率：摘要未提供。",
+    "組間差異、信賴區間及p值：摘要未提供。"
+   ],
+   "cautions": [
+    "免疫機轉不能直接替代緩解、手術或復發等臨床結局。",
+    "將飲食益處歸因於免疫交互作用，摘要未展示因果證據。",
+    "未報組間絕對療效或信賴區間，無法比較各飲食優劣。"
+   ],
+   "unassessable": [
+    "文獻搜尋策略、資料庫、搜尋期間與納入排除標準",
+    "納入研究的設計、數量、樣本數與偏差風險",
+    "是否進行系統性品質評讀或證據確定性評估",
+    "所引用臨床試驗的分派隱蔽、盲法、ITT、失訪率與試驗註冊",
+    "各飲食療法對 CD 與 UC、不同疾病活動度的個別效益",
+    "飲食介入的依從性、安全性、營養風險及長期臨床結局",
+    "資助來源、利益衝突與成本效益"
+   ],
+   "context_verdict": "延伸前作",
+   "context": "相較前兩篇 IBD 飲食與菌相綜述，本篇將焦點延伸至營養素如何調節腸道免疫細胞的類型、作用方式與功能。依現有摘要，這是機轉層面的補充，未提供可改變治療選擇的量化比較證據；第三篇癌症氧化壓力綜述則無直接相關。",
+   "summary_provider": "openai",
+   "summary_model": "gpt-6.1-sol",
+   "summary_usage": {
+    "input_tokens": 3046,
+    "input_tokens_details": {
+     "cache_write_tokens": 3043,
+     "cache_write_tokens_details": {
+      "ttl_12h_tokens": 0,
+      "ttl_30m_tokens": 3043
+     },
+     "cached_tokens": 0
+    },
+    "output_tokens": 1307,
+    "output_tokens_details": {
+     "reasoning_tokens": 110
+    },
+    "total_tokens": 4353
+   },
+   "added_at": "2027-01-01T10:31:55+08:00"
   },
   {
    "pmid": "43256028",
@@ -850,7 +1420,63 @@
      "sim": 0.235
     }
    ],
-   "added_at": "2026-12-31T10:19:47+08:00"
+   "title_zh": "FAP 標靶 PET/CT 於自體免疫與免疫介導纖維化疾病：現有證據、限制與轉譯挑戰",
+   "abstract_zh": "目的：本敘述性綜述彙整 FAP 標靶 PET/CT 應用於自體免疫與免疫介導纖維化疾病的近期證據，著重其潛在診斷價值、疾病活動度評估及治療監測。\n方法：我們回顧 FAPI PET/CT 應用於這些疾病的近期文獻，並探討纖維母細胞活化蛋白（FAP）的病理角色。本綜述屬於敘述性而非系統性回顧；未進行研究計畫註冊、正式偏誤風險評估，亦未採用 PRISMA 流程。\n結果：早期研究顯示，在部分自體免疫與纖維化疾病中，某些 FAP 標靶示蹤劑可能以良好的標的對背景對比，辨識富含纖維母細胞的病灶。在小型前瞻性研究與病例系列中，FAPI PET/CT 顯示出偵測傳統 [18F]FDG PET/CT 可能漏診病灶的潛力，尤其是在早期發炎、活躍的纖維化重塑及亞臨床侵犯方面。然而，目前尚無大型前瞻性多中心診斷準確度試驗，或評估以此影像引導處置對臨床結局影響的試驗。FAPI 攝取應解讀為與活化纖維母細胞相關之重塑的標記，而非已驗證可直接測量膠原蛋白含量、不可逆纖維化、發炎活動度或組織損傷的指標。FAP 標靶治療大多仍處於臨床前階段，且與臨床使用 FAPI PET/CT 進行影像檢查是不同的應用。\n結論：FAPI PET/CT 是一項新興、仍屬研究性質的分子影像方法，可能補充傳統臨床與影像評估。在常規臨床使用之前，仍需大型前瞻性多中心試驗、標準化定量流程，以及對照組織病理與臨床結局的驗證。\n文獻搜尋策略：我們搜尋 PubMed 與 Web of Science，期間自資料庫建置起至 2026 年 11 月 11 日（最終搜尋日期），使用下列代表性搜尋字串：(\"fibroblast activation protein\" OR \"FAP\" OR \"FAPI\") AND (\"PET/CT\" OR \"positron emission tomography\") AND (\"autoimmune\" OR \"fibrosis\" OR \"rheumatoid arthritis\" OR \"IgG4\" OR \"systemic sclerosis\" OR \"vasculitis\" OR \"myositis\" OR \"lupus nephritis\" OR \"inflammatory bowel disease\")。另以人工檢索納入文章及近期綜述的參考文獻清單。納入條件為：報告自體免疫或免疫介導纖維化疾病之 FAPI PET/CT 發現的臨床或臨床前研究；不限制研究設計或語言。經參考文獻追查或搜尋後更新而找到的研究，只要能針對範圍內任何疾病或示蹤劑提供額外相關證據，包括臨床、方法學或機轉資料，即予納入，不論該特定疾病或示蹤劑是否已由主要搜尋涵蓋。由於本篇為敘述性綜述，未進行研究計畫註冊，亦未採用 PRISMA 流程；文獻採目的性選取，並承認可能存在選擇偏誤。",
+   "evidence_level": "綜述",
+   "score": 3,
+   "score_reason": "清楚揭露敘述性選文方式及證據限制，但缺乏正式偏誤評估與量化診斷效益。對台灣大腸直腸外科的直接實用性有限，較適合有 IBD 影像研究需求者閱讀全文。",
+   "relevance": "低度相關",
+   "relevance_why": "主題為跨疾病的研究性分子影像，雖納入 IBD 搜尋，摘要未提供可直接支援大腸直腸外科決策的結果。",
+   "novelty": "仍屬早期",
+   "one_liner": "自體免疫與纖維化疾病綜述（人數未報）指出FAPI影像潛力，未量化相較FDG的效益。",
+   "action": "目前不需改變做法；對IBD疑似纖維化病人，勿僅憑FAPI攝取判定不可逆纖維化或決定手術。",
+   "pico": {
+    "P": "自體免疫與免疫介導纖維化疾病的臨床及臨床前研究；納入研究數與總人數未報告。",
+    "I": "FAP 標靶 PET/CT，包括 FAPI PET/CT，用於病灶偵測、疾病活動度評估及治療監測。",
+    "C": "未設定統一對照組；敘述部分研究與傳統 [18F]FDG PET/CT 的比較。",
+    "O": "未指定單一主要結果；探討診斷價值、病灶偵測、疾病活動度評估與治療監測，未提供量化結果。"
+   },
+   "effects": [],
+   "key_numbers": [
+    "納入研究數與總樣本數：未報告",
+    "診斷準確度與信賴區間：未提供量化結果",
+    "相較FDG的絕對效益及臨床結局差異：未報告"
+   ],
+   "cautions": [
+    "FAPI攝取反映重塑，不能直接等同不可逆纖維化或發炎活動度。",
+    "證據來自小型研究與病例系列，未報診斷效能絕對值或信賴區間。",
+    "目的性選文且無正式偏誤評估；偵測更多病灶不等於改善臨床結局。"
+   ],
+   "unassessable": [
+    "各疾病與示蹤劑的納入研究數、樣本數及研究設計分布",
+    "原始研究的分派隱蔽、盲法及 ITT 分析（如適用）",
+    "原始研究的失訪率、缺失資料處理及試驗註冊情形",
+    "診斷參考標準、判讀閾值、敏感度與特異度",
+    "各示蹤劑的定量流程、重現性及跨中心一致性",
+    "作者利益衝突與資金來源",
+    "台灣可近性、成本效益及影像引導處置對病人結局的影響"
+   ],
+   "context_verdict": "延伸前作",
+   "context": "相較前兩篇聚焦 IBD 的 PET/CT 與 PET/MRI 綜述，本篇將 FAPI 影像的討論範圍擴展至自體免疫與免疫介導纖維化疾病，並明確區分活化纖維母細胞相關重塑與不可逆纖維化。它補充的是跨疾病的解讀限制，並未提供可量化的新比較效益；與 CRLM 生長模式影像文章則無直接臨床證據上的承接。",
+   "summary_provider": "openai",
+   "summary_model": "gpt-6.1-sol",
+   "summary_usage": {
+    "input_tokens": 3352,
+    "input_tokens_details": {
+     "cache_write_tokens": 3349,
+     "cache_write_tokens_details": {
+      "ttl_12h_tokens": 0,
+      "ttl_30m_tokens": 3349
+     },
+     "cached_tokens": 0
+    },
+    "output_tokens": 2185,
+    "output_tokens_details": {
+     "reasoning_tokens": 325
+    },
+    "total_tokens": 5537
+   },
+   "added_at": "2027-01-01T10:31:55+08:00"
   },
   {
    "pmid": "43251993",
@@ -1372,7 +1998,64 @@
      "sim": 0.199
     }
    ],
-   "added_at": "2026-12-31T10:19:47+08:00"
+   "title_zh": "發炎性腸道疾病的心臟表現：多模態影像綜述",
+   "abstract_zh": "背景：發炎性腸道疾病（IBD）是一種慢性全身性發炎疾病，與一系列心血管表現相關，範圍從亞臨床心肌與血管異常，到具有明顯臨床表現的心血管疾病。持續的免疫活化與全身性發炎，可能在傳統心血管危險因子的影響之外，進一步促成心血管受累。\n假說：多模態心臟影像可針對IBD的心血管受累提供互補資訊，並可能增進對廣泛心臟表現的偵測與特徵判定。\n方法：以IBD、心血管表現及心臟影像相關詞彙的組合，對PubMed、EMBASE及Cochrane Library進行結構式檢索。考量納入相關觀察性研究、臨床報告、系統性回顧、統合分析及臨床指引，亦篩查所選文獻的參考文獻列表，以找出其他相關文獻。\n結果：IBD的心血管受累可能沒有臨床症狀，且可涵蓋心肌形變異常、心肌發炎與纖維化、微血管功能障礙、冠狀動脈粥狀硬化及心包膜疾病。心臟超音波可提供心臟功能的初步評估，而心臟磁振造影（CMR）則能詳細判定心肌組織特性。心臟電腦斷層（CCT）及冠狀動脈電腦斷層血管攝影（CCTA）可提供冠狀動脈鈣化與解剖構造的互補資訊。正子斷層攝影（PET）的角色大致仍處於研究階段，且IBD專屬證據尤其有限。\n結論：本綜述強調多模態影像在IBD心血管受累的早期偵測、風險分層及監測方面所具備的互補角色。以表型為導向的方法，可能為個別化評估提供務實架構。",
+   "evidence_level": "綜述",
+   "score": 5,
+   "score_reason": "提供IBD心臟影像選擇的實用概覽，但摘要未報納入研究數、品質評估或量化效益。對IBD共照有參考價值，尚不足以支持新增常規篩檢或改變外科處置。",
+   "relevance": "中度相關",
+   "relevance_why": "涉及IBD病人的心血管共病評估，但重點是心臟影像，未直接評估手術決策或圍手術期結局。",
+   "novelty": "仍屬早期",
+   "one_liner": "在IBD族群（人數未報）中，無組間比較；綜述多模態心臟影像的互補用途，未報效應數值。",
+   "action": "目前不需改變做法；勿僅憑本綜述替無症狀IBD病人常規加做進階心臟影像。",
+   "pico": {
+    "P": "IBD病人；納入研究數及病人總數未報",
+    "I": "多模態心臟影像，包括心臟超音波、CMR、CCT、CCTA及PET",
+    "C": "無對照組",
+    "O": "綜述心血管受累的偵測、特徵判定、風險分層及監測；未指定主要或次要結局，亦未報量化結果"
+   },
+   "effects": [],
+   "key_numbers": [
+    "納入研究數與病人總數：摘要未報",
+    "心血管異常絕對發生率與診斷準確度：未報",
+    "影像策略對臨床結局的比較數據：未報"
+   ],
+   "cautions": [
+    "影像異常不等於臨床獲益，不能據此推動無症狀者常規篩檢。",
+    "未報樣本數、絕對風險或效應信賴區間，無法量化獲益。",
+    "PET的IBD專屬證據尤其有限，勿將研究用途視為常規適應症。"
+   ],
+   "unassessable": [
+    "完整檢索策略、檢索日期及文獻納入排除標準",
+    "文獻篩選與資料擷取是否由獨立審查者執行",
+    "納入研究數、病人總數及研究間族群重疊",
+    "納入研究的偏誤風險與整體證據確定性",
+    "各影像工具的診斷準確度、直接比較及臨床結局效益",
+    "無症狀與有症狀病人的適應症、檢查門檻及追蹤間隔",
+    "回顧計畫註冊、資金來源與利益衝突",
+    "成本效益及台灣臨床資源適用性"
+   ],
+   "context_verdict": "延伸前作",
+   "context": "相較於前作〈發炎性腸道疾病與心臟：訓練免疫如何形塑心血管結局〉著重免疫機轉，本篇延伸至心血管受累的影像評估與不同工具的互補角色。兩者均為綜述，依目前提供資訊，仍未補足影像篩檢能否改善臨床結局的證據；另兩篇CRC心臟轉移回顧與本篇主題不同。",
+   "summary_provider": "openai",
+   "summary_model": "gpt-6.1-sol",
+   "summary_usage": {
+    "input_tokens": 3123,
+    "input_tokens_details": {
+     "cache_write_tokens": 3120,
+     "cache_write_tokens_details": {
+      "ttl_12h_tokens": 0,
+      "ttl_30m_tokens": 3120
+     },
+     "cached_tokens": 0
+    },
+    "output_tokens": 1667,
+    "output_tokens_details": {
+     "reasoning_tokens": 218
+    },
+    "total_tokens": 4790
+   },
+   "added_at": "2027-01-01T10:31:55+08:00"
   }
  ]
 }
